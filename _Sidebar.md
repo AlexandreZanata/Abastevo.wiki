@@ -41,6 +41,11 @@
 - [docs-license](docs-license.md)
 - [docs-local-build](docs-local-build.md)
 - [docs-mobile-KOTLIN_MULTIPLATFORM_AUDIT](docs-mobile-KOTLIN_MULTIPLATFORM_AUDIT.md)
+- [docs-mobile-p12-t01-toolchain-baseline](docs-mobile-p12-t01-toolchain-baseline.md)
+- [docs-mobile-p12-t02-portable-domain](docs-mobile-p12-t02-portable-domain.md)
+- [docs-mobile-p12-t03-application-ports](docs-mobile-p12-t03-application-ports.md)
+- [docs-mobile-p12-t04-swift-shell](docs-mobile-p12-t04-swift-shell.md)
+- [docs-mobile-p12-t05-foundation-acceptance](docs-mobile-p12-t05-foundation-acceptance.md)
 - [docs-operator-access](docs-operator-access.md)
 - [docs-operator-backup](docs-operator-backup.md)
 - [docs-operator-deploy](docs-operator-deploy.md)
@@ -111,4 +116,4 @@
 - [docs-use-cases-uc-015-find-nearest-best-price-station](docs-use-cases-uc-015-find-nearest-best-price-station.md)
 - [docs-user-business-logic](docs-user-business-logic.md)
 
-_Source: AlexandreZanata/brazil-fuel-prices @ 6f4f04823f11e5195312532f65cf9fb4678b10c7_
+_Source: AlexandreZanata/brazil-fuel-prices @ bf40a441fc94cb9f40bfe28e3f2c2ec876bda394_
