@@ -1,0 +1,453 @@
+{
+  "pages": {
+    "Project-Overview.md": {
+      "sha256": "8c2c09a3174e1793deea5d639d9af45358cb71a787d7704424d658753fd1cbee",
+      "source": "README.md"
+    },
+    "Roadmap.md": {
+      "sha256": "1b1d492ce7581b74133fad5d058ccc24711cfa056df98f844f75f82a5517c539",
+      "source": "ROADMAP.md"
+    },
+    "Trademarks.md": {
+      "sha256": "12daa31cc7a320ba51aa7f7ee4c481fd943b58b78b480f577571aa4d2f0dcd22",
+      "source": "TRADEMARKS.md"
+    },
+    "_Sidebar.md": {
+      "sha256": "96b33cc3b11e1f27b83224e852b289360b3530545ef32e84c357427d951cbd5d",
+      "source": "generated:_Sidebar"
+    },
+    "docs-ADR_INDEX.md": {
+      "sha256": "a4b1380e428a973abb5bbcc3c4aa11053a7f79c3452b24b03920137512a127a7",
+      "source": "docs/ADR_INDEX.md"
+    },
+    "docs-AI_ENGINEERING_CONTRACT.md": {
+      "sha256": "d042c2a461e090ec5b91dd3d7303fc09dac34ec451d747d1d828f224420c2e85",
+      "source": "docs/AI_ENGINEERING_CONTRACT.md"
+    },
+    "docs-CURRENT_STATE_AUDIT.md": {
+      "sha256": "9648ef30fb24b7bdc6f3b9d3e104745b6f3b753b51b4f0b09bbe46622ad9e0a9",
+      "source": "docs/CURRENT_STATE_AUDIT.md"
+    },
+    "docs-MIGRATION_PLAN.md": {
+      "sha256": "256a8af3a0c10ef1d27398c42b2a322a578192ac6ee690544ef2d4d6d1a7fb64",
+      "source": "docs/MIGRATION_PLAN.md"
+    },
+    "docs-README.md": {
+      "sha256": "1705d4463e2605a90d82562df5875d03cacee57c65b0fc508713406ba4cc78fd",
+      "source": "docs/README.md"
+    },
+    "docs-adr-001-kotlin-compose-stack.md": {
+      "sha256": "cbdd614b738554e0b8f9d517b105b29cc1ff03220b8e3066dc50b39563af6d37",
+      "source": "docs/adr/001-kotlin-compose-stack.md"
+    },
+    "docs-adr-002-price-import-immutability.md": {
+      "sha256": "6957fc00f112da78e226750e872d2b9e5cf21faf4f0372e0ca07129a0cb50f94",
+      "source": "docs/adr/002-price-import-immutability.md"
+    },
+    "docs-adr-003-nominatim-reverse-geocode.md": {
+      "sha256": "c82245bf1d7955b72c4123a044869ce1752cd6ec8976eeca0a51996b1ee244c8",
+      "source": "docs/adr/003-nominatim-reverse-geocode.md"
+    },
+    "docs-adr-004-backend-scope-and-governance.md": {
+      "sha256": "b923b45c04e0992b7234fd78cedba93ae69d540260980651cd55c3ebcf3b9ee3",
+      "source": "docs/adr/004-backend-scope-and-governance.md"
+    },
+    "docs-adr-005-modular-monolith-and-postgresql.md": {
+      "sha256": "ddbc728ddd7b687dc437a2ec5402995957f6ceba2d9ae110bf861d553148fc76",
+      "source": "docs/adr/005-modular-monolith-and-postgresql.md"
+    },
+    "docs-adr-006-official-catalog-and-exact-contracts.md": {
+      "sha256": "c60407f37cea2c2b6c3b9af4512386f78144dcadeaf5dd383ab9cceb93a47be5",
+      "source": "docs/adr/006-official-catalog-and-exact-contracts.md"
+    },
+    "docs-adr-007-anonymous-proof-of-possession.md": {
+      "sha256": "216ea9a136a75cfb6703b1cf2b6bfc9499f7fe0a3929a20e2088678982071373",
+      "source": "docs/adr/007-anonymous-proof-of-possession.md"
+    },
+    "docs-adr-008-privacy-and-retention.md": {
+      "sha256": "ec91d7dd7a2447ee7e13e24fc35e3c63d05291f5e5feb035d41d33240c840117",
+      "source": "docs/adr/008-privacy-and-retention.md"
+    },
+    "docs-adr-009-community-consensus-and-projections.md": {
+      "sha256": "0e0e18f7e62b37f759ae9972b7e80a23d5bb0fa5987bac6f6fca322a1dc7c432",
+      "source": "docs/adr/009-community-consensus-and-projections.md"
+    },
+    "docs-adr-010-private-object-evidence.md": {
+      "sha256": "61a7a65f7d50e558651f8753b11bf2a351e51f4b38b30526df5ecf6730879e17",
+      "source": "docs/adr/010-private-object-evidence.md"
+    },
+    "docs-adr-011-operations-and-android-gate.md": {
+      "sha256": "0fa928d440c9bae11633d7e51300d106905b0a84a3253fca71cca43ae3029f3f",
+      "source": "docs/adr/011-operations-and-android-gate.md"
+    },
+    "docs-adr-012-licensing-and-hosted-business.md": {
+      "sha256": "37d964548757f832cd8d9deed47d053638820d62939a390c887942ddc5f4c884",
+      "source": "docs/adr/012-licensing-and-hosted-business.md"
+    },
+    "docs-adr-013-fast-phase-delivery.md": {
+      "sha256": "7dd5093fcc060175195a777e2dccf1204e080db5dca2f3b73b1ba9e0066f1fc2",
+      "source": "docs/adr/013-fast-phase-delivery.md"
+    },
+    "docs-adr-014-functional-app-before-production-release.md": {
+      "sha256": "65381daac2f5fd567ce8c03946c428b654fccd198e7edeb5dbf7996051488b05",
+      "source": "docs/adr/014-functional-app-before-production-release.md"
+    },
+    "docs-adr-015-kotlin-multiplatform-shared-domain.md": {
+      "sha256": "07f8cd5710d44e2bfad3d473b9901c81ef413bfa0ec969ac666b43a7db2147f0",
+      "source": "docs/adr/015-kotlin-multiplatform-shared-domain.md"
+    },
+    "docs-architecture.md": {
+      "sha256": "56b20479b439e9e21dd6bddc2eca1ab79a97a0a80cb885c151710884588d900a",
+      "source": "docs/architecture.md"
+    },
+    "docs-assets-flags-ATTRIBUTION.md": {
+      "sha256": "38035a9108cbc1bed7fecd2fc065c32f6a53339c8cb9d65205aa20edb17785b5",
+      "source": "docs/assets/flags/ATTRIBUTION.md"
+    },
+    "docs-attribution.md": {
+      "sha256": "4b978a28e6dfc20157dc12b7cd7bba7001c7df298f153f52eabb74c54c2e10a6",
+      "source": "docs/attribution.md"
+    },
+    "docs-backend-ANP_INGESTION.md": {
+      "sha256": "849ed8e712facfd3fbf462cc4bbd8d6c67b6224657d3e68b5a54fa6c849473bf",
+      "source": "docs/backend/ANP_INGESTION.md"
+    },
+    "docs-backend-API_PLAN.md": {
+      "sha256": "ae0579754b3af4d2edba1451d99f8dc7bd07291523bda22a576d03884360ff3d",
+      "source": "docs/backend/API_PLAN.md"
+    },
+    "docs-backend-COMMUNITY_PRICING_SPEC.md": {
+      "sha256": "db1ce915d44e6e69c52e5e1f477b518ac2e393e5f3d00ff41f8b873a1e8a1165",
+      "source": "docs/backend/COMMUNITY_PRICING_SPEC.md"
+    },
+    "docs-backend-DATA_MODEL.md": {
+      "sha256": "2f970c6888cd6f7444a7da0355af53807cf915e23a60dd9f804fd56203b6e4ba",
+      "source": "docs/backend/DATA_MODEL.md"
+    },
+    "docs-backend-DOMAIN_MODEL.md": {
+      "sha256": "f3a6de523c502389354aa5841b627c9d5f40765e4084fac53f18bf71964bcf64",
+      "source": "docs/backend/DOMAIN_MODEL.md"
+    },
+    "docs-backend-INFRASTRUCTURE_PLAN.md": {
+      "sha256": "86106869b22c3f2cfec3c93c14170d1283a048e4f52cd6de6ad67e30bd214151",
+      "source": "docs/backend/INFRASTRUCTURE_PLAN.md"
+    },
+    "docs-backend-PRIVACY_NOTICE.md": {
+      "sha256": "962d9a1172edae6ba3435331a6fa601785b0fc44397df864468e74799c250d5d",
+      "source": "docs/backend/PRIVACY_NOTICE.md"
+    },
+    "docs-backend-TARGET_ARCHITECTURE.md": {
+      "sha256": "270bd1a3cdc2f068a866702d50dcda1c22a271af86cc92e0a3d05a76c75aea2e",
+      "source": "docs/backend/TARGET_ARCHITECTURE.md"
+    },
+    "docs-backend-TEST_STRATEGY.md": {
+      "sha256": "d9ae5ca5c87e44db069a4c5c547981611cf4c783842ac32eeb8717fad5682d95",
+      "source": "docs/backend/TEST_STRATEGY.md"
+    },
+    "docs-backend-TOOLCHAIN.md": {
+      "sha256": "93c5e7fc0f0a2ad93e12cc443c94287999072e29ba838aed7a595896209c031c",
+      "source": "docs/backend/TOOLCHAIN.md"
+    },
+    "docs-commit-conventions.md": {
+      "sha256": "ef1a7a6c15e9ba69983fcfc6a7b9c35e80afedd3845f8eef720db38359ca7bef",
+      "source": "docs/commit-conventions.md"
+    },
+    "docs-data-sources.md": {
+      "sha256": "065c1799ecb68d3bc1c461022cea7588264f602749bd4c9d060c96d7ca790c64",
+      "source": "docs/data-sources.md"
+    },
+    "docs-glossary.md": {
+      "sha256": "4805c5708e213d929449f5fa70b781bbc32c300f0eb0a8973e0dd958656b2521",
+      "source": "docs/glossary.md"
+    },
+    "docs-license.md": {
+      "sha256": "2ab2f94da52544f048594a1e746e486651f39bcf6845aa3d243457b734b83c28",
+      "source": "docs/license.md"
+    },
+    "docs-local-build.md": {
+      "sha256": "6a1f2353267fdca741bcbf27b1485d092a87fd512e3a5949890edb90cbd2f357",
+      "source": "docs/local-build.md"
+    },
+    "docs-mobile-KOTLIN_MULTIPLATFORM_AUDIT.md": {
+      "sha256": "63e39d8e77524ddd32baf1ece4144413b0edd9e1bf182a7b4807ff348b20bfe7",
+      "source": "docs/mobile/KOTLIN_MULTIPLATFORM_AUDIT.md"
+    },
+    "docs-operator-access.md": {
+      "sha256": "ecbfe4fc9683c9c0fee2fe46681d6f0290efef49359d96756d3760f5959ea382",
+      "source": "docs/operator/access.md"
+    },
+    "docs-operator-backup.md": {
+      "sha256": "0631102bf8c504030ea75eacbb49eb27c60e2203be37e8202c4a6db01bc85858",
+      "source": "docs/operator/backup.md"
+    },
+    "docs-operator-deploy.md": {
+      "sha256": "755441e23a2baa84793616cf387530f71592674030ec2e095f6f4eeb243133c9",
+      "source": "docs/operator/deploy.md"
+    },
+    "docs-operator-edge-cache.md": {
+      "sha256": "bf18414f65de68841de65ce81944c4bf1d851a3d5e7df269b2e82572859f1d70",
+      "source": "docs/operator/edge-cache.md"
+    },
+    "docs-operator-monitoring.md": {
+      "sha256": "c8ac348fc95b36374bb484db31954130fb8bdccd994fa07f5bdd3b06d8dce828",
+      "source": "docs/operator/monitoring.md"
+    },
+    "docs-operator-recovery.md": {
+      "sha256": "382f34806c3d80c627f78ed975290e92f001cb8bfadcd3f3a3aab541709ad7cc",
+      "source": "docs/operator/recovery.md"
+    },
+    "docs-operator-retention.md": {
+      "sha256": "9b4f7c2cdf559004d0b13027d4be289d4273286876abc1f50ed22768beb82fe7",
+      "source": "docs/operator/retention.md"
+    },
+    "docs-planning-BASELINE_VALIDATION.md": {
+      "sha256": "d8f4fb49be444f1c677f8782beb7e1ad10e4b41a5c389cc72d4430abb11fc6aa",
+      "source": "docs/planning/BASELINE_VALIDATION.md"
+    },
+    "docs-planning-CI_PLAN.md": {
+      "sha256": "0481f3647f3b660e2950bf739c56453815ef9c8daeb25111e09b4f16618eb705",
+      "source": "docs/planning/CI_PLAN.md"
+    },
+    "docs-planning-DECISIONS.md": {
+      "sha256": "e148e5c951d80bf7115f352cfc09671b7a2f5cc06cd162fb70841ee11ec4060e",
+      "source": "docs/planning/DECISIONS.md"
+    },
+    "docs-planning-DELIVERY_WORKFLOW.md": {
+      "sha256": "88a09b8a1024e07c4fe8138bd89ef7f98c67ab426a24377e70c64f07b457a87b",
+      "source": "docs/planning/DELIVERY_WORKFLOW.md"
+    },
+    "docs-planning-DOCUMENT_VALIDATION.md": {
+      "sha256": "41107347cd72127878c3bd3770bc44e3203904d1f4d5de709fe41817f3b9a179",
+      "source": "docs/planning/DOCUMENT_VALIDATION.md"
+    },
+    "docs-planning-FAST_EXECUTION.md": {
+      "sha256": "4f261ecdcd1b014cc6a3925a00daeec8b8c66d0930ad16b94d5923c8993d540e",
+      "source": "docs/planning/FAST_EXECUTION.md"
+    },
+    "docs-planning-MOBILE_DELIVERY_PLAN.md": {
+      "sha256": "a0bbe79c08ae6e68e459ff05071c378f4af221a38f2b901385d1b7d6174181a5",
+      "source": "docs/planning/MOBILE_DELIVERY_PLAN.md"
+    },
+    "docs-planning-PROGRESS.md": {
+      "sha256": "219c5f138e199cb6146c328a217dc15004f6563ec76c51dd86e9f0e9572e3884",
+      "source": "docs/planning/PROGRESS.md"
+    },
+    "docs-planning-REQUIREMENTS_TRACEABILITY.md": {
+      "sha256": "f463b35314091c2035544318ee44183b19ac633c795c5f5180371c55d3fc92b3",
+      "source": "docs/planning/REQUIREMENTS_TRACEABILITY.md"
+    },
+    "docs-planning-RISKS.md": {
+      "sha256": "1206d5d171920e590760b8bc0026ec23f25d78de10560806d9f807b30b938fd6",
+      "source": "docs/planning/RISKS.md"
+    },
+    "docs-planning-WORKFLOW_PLAN_VALIDATION.md": {
+      "sha256": "4642701caca8e51594d4933204a644d38e322ce0e70220f127c048e40196ea9c",
+      "source": "docs/planning/WORKFLOW_PLAN_VALIDATION.md"
+    },
+    "docs-planning-history-P01_FOUNDATION_EVIDENCE.md": {
+      "sha256": "7526c090172ce4ac613304665d5a0cf62649e2f3d90eca1a02bbaaff97d29714",
+      "source": "docs/planning/history/P01_FOUNDATION_EVIDENCE.md"
+    },
+    "docs-planning-history-P01_P09_PROGRESS_20260930.md": {
+      "sha256": "b76256bc4db6664dacacfbba45edc1d5d0e451afb3b977f10c0677e798ae0006",
+      "source": "docs/planning/history/P01_P09_PROGRESS_20260930.md"
+    },
+    "docs-planning-history-P09_LOCAL_PROGRESS_20260930.md": {
+      "sha256": "2d4a549244abc5fbe12191300a8cffdc2b437f814be61f7e725dc47c6833b6bf",
+      "source": "docs/planning/history/P09_LOCAL_PROGRESS_20260930.md"
+    },
+    "docs-planning-history-ROADMAP_BEFORE_MULTIPLATFORM_20260930.md": {
+      "sha256": "8fdaa14bd5444b74c12ed4ed5fc1100b36c825c6f1fc3596fac00eb3e3c763ec",
+      "source": "docs/planning/history/ROADMAP_BEFORE_MULTIPLATFORM_20260930.md"
+    },
+    "docs-planning-templates-PHASE_PR.md": {
+      "sha256": "48a2b2109b8a8f7f5892d0544fb4409ebacad809e2535915abe706341a79d743",
+      "source": "docs/planning/templates/PHASE_PR.md"
+    },
+    "docs-planning-templates-PHASE_RECORD.md": {
+      "sha256": "2c2d732d930854aba79d9b8e67ab3fc1a828d76162da472b50762b9faff31d8f",
+      "source": "docs/planning/templates/PHASE_RECORD.md"
+    },
+    "docs-planning-templates-TASK_ISSUE.md": {
+      "sha256": "cdbe6da2e78f4d7866d3d0a8bb3f907f77a93113fb958e21f02a13063f40f94e",
+      "source": "docs/planning/templates/TASK_ISSUE.md"
+    },
+    "docs-play-store-listing.md": {
+      "sha256": "f3626f2e5eee2e1f433ec45bcf162f6776ae15229298ccb12a74f6c64dcebd61",
+      "source": "docs/play-store-listing.md"
+    },
+    "docs-privacy-policy.md": {
+      "sha256": "1762882fc267544ed22de5ff95d604ba5f9384b46ea987084a55df8fead7cdb6",
+      "source": "docs/privacy-policy.md"
+    },
+    "docs-product-OPEN_SOURCE_BUSINESS.md": {
+      "sha256": "40cdc3027c1bf1e84fa256206caa1bd0ea12dff469049072ed9c94d96cbde0c0",
+      "source": "docs/product/OPEN_SOURCE_BUSINESS.md"
+    },
+    "docs-product-PRODUCT_CONTRACT.md": {
+      "sha256": "cd76ada897134c15b0cb4fb5ac9aebf778ae53337c2187277aff1b4384236c20",
+      "source": "docs/product/PRODUCT_CONTRACT.md"
+    },
+    "docs-product-STATION_FUEL_FEEDBACK.md": {
+      "sha256": "796920a2725cd4692d22f9eac6b9a1ed48353e48b070c48688526dad8ee3ff18",
+      "source": "docs/product/STATION_FUEL_FEEDBACK.md"
+    },
+    "docs-release-build.md": {
+      "sha256": "f970215bd8734f17ecd0145ea9b419186489978c5b92986c86bd13f764693267",
+      "source": "docs/release-build.md"
+    },
+    "docs-release-evidence-G09.md": {
+      "sha256": "76d4b052bece9412a2439f04a4aaf20b6ce84aa67564bd8cc6390847ac44090a",
+      "source": "docs/release-evidence/G09.md"
+    },
+    "docs-release-evidence-g09-historical-4ce5aaf.md": {
+      "sha256": "b36381156ce32aad11a885bd08e4ad0fa467f7e35c0fa9a64e75d1eece4135ec",
+      "source": "docs/release-evidence/g09-historical-4ce5aaf.md"
+    },
+    "docs-release-evidence-p08-t04-restore-drill.md": {
+      "sha256": "21625d6ff3879c4f3ec05f3a56beb5ea50784cc8db8347b15aa9445fbd483e78",
+      "source": "docs/release-evidence/p08-t04-restore-drill.md"
+    },
+    "docs-release-evidence-p08-t07-load.md": {
+      "sha256": "494c4bb0fa217ed2214064aa6ebca1ad18c047d7d6ad781d47db82bf3feecc0b",
+      "source": "docs/release-evidence/p08-t07-load.md"
+    },
+    "docs-release-evidence-p08-t08-security.md": {
+      "sha256": "3538fc071a63b8b0897fa6a573d000ccfe4624758d9c773b38058efef766b6e5",
+      "source": "docs/release-evidence/p08-t08-security.md"
+    },
+    "docs-release-evidence-p09-local-runtime-validation.md": {
+      "sha256": "b328c06c7e242e545190612c53a6ca84c3c7665eb8dfb44353a3432ae383f061",
+      "source": "docs/release-evidence/p09-local-runtime-validation.md"
+    },
+    "docs-release-evidence-p09-t01-rehearsal.md": {
+      "sha256": "8cc9f576696524f3aa7b78fac0d14e4bd03aa4c219428e852118852eb60f5ee0",
+      "source": "docs/release-evidence/p09-t01-rehearsal.md"
+    },
+    "docs-release-evidence-p09-t02-compatibility.md": {
+      "sha256": "81fbcaef5c38a98600e7962bdc9d75c6be2f1e898e635fbf9d9ef7fd0ce4defa",
+      "source": "docs/release-evidence/p09-t02-compatibility.md"
+    },
+    "docs-release-evidence-p09-t04-functional-planning.md": {
+      "sha256": "2540915ec444bb334135f446db110a515595012d0216a513a2e6d92b54ca5106",
+      "source": "docs/release-evidence/p09-t04-functional-planning.md"
+    },
+    "docs-release-evidence-p09-t05-wiki-overview.md": {
+      "sha256": "fd1e8cf69cc8c4c2a532f0b4d0e7cfc32c4f7b643eb4c3aadca51db22a92e991",
+      "source": "docs/release-evidence/p09-t05-wiki-overview.md"
+    },
+    "docs-releases-v1.0.0.md": {
+      "sha256": "589fd2f58a0fcbcdcdbdb1bc9523b7d121657cb53edb99d7bd701576365ed074",
+      "source": "docs/releases/v1.0.0.md"
+    },
+    "docs-releases-v2.0.0.md": {
+      "sha256": "ed56421a48d7b275a1e972afa29d1daf862c6c241b57c1309cc6b24568a9b525",
+      "source": "docs/releases/v2.0.0.md"
+    },
+    "docs-releases-v3.0.0.md": {
+      "sha256": "8232731cd601dfa9f5c4d999c4781c615c51bc14a7059b83b35f05e6a6e0f32c",
+      "source": "docs/releases/v3.0.0.md"
+    },
+    "docs-releases-v3.1.0.md": {
+      "sha256": "c3bf4ea3b3322d6c394a98eb5e84baf0958bd94710511dd223662232fbabd488",
+      "source": "docs/releases/v3.1.0.md"
+    },
+    "docs-screenshots-v2-README.md": {
+      "sha256": "0636822160438fafa1de2af2263d14c9a1a17bc4ed1d30f166255fb2dafaec10",
+      "source": "docs/screenshots/v2/README.md"
+    },
+    "docs-screenshots-v3-README.md": {
+      "sha256": "b0c4a11857092f691301a5dc039096b58731c89ef89fff9c7be084a71a39c900",
+      "source": "docs/screenshots/v3/README.md"
+    },
+    "docs-security-FREE_ACCOUNT_ACCESS.md": {
+      "sha256": "fc60f4c750673cdfa62da7536e3c4d27ebde3483ba5d4ce4f194b1d7eb9cc011",
+      "source": "docs/security/FREE_ACCOUNT_ACCESS.md"
+    },
+    "docs-security-LOCAL_MEDIA_LOCATION_POLICY.md": {
+      "sha256": "8cd190422084fb3283d384d39becec98fdb1776225f75256ef64c50f81a28d98",
+      "source": "docs/security/LOCAL_MEDIA_LOCATION_POLICY.md"
+    },
+    "docs-security-SECURITY_PRIVACY.md": {
+      "sha256": "72fdb10853e36a59628ad9e0104a8c52c4385bdfb0547733dc09de70093c1bf1",
+      "source": "docs/security/SECURITY_PRIVACY.md"
+    },
+    "docs-security-identity-profile.md": {
+      "sha256": "a7f6e22b9119747496df59fef170b77f25f624a3100b0347765ca6290babc037",
+      "source": "docs/security/identity-profile.md"
+    },
+    "docs-tech-stack.md": {
+      "sha256": "7adbf6b3c5af5ba65149bb2cd83d8062b6d97ce851c5f03709b4adb38d5e4d48",
+      "source": "docs/tech-stack.md"
+    },
+    "docs-use-cases-backend-use-cases.md": {
+      "sha256": "1be358d34d44dea87389ff40c4680d6feafe2c1c5a17eff8346f923a9d8908c7",
+      "source": "docs/use-cases/backend-use-cases.md"
+    },
+    "docs-use-cases-uc-001-sync-price-tables.md": {
+      "sha256": "8f7295dd0063e9922a2ac04bae6d1daf0dfd1cfd564b5c3de2804beb25d05c38",
+      "source": "docs/use-cases/uc-001-sync-price-tables.md"
+    },
+    "docs-use-cases-uc-002-onboarding.md": {
+      "sha256": "36479a2d2c239f5df276f5fd13de5f4c76ec9f04fcef2f13891f9e68b85b4712",
+      "source": "docs/use-cases/uc-002-onboarding.md"
+    },
+    "docs-use-cases-uc-003-select-location.md": {
+      "sha256": "a9c71a45e3f3bd4f511c8a25faf6cc715d2460010158fa289f35290c2dfda5ad",
+      "source": "docs/use-cases/uc-003-select-location.md"
+    },
+    "docs-use-cases-uc-004-search-municipality.md": {
+      "sha256": "ca4dab5faf40b98feca46f8ce671945d76dfa51650607fc8dd8c9860f5240193",
+      "source": "docs/use-cases/uc-004-search-municipality.md"
+    },
+    "docs-use-cases-uc-005-view-municipality-prices.md": {
+      "sha256": "53d75bd287ac7fd813eabbf5c7cebc70126dca9db78981b78f2ededd9fcfce90",
+      "source": "docs/use-cases/uc-005-view-municipality-prices.md"
+    },
+    "docs-use-cases-uc-006-view-price-history.md": {
+      "sha256": "e8bb30175a9e802377e61f5663865debb00db2700119e6e1b1d1921d71509341",
+      "source": "docs/use-cases/uc-006-view-price-history.md"
+    },
+    "docs-use-cases-uc-007-view-station-prices.md": {
+      "sha256": "bf79c1816ba113a9fd94b21e37a2c0987a6dfac407e9fd1d6cd10e2d9fe0a012",
+      "source": "docs/use-cases/uc-007-view-station-prices.md"
+    },
+    "docs-use-cases-uc-008-manage-settings.md": {
+      "sha256": "6dd2c26bdd72afe647f3f0a044a7ba3399888d15c56b8eefdef92d76f26215e5",
+      "source": "docs/use-cases/uc-008-manage-settings.md"
+    },
+    "docs-use-cases-uc-009-select-survey-week.md": {
+      "sha256": "8b820168c432e0463138d1638c117f7b61f9bb38dc5eaf91102a68ee4f5c56cc",
+      "source": "docs/use-cases/uc-009-select-survey-week.md"
+    },
+    "docs-use-cases-uc-010-manage-vehicles.md": {
+      "sha256": "f5670871f06ed6a7f15e728c264bfb60a198348dc7837750e2b1e74c4510a4b2",
+      "source": "docs/use-cases/uc-010-manage-vehicles.md"
+    },
+    "docs-use-cases-uc-011-estimate-tank-fill-cost.md": {
+      "sha256": "9a143d56214a8fbf9c00a6d12d89e9af113d5b34c4add9f5e3cf7c438ea8af5f",
+      "source": "docs/use-cases/uc-011-estimate-tank-fill-cost.md"
+    },
+    "docs-use-cases-uc-012-resolve-location-from-device.md": {
+      "sha256": "63a58a90a43b767ade93a014b265f3c43f0b09c2a823ef1b0b4bc0f96f965215",
+      "source": "docs/use-cases/uc-012-resolve-location-from-device.md"
+    },
+    "docs-use-cases-uc-013-navigate-to-station.md": {
+      "sha256": "75b1d2e09b5be31f8d1f4da9f8f754fc186ae02a0fc119cf0db7831a6c2c3c41",
+      "source": "docs/use-cases/uc-013-navigate-to-station.md"
+    },
+    "docs-use-cases-uc-014-fuel-price-drop-alerts.md": {
+      "sha256": "4b6c456149a8fed4e0cbad07ea25cc9aab31753ba9cc8038ddb3905a299fe67b",
+      "source": "docs/use-cases/uc-014-fuel-price-drop-alerts.md"
+    },
+    "docs-use-cases-uc-015-find-nearest-best-price-station.md": {
+      "sha256": "52d335eba857fc79af99c9414492c9019b8fd3a065372ea0107b12ffb28e467d",
+      "source": "docs/use-cases/uc-015-find-nearest-best-price-station.md"
+    },
+    "docs-user-business-logic.md": {
+      "sha256": "e95d9ba6040d1faa60d9f211a8d214a2769a22094468e44381f9d714a9b6edf6",
+      "source": "docs/user-business-logic.md"
+    }
+  },
+  "source_sha": "6f4f04823f11e5195312532f65cf9fb4678b10c7"
+}
