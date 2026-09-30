@@ -53,6 +53,7 @@
 - [docs-operator-backup](docs-operator-backup.md)
 - [docs-operator-deploy](docs-operator-deploy.md)
 - [docs-operator-edge-cache](docs-operator-edge-cache.md)
+- [docs-operator-feedback-moderation](docs-operator-feedback-moderation.md)
 - [docs-operator-monitoring](docs-operator-monitoring.md)
 - [docs-operator-recovery](docs-operator-recovery.md)
 - [docs-operator-retention](docs-operator-retention.md)
@@ -101,6 +102,12 @@
 - [docs-release-evidence-p13-t04b-binding](docs-release-evidence-p13-t04b-binding.md)
 - [docs-release-evidence-p13-t04c-transport-prover](docs-release-evidence-p13-t04c-transport-prover.md)
 - [docs-release-evidence-p13-t04d-write-gate](docs-release-evidence-p13-t04d-write-gate.md)
+- [docs-release-evidence-p14-t01-feedback-domain](docs-release-evidence-p14-t01-feedback-domain.md)
+- [docs-release-evidence-p14-t02-ratings](docs-release-evidence-p14-t02-ratings.md)
+- [docs-release-evidence-p14-t03-comments](docs-release-evidence-p14-t03-comments.md)
+- [docs-release-evidence-p14-t04-votes](docs-release-evidence-p14-t04-votes.md)
+- [docs-release-evidence-p14-t05a-reports-visibility](docs-release-evidence-p14-t05a-reports-visibility.md)
+- [docs-release-evidence-p14-t05b-export-erase](docs-release-evidence-p14-t05b-export-erase.md)
 - [docs-releases-v1.0.0](docs-releases-v1.0.0.md)
 - [docs-releases-v2.0.0](docs-releases-v2.0.0.md)
 - [docs-releases-v3.0.0](docs-releases-v3.0.0.md)
@@ -130,4 +137,4 @@
 - [docs-use-cases-uc-015-find-nearest-best-price-station](docs-use-cases-uc-015-find-nearest-best-price-station.md)
 - [docs-user-business-logic](docs-user-business-logic.md)
 
-_Source: AlexandreZanata/brazil-fuel-prices @ fb5ac457e6a77a32faabc6950090fd5fb27864a4_
+_Source: AlexandreZanata/brazil-fuel-prices @ 47bdffe9477107582603a41d7a52ee94d2f69fa1_
