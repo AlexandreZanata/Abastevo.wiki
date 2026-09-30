@@ -71,6 +71,7 @@
 - [docs-planning-history-P01_FOUNDATION_EVIDENCE](docs-planning-history-P01_FOUNDATION_EVIDENCE.md)
 - [docs-planning-history-P01_P09_PROGRESS_20260930](docs-planning-history-P01_P09_PROGRESS_20260930.md)
 - [docs-planning-history-P09_LOCAL_PROGRESS_20260930](docs-planning-history-P09_LOCAL_PROGRESS_20260930.md)
+- [docs-planning-history-P14_PROGRESS_20260930](docs-planning-history-P14_PROGRESS_20260930.md)
 - [docs-planning-history-ROADMAP_BEFORE_MULTIPLATFORM_20260930](docs-planning-history-ROADMAP_BEFORE_MULTIPLATFORM_20260930.md)
 - [docs-planning-templates-PHASE_PR](docs-planning-templates-PHASE_PR.md)
 - [docs-planning-templates-PHASE_RECORD](docs-planning-templates-PHASE_RECORD.md)
@@ -108,6 +109,12 @@
 - [docs-release-evidence-p14-t04-votes](docs-release-evidence-p14-t04-votes.md)
 - [docs-release-evidence-p14-t05a-reports-visibility](docs-release-evidence-p14-t05a-reports-visibility.md)
 - [docs-release-evidence-p14-t05b-export-erase](docs-release-evidence-p14-t05b-export-erase.md)
+- [docs-release-evidence-p15-t01-media-budgets](docs-release-evidence-p15-t01-media-budgets.md)
+- [docs-release-evidence-p15-t02a-portable-photo](docs-release-evidence-p15-t02a-portable-photo.md)
+- [docs-release-evidence-p15-t02b-android-cache](docs-release-evidence-p15-t02b-android-cache.md)
+- [docs-release-evidence-p15-t03-backend-processing](docs-release-evidence-p15-t03-backend-processing.md)
+- [docs-release-evidence-p15-t04-expiry-restore](docs-release-evidence-p15-t04-expiry-restore.md)
+- [docs-release-evidence-p15-t05-privacy-acceptance](docs-release-evidence-p15-t05-privacy-acceptance.md)
 - [docs-releases-v1.0.0](docs-releases-v1.0.0.md)
 - [docs-releases-v2.0.0](docs-releases-v2.0.0.md)
 - [docs-releases-v3.0.0](docs-releases-v3.0.0.md)
@@ -137,4 +144,4 @@
 - [docs-use-cases-uc-015-find-nearest-best-price-station](docs-use-cases-uc-015-find-nearest-best-price-station.md)
 - [docs-user-business-logic](docs-user-business-logic.md)
 
-_Source: AlexandreZanata/brazil-fuel-prices @ 47bdffe9477107582603a41d7a52ee94d2f69fa1_
+_Source: AlexandreZanata/brazil-fuel-prices @ 207936beb18ba322fe34467f3d63ff0e320ab2b0_

@@ -31,7 +31,7 @@ bash scripts/validate-repo-baseline.sh
 
 Requires JDK 17, Android SDK 35 and emulator/device for instrumentation. P01 re-validation records a successful unit/build baseline after prerequisite setup; it does not imply instrumentation passed or every future environment has these prerequisites. Do not change toolchain versions merely to make a workstation pass.
 
-Backend tools and initial gate scripts were introduced in P01; exact pins and disposable DB environment are in [backend/README](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/47bdffe9477107582603a41d7a52ee94d2f69fa1/backend/README.md). The commands below are verification building blocks, **not a checklist to repeat after every task**. Examples run from `backend/` unless noted:
+Backend tools and initial gate scripts were introduced in P01; exact pins and disposable DB environment are in [backend/README](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/207936beb18ba322fe34467f3d63ff0e320ab2b0/backend/README.md). The commands below are verification building blocks, **not a checklist to repeat after every task**. Examples run from `backend/` unless noted:
 
 ```sh
 go test ./...
