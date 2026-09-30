@@ -46,6 +46,9 @@
 - [docs-mobile-p12-t03-application-ports](docs-mobile-p12-t03-application-ports.md)
 - [docs-mobile-p12-t04-swift-shell](docs-mobile-p12-t04-swift-shell.md)
 - [docs-mobile-p12-t05-foundation-acceptance](docs-mobile-p12-t05-foundation-acceptance.md)
+- [docs-mobile-p13-t05a-shared-auth](docs-mobile-p13-t05a-shared-auth.md)
+- [docs-mobile-p13-t05b-android-adapters](docs-mobile-p13-t05b-android-adapters.md)
+- [docs-mobile-p13-t05c-auth-screens](docs-mobile-p13-t05c-auth-screens.md)
 - [docs-operator-access](docs-operator-access.md)
 - [docs-operator-backup](docs-operator-backup.md)
 - [docs-operator-deploy](docs-operator-deploy.md)
@@ -87,6 +90,17 @@
 - [docs-release-evidence-p09-t02-compatibility](docs-release-evidence-p09-t02-compatibility.md)
 - [docs-release-evidence-p09-t04-functional-planning](docs-release-evidence-p09-t04-functional-planning.md)
 - [docs-release-evidence-p09-t05-wiki-overview](docs-release-evidence-p09-t05-wiki-overview.md)
+- [docs-release-evidence-p13-t01-account-rules](docs-release-evidence-p13-t01-account-rules.md)
+- [docs-release-evidence-p13-t02a-account-service](docs-release-evidence-p13-t02a-account-service.md)
+- [docs-release-evidence-p13-t02b-pgstore](docs-release-evidence-p13-t02b-pgstore.md)
+- [docs-release-evidence-p13-t02c-transport](docs-release-evidence-p13-t02c-transport.md)
+- [docs-release-evidence-p13-t03a-oidc-verifier](docs-release-evidence-p13-t03a-oidc-verifier.md)
+- [docs-release-evidence-p13-t03b-provider-links](docs-release-evidence-p13-t03b-provider-links.md)
+- [docs-release-evidence-p13-t03c-transport](docs-release-evidence-p13-t03c-transport.md)
+- [docs-release-evidence-p13-t04a-status-lifecycle](docs-release-evidence-p13-t04a-status-lifecycle.md)
+- [docs-release-evidence-p13-t04b-binding](docs-release-evidence-p13-t04b-binding.md)
+- [docs-release-evidence-p13-t04c-transport-prover](docs-release-evidence-p13-t04c-transport-prover.md)
+- [docs-release-evidence-p13-t04d-write-gate](docs-release-evidence-p13-t04d-write-gate.md)
 - [docs-releases-v1.0.0](docs-releases-v1.0.0.md)
 - [docs-releases-v2.0.0](docs-releases-v2.0.0.md)
 - [docs-releases-v3.0.0](docs-releases-v3.0.0.md)
@@ -116,4 +130,4 @@
 - [docs-use-cases-uc-015-find-nearest-best-price-station](docs-use-cases-uc-015-find-nearest-best-price-station.md)
 - [docs-user-business-logic](docs-user-business-logic.md)
 
-_Source: AlexandreZanata/brazil-fuel-prices @ bf40a441fc94cb9f40bfe28e3f2c2ec876bda394_
+_Source: AlexandreZanata/brazil-fuel-prices @ fb5ac457e6a77a32faabc6950090fd5fb27864a4_
