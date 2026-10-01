@@ -1,19 +1,19 @@
 {
   "pages": {
     "Project-Overview.md": {
-      "sha256": "f31dd907b9c11a08ede7d3c9985a17fdc7e763603383ee440c52f78c86c72bb0",
+      "sha256": "32a7381ab2f8148ba3c6b9c87329cd4f44eaee6a6639305d2933507b69fa05c4",
       "source": "README.md"
     },
     "Roadmap.md": {
-      "sha256": "5545ac8862680f571fcf9d2db0ddd87c120aed79d11ba723bc0f1ef39cc41cf1",
+      "sha256": "104237aee2d1745437da6f98959d4dd42bac364844236ef79a9d5abef1a259da",
       "source": "ROADMAP.md"
     },
     "Trademarks.md": {
-      "sha256": "424e11617e372bb541bdb6e6aae9cf32b248ac74e7da19918e5edca6020b1d4c",
+      "sha256": "b9daf8a4aae321e3edc79401c888e8608c8732c0a26d876b839180a8798f1662",
       "source": "TRADEMARKS.md"
     },
     "_Sidebar.md": {
-      "sha256": "3d1d800e7878cf6486c9e7d4300cb98250c7c9e178553db14f995be276430fac",
+      "sha256": "60c5a71b17b8e7c9a32fb507f75e7ed38020d2ee375df117eb3bece9afb2ae41",
       "source": "generated:_Sidebar"
     },
     "docs-ADR_INDEX.md": {
@@ -33,7 +33,7 @@
       "source": "docs/MIGRATION_PLAN.md"
     },
     "docs-README.md": {
-      "sha256": "5e654c7c6c93ced0ce2ea15d890437d0783b16712ed61398923adb1ec0bbff72",
+      "sha256": "b9a12cea7bfa800d760599381227c697f2a906222664bc9419bf0512ad484c0b",
       "source": "docs/README.md"
     },
     "docs-adr-001-kotlin-compose-stack.md": {
@@ -141,7 +141,7 @@
       "source": "docs/backend/TARGET_ARCHITECTURE.md"
     },
     "docs-backend-TEST_STRATEGY.md": {
-      "sha256": "eb79057a8250608378c76882db914a45f202457ab234a41ffa5cc0f1fe67957f",
+      "sha256": "5ac4325cce0a815b82b0e5e921c0b8b3e6e48d9b58a9707861b29b4f26fcd188",
       "source": "docs/backend/TEST_STRATEGY.md"
     },
     "docs-backend-TOOLCHAIN.md": {
@@ -161,11 +161,11 @@
       "source": "docs/glossary.md"
     },
     "docs-license.md": {
-      "sha256": "3bcd2834c0ead46f26d7bfe4a82affe6caf19fcc8c476c8abc9b8f7764594a3e",
+      "sha256": "f5ea113d258c8dfdf770b25cea8f891bf80e5d93456a31b6fcd8aa3fe1b70f58",
       "source": "docs/license.md"
     },
     "docs-local-build.md": {
-      "sha256": "74f3d346a44deb6c2bf5f56e11dee41d4961c152f02189cca2308e6dfc63e212",
+      "sha256": "603049e04f7473ed7f7e97ad938ad17d4b7a3eb35f04bf14da6cb33fe6d9ec77",
       "source": "docs/local-build.md"
     },
     "docs-mobile-KOTLIN_MULTIPLATFORM_AUDIT.md": {
@@ -203,6 +203,10 @@
     "docs-mobile-p13-t05c-auth-screens.md": {
       "sha256": "2e91823a5d97b7cc980c2ed8b1c84ce0e3c5cc1dfd28606b49e54285d12e293c",
       "source": "docs/mobile/p13-t05c-auth-screens.md"
+    },
+    "docs-mobile-p17-t04-lifecycle-exit.md": {
+      "sha256": "daac8289cd3cd7c23c7895e82239f81fead2220a8d0acec4d10f12a685fd411c",
+      "source": "docs/mobile/p17-t04-lifecycle-exit.md"
     },
     "docs-operator-access.md": {
       "sha256": "ecbfe4fc9683c9c0fee2fe46681d6f0290efef49359d96756d3760f5959ea382",
@@ -265,7 +269,7 @@
       "source": "docs/planning/MOBILE_DELIVERY_PLAN.md"
     },
     "docs-planning-PROGRESS.md": {
-      "sha256": "724d3a05cc889f0a1f02fe1d9f9ec49e32ffe72b9edcec808fcbb73ff4339c7c",
+      "sha256": "4f5fc4586165393c549fb703b2921c124c0e7b4ae88fd27255552c97237bf372",
       "source": "docs/planning/PROGRESS.md"
     },
     "docs-planning-REQUIREMENTS_TRACEABILITY.md": {
@@ -285,23 +289,23 @@
       "source": "docs/planning/history/P01_FOUNDATION_EVIDENCE.md"
     },
     "docs-planning-history-P01_P09_PROGRESS_20260930.md": {
-      "sha256": "58d46167413e2a6da080f746000490ea82d6e8620ad1f6f921e556d0a78e58cf",
+      "sha256": "cb28f746ea16bbd3f1457dbdeee6d52f3add3322b3662f5cd19ec79e4f90bf2e",
       "source": "docs/planning/history/P01_P09_PROGRESS_20260930.md"
     },
     "docs-planning-history-P09_LOCAL_PROGRESS_20260930.md": {
-      "sha256": "6f2bff25317c403f6008deb8a25458ae1c87213fc2215848d93ca33a0df1b807",
+      "sha256": "57a84bf7d150972c79d187e369e30ebb21481deb7213fc7389c1bbfc66661171",
       "source": "docs/planning/history/P09_LOCAL_PROGRESS_20260930.md"
     },
     "docs-planning-history-P14_PROGRESS_20260930.md": {
-      "sha256": "a5bef5ad192b3c5feeda0a9408036d1b046ede1ba50953f0dd62dd780b1e314d",
+      "sha256": "03f9fbca711a354924a3ce519045bf8a5140d3dc72fbae30c43662d7520b0ec2",
       "source": "docs/planning/history/P14_PROGRESS_20260930.md"
     },
     "docs-planning-history-P15_PROGRESS_20260930.md": {
-      "sha256": "af6f20727606294097e15905d14d5b3dd511a0557965b6d295493dec190d7e4f",
+      "sha256": "3569c61a5dbb0a9657da09671d2a55972b2e8e1bb700ed1242dba1fbbad9fd8b",
       "source": "docs/planning/history/P15_PROGRESS_20260930.md"
     },
     "docs-planning-history-ROADMAP_BEFORE_MULTIPLATFORM_20260930.md": {
-      "sha256": "85b4818e2aa6bc3e9af6e7cc314cc76830a87a57b899d500bacb75d9435f4600",
+      "sha256": "f7a7b9da31bb812ccbff482bef426895eb01de348f0aaf1a7c7f9424b33410cc",
       "source": "docs/planning/history/ROADMAP_BEFORE_MULTIPLATFORM_20260930.md"
     },
     "docs-planning-templates-PHASE_PR.md": {
@@ -321,11 +325,11 @@
       "source": "docs/play-store-listing.md"
     },
     "docs-privacy-policy.md": {
-      "sha256": "78f45340f7818999bbd014cca888a23bb57e32de1b74262792b0f53d8f19f8fc",
+      "sha256": "f4f0d7ec1be64b59ea55d8fe0a4f185c48a714290d22e25bb7c7f14c2bb5ec83",
       "source": "docs/privacy-policy.md"
     },
     "docs-product-OPEN_SOURCE_BUSINESS.md": {
-      "sha256": "2ce032d71b0a6452f87bdc9f60e8d37bbbd4b9e2fecd1d68cab22996fd33b364",
+      "sha256": "cfb49fdb32050540de331906ba483f45b899295929879611eadcb208c15bda86",
       "source": "docs/product/OPEN_SOURCE_BUSINESS.md"
     },
     "docs-product-PRODUCT_CONTRACT.md": {
@@ -337,7 +341,7 @@
       "source": "docs/product/STATION_FUEL_FEEDBACK.md"
     },
     "docs-release-build.md": {
-      "sha256": "15fd41a39be22f38e157d00c9b920af0cc1962c7937f45500ed5ee2e239a8680",
+      "sha256": "2c46b62153437323ca1c8ac21c2c7afa80413cfb4150736e3ec0d3de34b71fa1",
       "source": "docs/release-build.md"
     },
     "docs-release-evidence-G09.md": {
@@ -524,6 +528,22 @@
       "sha256": "35e88684540e7e88b5858f4a686171f2f88240cae2c0cebafdf6687dacd5a171",
       "source": "docs/release-evidence/p16-t04-device-recovery.md"
     },
+    "docs-release-evidence-p17-t01-feedback-usecases.md": {
+      "sha256": "604a44741eeb8ef78538d8613360fa7601d80796f10c26602fa2769fadb8e369",
+      "source": "docs/release-evidence/p17-t01-feedback-usecases.md"
+    },
+    "docs-release-evidence-p17-t02-social-flows.md": {
+      "sha256": "b81cfb7f7bdfcc3f0c2b1aba6e6bd1d7edd966e404b435a04e95945723eca59c",
+      "source": "docs/release-evidence/p17-t02-social-flows.md"
+    },
+    "docs-release-evidence-p17-t03-iphone-integration.md": {
+      "sha256": "86584ecbbb01dfc78875dc1119276e69b6299da3caf1404ffaf2d4d1b29c02c1",
+      "source": "docs/release-evidence/p17-t03-iphone-integration.md"
+    },
+    "docs-release-evidence-p17-t04-lifecycle-exit.md": {
+      "sha256": "e43fd5154c71b24108b94e3f8d6baaaf04b1d35714664d5ddd720e9047cb635d",
+      "source": "docs/release-evidence/p17-t04-lifecycle-exit.md"
+    },
     "docs-releases-v1.0.0.md": {
       "sha256": "589fd2f58a0fcbcdcdbdb1bc9523b7d121657cb53edb99d7bd701576365ed074",
       "source": "docs/releases/v1.0.0.md"
@@ -537,7 +557,7 @@
       "source": "docs/releases/v3.0.0.md"
     },
     "docs-releases-v3.1.0.md": {
-      "sha256": "14e7ae908a744bb2863851505396e787f1bd696da07a1b96e18d933a4cab7b16",
+      "sha256": "9ce44161661657484d087d86f04c08eb21569973f1ed2c1c4f75c0072703a7ce",
       "source": "docs/releases/v3.1.0.md"
     },
     "docs-screenshots-v2-README.md": {
@@ -637,5 +657,5 @@
       "source": "docs/user-business-logic.md"
     }
   },
-  "source_sha": "be680d1b3b6ec0a0bfd62a9945159ade8d920960"
+  "source_sha": "047a347ab9bdf85b15817e8c039ead52bf5b9109"
 }

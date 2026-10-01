@@ -49,6 +49,7 @@
 - [docs-mobile-p13-t05a-shared-auth](docs-mobile-p13-t05a-shared-auth.md)
 - [docs-mobile-p13-t05b-android-adapters](docs-mobile-p13-t05b-android-adapters.md)
 - [docs-mobile-p13-t05c-auth-screens](docs-mobile-p13-t05c-auth-screens.md)
+- [docs-mobile-p17-t04-lifecycle-exit](docs-mobile-p17-t04-lifecycle-exit.md)
 - [docs-operator-access](docs-operator-access.md)
 - [docs-operator-backup](docs-operator-backup.md)
 - [docs-operator-deploy](docs-operator-deploy.md)
@@ -129,6 +130,10 @@
 - [docs-release-evidence-p16-t03a-server-verification](docs-release-evidence-p16-t03a-server-verification.md)
 - [docs-release-evidence-p16-t03b-intake-wiring](docs-release-evidence-p16-t03b-intake-wiring.md)
 - [docs-release-evidence-p16-t04-device-recovery](docs-release-evidence-p16-t04-device-recovery.md)
+- [docs-release-evidence-p17-t01-feedback-usecases](docs-release-evidence-p17-t01-feedback-usecases.md)
+- [docs-release-evidence-p17-t02-social-flows](docs-release-evidence-p17-t02-social-flows.md)
+- [docs-release-evidence-p17-t03-iphone-integration](docs-release-evidence-p17-t03-iphone-integration.md)
+- [docs-release-evidence-p17-t04-lifecycle-exit](docs-release-evidence-p17-t04-lifecycle-exit.md)
 - [docs-releases-v1.0.0](docs-releases-v1.0.0.md)
 - [docs-releases-v2.0.0](docs-releases-v2.0.0.md)
 - [docs-releases-v3.0.0](docs-releases-v3.0.0.md)
@@ -158,4 +163,4 @@
 - [docs-use-cases-uc-015-find-nearest-best-price-station](docs-use-cases-uc-015-find-nearest-best-price-station.md)
 - [docs-user-business-logic](docs-user-business-logic.md)
 
-_Source: AlexandreZanata/brazil-fuel-prices @ be680d1b3b6ec0a0bfd62a9945159ade8d920960_
+_Source: AlexandreZanata/brazil-fuel-prices @ 047a347ab9bdf85b15817e8c039ead52bf5b9109_
