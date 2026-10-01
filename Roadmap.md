@@ -4,7 +4,7 @@ Planning revision: 2026-09-30. Historical P01–P09 evidence is preserved in [pr
 
 ## How to execute
 
-Read [AGENTS](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/fd3dbcd7e5eb7cd8b1ee6e58c72615156011bba9/AGENTS.md), [FAST_EXECUTION](docs-planning-FAST_EXECUTION.md), current [PROGRESS](docs-planning-PROGRESS.md) and the selected task. [DELIVERY_WORKFLOW](docs-planning-DELIVERY_WORKFLOW.md) and [CI_PLAN](docs-planning-CI_PLAN.md) govern one issue/atomic commit per task and one milestone/branch/draft PR per phase. Helpers and required Quick verification are active; protection was reverified on 2026-09-30. Historical task labels remain as original estimates where not individually reconciled; Git and linked evidence determine actual state.
+Read [AGENTS](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/9c090c6577b9cedb6119f9d5f8f8de96f2c6aa96/AGENTS.md), [FAST_EXECUTION](docs-planning-FAST_EXECUTION.md), current [PROGRESS](docs-planning-PROGRESS.md) and the selected task. [DELIVERY_WORKFLOW](docs-planning-DELIVERY_WORKFLOW.md) and [CI_PLAN](docs-planning-CI_PLAN.md) govern one issue/atomic commit per task and one milestone/branch/draft PR per phase. Helpers and required Quick verification are active; protection was reverified on 2026-09-30. Historical task labels remain as original estimates where not individually reconciled; Git and linked evidence determine actual state.
 
 [Functional multiplatform delivery](docs-planning-MOBILE_DELIVERY_PLAN.md) is the new plan. **G09 is a deferred real-production RELEASE after G18, not an app-entry blocker.** App work requires **G09-LOCAL**: the locally validated corrections integrated with current-head required CI. Free email-code/Google/Apple accounts and 280-character comments are user-confirmed; future functionality is NOT IMPLEMENTED merely by this plan. Existing Android regression remains allowed at any time.
 
@@ -2147,13 +2147,13 @@ Exit gate: **G17: every required feature works on Android and Swift/iOS with sha
 
 Priority: **MUST**. Entry: G17.
 
-Exit gate: **G18: integrated functional Android/iOS candidate accepted locally; real G09 release may now begin.**
+Exit gate: **G18: integrated functional Android/iOS candidate accepted locally; real G09 release may now begin.** Current state 2026-10-01: local validation slice prepared for integration in PR #67; G18 NOT_ACCEPTED (missing native/device proof).
 
 <a id="p18-t01"></a>
 
 ### P18-T01 — Feature matrix and final local acceptance
 
-- **ID / priority / status:** P18-T01 / MUST / PLANNED (NOT IMPLEMENTED).
+- **ID / priority / status:** P18-T01 / MUST / LOCAL_VALIDATION_IMPLEMENTED — FULL_ACCEPTANCE_BLOCKED (device/native evidence; PR #67).
 - **Goal:** Verify every imported and new requirement with actual result manifest
 - **Why:** Deliver the bounded functional requirement with explicit domain and native boundaries.
 - **Inputs:** docs/planning/MOBILE_DELIVERY_PLAN.md; ADR-014/ADR-015; docs/product/STATION_FUEL_FEEDBACK.md; docs/security/FREE_ACCOUNT_ACCESS.md; docs/security/LOCAL_MEDIA_LOCATION_POLICY.md.
@@ -2171,7 +2171,7 @@ Exit gate: **G18: integrated functional Android/iOS candidate accepted locally; 
 
 ### P18-T02 — Performance and memory tuning
 
-- **ID / priority / status:** P18-T02 / MUST / PLANNED (NOT IMPLEMENTED).
+- **ID / priority / status:** P18-T02 / MUST / LOCAL_VALIDATION_IMPLEMENTED — FULL_ACCEPTANCE_BLOCKED (device/native evidence; PR #67).
 - **Goal:** Meet frozen budgets with bounded algorithms and native processing
 - **Why:** Deliver the bounded functional requirement with explicit domain and native boundaries.
 - **Inputs:** docs/planning/MOBILE_DELIVERY_PLAN.md; ADR-014/ADR-015; docs/product/STATION_FUEL_FEEDBACK.md; docs/security/FREE_ACCOUNT_ACCESS.md; docs/security/LOCAL_MEDIA_LOCATION_POLICY.md.
@@ -2189,7 +2189,7 @@ Exit gate: **G18: integrated functional Android/iOS candidate accepted locally; 
 
 ### P18-T03 — Security compatibility and functional sign-off
 
-- **ID / priority / status:** P18-T03 / MUST / PLANNED (NOT IMPLEMENTED).
+- **ID / priority / status:** P18-T03 / MUST / LOCAL_VALIDATION_IMPLEMENTED — FULL_ACCEPTANCE_BLOCKED (device/native evidence; PR #67).
 - **Goal:** Hand off a functional app candidate to deferred production release
 - **Why:** Deliver the bounded functional requirement with explicit domain and native boundaries.
 - **Inputs:** docs/planning/MOBILE_DELIVERY_PLAN.md; ADR-014/ADR-015; docs/product/STATION_FUEL_FEEDBACK.md; docs/security/FREE_ACCOUNT_ACCESS.md; docs/security/LOCAL_MEDIA_LOCATION_POLICY.md.

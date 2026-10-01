@@ -1,4 +1,4 @@
-![ABASTEVO — blue and green logo with reference lettering](https://raw.githubusercontent.com/AlexandreZanata/brazil-fuel-prices/fd3dbcd7e5eb7cd8b1ee6e58c72615156011bba9/docs/assets/brand/abastevo-readme-banner-v2.svg)
+![ABASTEVO — blue and green logo with reference lettering](https://raw.githubusercontent.com/AlexandreZanata/brazil-fuel-prices/9c090c6577b9cedb6119f9d5f8f8de96f2c6aa96/docs/assets/brand/abastevo-readme-banner-v2.svg)
 
 # abastevo
 
@@ -13,7 +13,7 @@ This repository starts from [brazil-fuel-prices-app](https://github.com/Alexandr
 - [Documentation index](docs-README.md) and [current audit](docs-CURRENT_STATE_AUDIT.md)
 - [Target architecture](docs-backend-TARGET_ARCHITECTURE.md), [API plan](docs-backend-API_PLAN.md) and [infrastructure plan](docs-backend-INFRASTRUCTURE_PLAN.md)
 - [Product scope](docs-product-PRODUCT_CONTRACT.md), [privacy/security](docs-security-SECURITY_PRIVACY.md) and [decisions](docs-planning-DECISIONS.md)
-- [Agent entry point](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/fd3dbcd7e5eb7cd8b1ee6e58c72615156011bba9/AGENTS.md) and [execution progress](docs-planning-PROGRESS.md)
+- [Agent entry point](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/9c090c6577b9cedb6119f9d5f8f8de96f2c6aa96/AGENTS.md) and [execution progress](docs-planning-PROGRESS.md)
 
 Official ANP prices and community observations remain distinct. Offline Android functionality is preserved; paid convenience never affects contribution trust. Existing MIT notices remain unchanged. Code may be public; production data, photos, credentials and contributor location stay private.
 
@@ -31,7 +31,7 @@ The following original README describes the upstream Android application and its
 
 Open-source Android app to browse Brazilian ANP (National Petroleum Agency) weekly fuel price surveys — fully offline-capable, no backend required.
 
-**100% open source and free to use** under the [MIT License](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/fd3dbcd7e5eb7cd8b1ee6e58c72615156011bba9/LICENSE). The only requirement when reusing or redistributing this project is to **reference the original source** — see [docs/license.md](docs-license.md).
+**100% open source and free to use** under the [MIT License](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/9c090c6577b9cedb6119f9d5f8f8de96f2c6aa96/LICENSE). The only requirement when reusing or redistributing this project is to **reference the original source** — see [docs/license.md](docs-license.md).
 
 ## Download
 
@@ -105,16 +105,16 @@ See [docs/data-sources.md](docs-data-sources.md) for column schemas and download
 | Document | Purpose |
 |----------|---------|
 | [docs/user-business-logic.md](docs-user-business-logic.md) | **Product contract** — user journeys, states, rules |
-| [docs/use-cases/](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/fd3dbcd7e5eb7cd8b1ee6e58c72615156011bba9/docs/use-cases) | Detailed use cases (UC-001 … UC-015) |
+| [docs/use-cases/](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/9c090c6577b9cedb6119f9d5f8f8de96f2c6aa96/docs/use-cases) | Detailed use cases (UC-001 … UC-015) |
 | [docs/glossary.md](docs-glossary.md) | Domain language + business rules (BR-001 … BR-027) |
 | [docs/attribution.md](docs-attribution.md) | Third-party assets (fuel icons) |
-| [CHANGELOG.md](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/fd3dbcd7e5eb7cd8b1ee6e58c72615156011bba9/CHANGELOG.md) | Release history |
+| [CHANGELOG.md](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/9c090c6577b9cedb6119f9d5f8f8de96f2c6aa96/CHANGELOG.md) | Release history |
 | [docs/architecture.md](docs-architecture.md) | Layers, packages, data flow, database |
 | [docs/tech-stack.md](docs-tech-stack.md) | **Definitive stack** — libraries and module deps |
 | [docs/adr/001-kotlin-compose-stack.md](docs-adr-001-kotlin-compose-stack.md) | Architecture decision record |
 | [docs/data-sources.md](docs-data-sources.md) | ANP file formats and URL patterns |
 | [docs/commit-conventions.md](docs-commit-conventions.md) | Git commit and PR standards |
-| [CONTRIBUTING.md](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/fd3dbcd7e5eb7cd8b1ee6e58c72615156011bba9/CONTRIBUTING.md) | How to contribute — TDD, layers, i18n, PRs |
+| [CONTRIBUTING.md](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/9c090c6577b9cedb6119f9d5f8f8de96f2c6aa96/CONTRIBUTING.md) | How to contribute — TDD, layers, i18n, PRs |
 | [docs/license.md](docs-license.md) | MIT license — free use, attribution required |
 | [docs/play-store-listing.md](docs-play-store-listing.md) | Play Store listing draft (en + pt-BR) |
 | [docs/privacy-policy.md](docs-privacy-policy.md) | Privacy policy — no personal data collected |
@@ -137,7 +137,7 @@ Before implementing a feature:
 5. Add i18n keys for all user-visible strings
 6. Follow [commit conventions](docs-commit-conventions.md) (English, Conventional Commits)
 
-See **[CONTRIBUTING.md](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/fd3dbcd7e5eb7cd8b1ee6e58c72615156011bba9/CONTRIBUTING.md)** for the full contributor guide.
+See **[CONTRIBUTING.md](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/9c090c6577b9cedb6119f9d5f8f8de96f2c6aa96/CONTRIBUTING.md)** for the full contributor guide.
 
 ### Quick start — compile locally
 
@@ -164,11 +164,11 @@ Validate a release locally:
 ./gradlew test                     # full unit test suite (all modules)
 ```
 
-See [CHANGELOG.md](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/fd3dbcd7e5eb7cd8b1ee6e58c72615156011bba9/CHANGELOG.md) for version history.
+See [CHANGELOG.md](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/9c090c6577b9cedb6119f9d5f8f8de96f2c6aa96/CHANGELOG.md) for version history.
 
 ## License
 
-This project is released under the **[MIT License](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/fd3dbcd7e5eb7cd8b1ee6e58c72615156011bba9/LICENSE)** — free for any use (personal, commercial, modification, distribution). The only obligation is **attribution**: keep the copyright notice and reference the [project origin](https://github.com/AlexandreZanata/TABELA-ANP-COMBUSTIVEIS).
+This project is released under the **[MIT License](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/9c090c6577b9cedb6119f9d5f8f8de96f2c6aa96/LICENSE)** — free for any use (personal, commercial, modification, distribution). The only obligation is **attribution**: keep the copyright notice and reference the [project origin](https://github.com/AlexandreZanata/TABELA-ANP-COMBUSTIVEIS).
 
 Full details, examples, and FAQ: **[docs/license.md](docs-license.md)**.
 

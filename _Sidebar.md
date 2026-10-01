@@ -52,6 +52,7 @@
 - [docs-mobile-p13-t05b-android-adapters](docs-mobile-p13-t05b-android-adapters.md)
 - [docs-mobile-p13-t05c-auth-screens](docs-mobile-p13-t05c-auth-screens.md)
 - [docs-mobile-p17-t04-lifecycle-exit](docs-mobile-p17-t04-lifecycle-exit.md)
+- [docs-mobile-p18-t01-acceptance-matrix](docs-mobile-p18-t01-acceptance-matrix.md)
 - [docs-operator-access](docs-operator-access.md)
 - [docs-operator-backup](docs-operator-backup.md)
 - [docs-operator-deploy](docs-operator-deploy.md)
@@ -137,6 +138,10 @@
 - [docs-release-evidence-p17-t02-social-flows](docs-release-evidence-p17-t02-social-flows.md)
 - [docs-release-evidence-p17-t03-iphone-integration](docs-release-evidence-p17-t03-iphone-integration.md)
 - [docs-release-evidence-p17-t04-lifecycle-exit](docs-release-evidence-p17-t04-lifecycle-exit.md)
+- [docs-release-evidence-p18-local-integration-exit](docs-release-evidence-p18-local-integration-exit.md)
+- [docs-release-evidence-p18-t01-feature-matrix](docs-release-evidence-p18-t01-feature-matrix.md)
+- [docs-release-evidence-p18-t02-performance-baselines](docs-release-evidence-p18-t02-performance-baselines.md)
+- [docs-release-evidence-p18-t03-security-signoff](docs-release-evidence-p18-t03-security-signoff.md)
 - [docs-releases-v1.0.0](docs-releases-v1.0.0.md)
 - [docs-releases-v2.0.0](docs-releases-v2.0.0.md)
 - [docs-releases-v3.0.0](docs-releases-v3.0.0.md)
@@ -166,4 +171,4 @@
 - [docs-use-cases-uc-015-find-nearest-best-price-station](docs-use-cases-uc-015-find-nearest-best-price-station.md)
 - [docs-user-business-logic](docs-user-business-logic.md)
 
-_Source: AlexandreZanata/brazil-fuel-prices @ fd3dbcd7e5eb7cd8b1ee6e58c72615156011bba9_
+_Source: AlexandreZanata/brazil-fuel-prices @ 9c090c6577b9cedb6119f9d5f8f8de96f2c6aa96_
