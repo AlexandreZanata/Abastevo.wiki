@@ -72,6 +72,7 @@
 - [docs-planning-history-P01_P09_PROGRESS_20260930](docs-planning-history-P01_P09_PROGRESS_20260930.md)
 - [docs-planning-history-P09_LOCAL_PROGRESS_20260930](docs-planning-history-P09_LOCAL_PROGRESS_20260930.md)
 - [docs-planning-history-P14_PROGRESS_20260930](docs-planning-history-P14_PROGRESS_20260930.md)
+- [docs-planning-history-P15_PROGRESS_20260930](docs-planning-history-P15_PROGRESS_20260930.md)
 - [docs-planning-history-ROADMAP_BEFORE_MULTIPLATFORM_20260930](docs-planning-history-ROADMAP_BEFORE_MULTIPLATFORM_20260930.md)
 - [docs-planning-templates-PHASE_PR](docs-planning-templates-PHASE_PR.md)
 - [docs-planning-templates-PHASE_RECORD](docs-planning-templates-PHASE_RECORD.md)
@@ -115,6 +116,11 @@
 - [docs-release-evidence-p15-t03-backend-processing](docs-release-evidence-p15-t03-backend-processing.md)
 - [docs-release-evidence-p15-t04-expiry-restore](docs-release-evidence-p15-t04-expiry-restore.md)
 - [docs-release-evidence-p15-t05-privacy-acceptance](docs-release-evidence-p15-t05-privacy-acceptance.md)
+- [docs-release-evidence-p16-t01-location-risk](docs-release-evidence-p16-t01-location-risk.md)
+- [docs-release-evidence-p16-t02-native-adapters](docs-release-evidence-p16-t02-native-adapters.md)
+- [docs-release-evidence-p16-t03a-server-verification](docs-release-evidence-p16-t03a-server-verification.md)
+- [docs-release-evidence-p16-t03b-intake-wiring](docs-release-evidence-p16-t03b-intake-wiring.md)
+- [docs-release-evidence-p16-t04-device-recovery](docs-release-evidence-p16-t04-device-recovery.md)
 - [docs-releases-v1.0.0](docs-releases-v1.0.0.md)
 - [docs-releases-v2.0.0](docs-releases-v2.0.0.md)
 - [docs-releases-v3.0.0](docs-releases-v3.0.0.md)
@@ -144,4 +150,4 @@
 - [docs-use-cases-uc-015-find-nearest-best-price-station](docs-use-cases-uc-015-find-nearest-best-price-station.md)
 - [docs-user-business-logic](docs-user-business-logic.md)
 
-_Source: AlexandreZanata/brazil-fuel-prices @ 207936beb18ba322fe34467f3d63ff0e320ab2b0_
+_Source: AlexandreZanata/brazil-fuel-prices @ cb131b0e0e03de9c38eae7e9a16fca6d9c6c7255_
