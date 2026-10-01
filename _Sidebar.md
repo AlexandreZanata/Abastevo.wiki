@@ -61,6 +61,10 @@
 - [docs-mobile-p20-t02-explore-journey](docs-mobile-p20-t02-explore-journey.md)
 - [docs-mobile-p20-t03-station-detail](docs-mobile-p20-t03-station-detail.md)
 - [docs-mobile-p20-t04-discovery-acceptance](docs-mobile-p20-t04-discovery-acceptance.md)
+- [docs-mobile-p21-t01-contribution-contract](docs-mobile-p21-t01-contribution-contract.md)
+- [docs-mobile-p21-t02-capture-review](docs-mobile-p21-t02-capture-review.md)
+- [docs-mobile-p21-t03-outbox-status](docs-mobile-p21-t03-outbox-status.md)
+- [docs-mobile-p21-t04-storage-expiry](docs-mobile-p21-t04-storage-expiry.md)
 - [docs-operator-access](docs-operator-access.md)
 - [docs-operator-backup](docs-operator-backup.md)
 - [docs-operator-deploy](docs-operator-deploy.md)
@@ -186,4 +190,4 @@
 - [docs-use-cases-uc-015-find-nearest-best-price-station](docs-use-cases-uc-015-find-nearest-best-price-station.md)
 - [docs-user-business-logic](docs-user-business-logic.md)
 
-_Source: AlexandreZanata/brazil-fuel-prices @ 2788356e078e7ddf41f5167d3a75f6506529c381_
+_Source: AlexandreZanata/brazil-fuel-prices @ f24afd1a3d2dcb942c2babe382ed0e42408bd31d_
