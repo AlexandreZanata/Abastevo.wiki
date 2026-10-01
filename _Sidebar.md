@@ -55,6 +55,8 @@
 - [docs-mobile-p13-t05c-auth-screens](docs-mobile-p13-t05c-auth-screens.md)
 - [docs-mobile-p17-t04-lifecycle-exit](docs-mobile-p17-t04-lifecycle-exit.md)
 - [docs-mobile-p18-t01-acceptance-matrix](docs-mobile-p18-t01-acceptance-matrix.md)
+- [docs-mobile-p19-t01-baseline](docs-mobile-p19-t01-baseline.md)
+- [docs-mobile-p19-t02-information-architecture](docs-mobile-p19-t02-information-architecture.md)
 - [docs-operator-access](docs-operator-access.md)
 - [docs-operator-backup](docs-operator-backup.md)
 - [docs-operator-deploy](docs-operator-deploy.md)
@@ -180,4 +182,4 @@
 - [docs-use-cases-uc-015-find-nearest-best-price-station](docs-use-cases-uc-015-find-nearest-best-price-station.md)
 - [docs-user-business-logic](docs-user-business-logic.md)
 
-_Source: AlexandreZanata/brazil-fuel-prices @ bad31b79d6b83bf0fede7b456321f05846c2e06a_
+_Source: AlexandreZanata/brazil-fuel-prices @ b5ae5d7c1a5f77d83285b7d891ac5ebce92bceca_

@@ -10,7 +10,7 @@ A future API/fleet/merchant offering needs validation of demand, data licensing,
 
 ## License and contributions
 
-The actual [MIT license](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bad31b79d6b83bf0fede7b456321f05846c2e06a/LICENSE) is authoritative; preserve its copyright and permission notices. A repository hyperlink alone does not replace those notices. The [OSI MIT text](https://opensource.org/license/mit) supports commercial reuse under its terms. Past MIT distributions retain those granted rights; a new licensing decision cannot erase them.
+The actual [MIT license](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/b5ae5d7c1a5f77d83285b7d891ac5ebce92bceca/LICENSE) is authoritative; preserve its copyright and permission notices. A repository hyperlink alone does not replace those notices. The [OSI MIT text](https://opensource.org/license/mit) supports commercial reuse under its terms. Past MIT distributions retain those granted rights; a new licensing decision cannot erase them.
 
 Current recommendation: keep MIT during backend MVP development to avoid an accidental mixed-license boundary. Decision pending before accepting contributions under any changed terms: MIT throughout versus Apache-2.0 client/new code versus AGPL-3.0 backend. Evaluate network-copyleft obligations, dependency compatibility, copyright ownership and contributor consent with qualified review before any change. No relicensing is performed here.
 

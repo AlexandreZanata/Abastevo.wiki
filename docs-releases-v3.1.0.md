@@ -41,7 +41,7 @@ UI polish and contributor features: swipe between vehicles on Home, share the ap
 
 #### Full changelog
 
-See [CHANGELOG.md](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bad31b79d6b83bf0fede7b456321f05846c2e06a/CHANGELOG.md#310---2026-06-23) for the complete list of changes.
+See [CHANGELOG.md](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/b5ae5d7c1a5f77d83285b7d891ac5ebce92bceca/CHANGELOG.md#310---2026-06-23) for the complete list of changes.
 
 <!-- end:release-body -->
 
