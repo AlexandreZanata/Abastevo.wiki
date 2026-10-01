@@ -1,4 +1,4 @@
-![ABASTEVO — blue and green logo with reference lettering](https://raw.githubusercontent.com/AlexandreZanata/brazil-fuel-prices/b5ae5d7c1a5f77d83285b7d891ac5ebce92bceca/docs/assets/brand/abastevo-readme-banner-v2.svg)
+![ABASTEVO — blue and green logo with reference lettering](https://raw.githubusercontent.com/AlexandreZanata/brazil-fuel-prices/2788356e078e7ddf41f5167d3a75f6506529c381/docs/assets/brand/abastevo-readme-banner-v2.svg)
 
 # abastevo
 
@@ -23,13 +23,13 @@ Backend/local infrastructure and P12–P17 functional modules are integrated; P1
 
 - [Roadmap and bounded tasks](Roadmap.md), [current progress](docs-planning-PROGRESS.md) and [documentation index](docs-README.md).
 - [Fast phase delivery](docs-planning-DELIVERY_WORKFLOW.md), [execution card](docs-planning-FAST_EXECUTION.md) and [CI cadence](docs-planning-CI_PLAN.md): targeted TDD/risk checks per task, one phase branch/PR, protected quick verification at integration and wiki from the merged snapshot.
-- [Backend architecture](docs-backend-TARGET_ARCHITECTURE.md), [backend setup/tests](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/b5ae5d7c1a5f77d83285b7d891ac5ebce92bceca/backend/README.md), [API contracts](docs-backend-API_PLAN.md) and [infrastructure](docs-backend-INFRASTRUCTURE_PLAN.md).
+- [Backend architecture](docs-backend-TARGET_ARCHITECTURE.md), [backend setup/tests](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/2788356e078e7ddf41f5167d3a75f6506529c381/backend/README.md), [API contracts](docs-backend-API_PLAN.md) and [infrastructure](docs-backend-INFRASTRUCTURE_PLAN.md).
 - [Product contract](docs-product-PRODUCT_CONTRACT.md), [feedback rules](docs-product-STATION_FUEL_FEEDBACK.md), [privacy/security](docs-security-SECURITY_PRIVACY.md) and [decisions](docs-planning-DECISIONS.md).
-- [Approved brand](docs-brand-IDENTITY.md), [native app icons](docs-brand-APP_ICONS.md) and [agent entry point](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/b5ae5d7c1a5f77d83285b7d891ac5ebce92bceca/AGENTS.md).
+- [Approved brand](docs-brand-IDENTITY.md), [native app icons](docs-brand-APP_ICONS.md) and [agent entry point](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/2788356e078e7ddf41f5167d3a75f6506529c381/AGENTS.md).
 
 ## Origin and license
 
-Based on [brazil-fuel-prices-app](https://github.com/AlexandreZanata/brazil-fuel-prices-app), commit `b8a52049e0294cd2d07612cedcc52b3017c5271e`. Existing modules, `com.anpfuel` and [MIT notices](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/b5ae5d7c1a5f77d83285b7d891ac5ebce92bceca/LICENSE) remain preserved. Production photos, credentials, contributor precise location and personal data do not belong in Git or public activity.
+Based on [brazil-fuel-prices-app](https://github.com/AlexandreZanata/brazil-fuel-prices-app), commit `b8a52049e0294cd2d07612cedcc52b3017c5271e`. Existing modules, `com.anpfuel` and [MIT notices](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/2788356e078e7ddf41f5167d3a75f6506529c381/LICENSE) remain preserved. Production photos, credentials, contributor precise location and personal data do not belong in Git or public activity.
 
 ## Imported Android documentation
 
@@ -45,7 +45,7 @@ The following original README describes the upstream Android application and its
 
 Open-source Android app to browse Brazilian ANP (National Petroleum Agency) weekly fuel price surveys — fully offline-capable, no backend required.
 
-**100% open source and free to use** under the [MIT License](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/b5ae5d7c1a5f77d83285b7d891ac5ebce92bceca/LICENSE). The only requirement when reusing or redistributing this project is to **reference the original source** — see [docs/license.md](docs-license.md).
+**100% open source and free to use** under the [MIT License](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/2788356e078e7ddf41f5167d3a75f6506529c381/LICENSE). The only requirement when reusing or redistributing this project is to **reference the original source** — see [docs/license.md](docs-license.md).
 
 ## Download
 
@@ -119,16 +119,16 @@ See [docs/data-sources.md](docs-data-sources.md) for column schemas and download
 | Document | Purpose |
 |----------|---------|
 | [docs/user-business-logic.md](docs-user-business-logic.md) | **Product contract** — user journeys, states, rules |
-| [docs/use-cases/](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/b5ae5d7c1a5f77d83285b7d891ac5ebce92bceca/docs/use-cases) | Detailed use cases (UC-001 … UC-015) |
+| [docs/use-cases/](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/2788356e078e7ddf41f5167d3a75f6506529c381/docs/use-cases) | Detailed use cases (UC-001 … UC-015) |
 | [docs/glossary.md](docs-glossary.md) | Domain language + business rules (BR-001 … BR-027) |
 | [docs/attribution.md](docs-attribution.md) | Third-party assets (fuel icons) |
-| [CHANGELOG.md](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/b5ae5d7c1a5f77d83285b7d891ac5ebce92bceca/CHANGELOG.md) | Release history |
+| [CHANGELOG.md](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/2788356e078e7ddf41f5167d3a75f6506529c381/CHANGELOG.md) | Release history |
 | [docs/architecture.md](docs-architecture.md) | Layers, packages, data flow, database |
 | [docs/tech-stack.md](docs-tech-stack.md) | **Definitive stack** — libraries and module deps |
 | [docs/adr/001-kotlin-compose-stack.md](docs-adr-001-kotlin-compose-stack.md) | Architecture decision record |
 | [docs/data-sources.md](docs-data-sources.md) | ANP file formats and URL patterns |
 | [docs/commit-conventions.md](docs-commit-conventions.md) | Git commit and PR standards |
-| [CONTRIBUTING.md](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/b5ae5d7c1a5f77d83285b7d891ac5ebce92bceca/CONTRIBUTING.md) | How to contribute — TDD, layers, i18n, PRs |
+| [CONTRIBUTING.md](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/2788356e078e7ddf41f5167d3a75f6506529c381/CONTRIBUTING.md) | How to contribute — TDD, layers, i18n, PRs |
 | [docs/license.md](docs-license.md) | MIT license — free use, attribution required |
 | [docs/play-store-listing.md](docs-play-store-listing.md) | Play Store listing draft (en + pt-BR) |
 | [docs/privacy-policy.md](docs-privacy-policy.md) | Privacy policy — no personal data collected |
@@ -151,7 +151,7 @@ Before implementing a feature:
 5. Add i18n keys for all user-visible strings
 6. Follow [commit conventions](docs-commit-conventions.md) (English, Conventional Commits)
 
-See **[CONTRIBUTING.md](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/b5ae5d7c1a5f77d83285b7d891ac5ebce92bceca/CONTRIBUTING.md)** for the full contributor guide.
+See **[CONTRIBUTING.md](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/2788356e078e7ddf41f5167d3a75f6506529c381/CONTRIBUTING.md)** for the full contributor guide.
 
 ### Quick start — compile locally
 
@@ -178,11 +178,11 @@ Validate a release locally:
 ./gradlew test                     # full unit test suite (all modules)
 ```
 
-See [CHANGELOG.md](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/b5ae5d7c1a5f77d83285b7d891ac5ebce92bceca/CHANGELOG.md) for version history.
+See [CHANGELOG.md](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/2788356e078e7ddf41f5167d3a75f6506529c381/CHANGELOG.md) for version history.
 
 ## License
 
-This project is released under the **[MIT License](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/b5ae5d7c1a5f77d83285b7d891ac5ebce92bceca/LICENSE)** — free for any use (personal, commercial, modification, distribution). The only obligation is **attribution**: keep the copyright notice and reference the [project origin](https://github.com/AlexandreZanata/TABELA-ANP-COMBUSTIVEIS).
+This project is released under the **[MIT License](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/2788356e078e7ddf41f5167d3a75f6506529c381/LICENSE)** — free for any use (personal, commercial, modification, distribution). The only obligation is **attribution**: keep the copyright notice and reference the [project origin](https://github.com/AlexandreZanata/TABELA-ANP-COMBUSTIVEIS).
 
 Full details, examples, and FAQ: **[docs/license.md](docs-license.md)**.
 

@@ -1,6 +1,6 @@
 # Local build — compile and run the app
 
-Instructions for developers to build the Android app on a workstation, aligned with [`.cursor/rules/`](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/b5ae5d7c1a5f77d83285b7d891ac5ebce92bceca/.cursor/rules) and [CONTRIBUTING.md](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/b5ae5d7c1a5f77d83285b7d891ac5ebce92bceca/CONTRIBUTING.md).
+Instructions for developers to build the Android app on a workstation, aligned with [`.cursor/rules/`](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/2788356e078e7ddf41f5167d3a75f6506529c381/.cursor/rules) and [CONTRIBUTING.md](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/2788356e078e7ddf41f5167d3a75f6506529c381/CONTRIBUTING.md).
 
 For **signed release** artifacts (APK/AAB, Play Store), see [release-build.md](docs-release-build.md).
 
@@ -96,13 +96,13 @@ Useful when working on a single layer:
 ./gradlew :app:compileDebugKotlin
 ```
 
-Layer boundaries are enforced by Gradle dependencies — see [architecture.md](docs-architecture.md) and [`.cursor/rules/project-stack-architecture.mdc`](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/b5ae5d7c1a5f77d83285b7d891ac5ebce92bceca/.cursor/rules/project-stack-architecture.mdc).
+Layer boundaries are enforced by Gradle dependencies — see [architecture.md](docs-architecture.md) and [`.cursor/rules/project-stack-architecture.mdc`](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/2788356e078e7ddf41f5167d3a75f6506529c381/.cursor/rules/project-stack-architecture.mdc).
 
 ## Checks before opening a PR
 
 Follow the same workflow as agents and contributors:
 
-1. **Use case documented** — [docs/use-cases/](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/b5ae5d7c1a5f77d83285b7d891ac5ebce92bceca/docs/use-cases) (no undocumented user flows)
+1. **Use case documented** — [docs/use-cases/](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/2788356e078e7ddf41f5167d3a75f6506529c381/docs/use-cases) (no undocumented user flows)
 2. **Domain terms** — [glossary.md](docs-glossary.md)
 3. **Domain tests first** (TDD) — `./gradlew :domain:test`
 4. **Full unit suite** — `./gradlew test`
@@ -143,8 +143,8 @@ Full steps: [release-build.md](docs-release-build.md).
 
 | Document | Purpose |
 |----------|---------|
-| [CONTRIBUTING.md](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/b5ae5d7c1a5f77d83285b7d891ac5ebce92bceca/CONTRIBUTING.md) | Contributor guide — TDD, layers, i18n, PRs |
+| [CONTRIBUTING.md](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/2788356e078e7ddf41f5167d3a75f6506529c381/CONTRIBUTING.md) | Contributor guide — TDD, layers, i18n, PRs |
 | [tech-stack.md](docs-tech-stack.md) | Libraries and versions (do not substitute) |
 | [architecture.md](docs-architecture.md) | Module layout and data flow |
 | [release-build.md](docs-release-build.md) | Signed APK/AAB for distribution |
-| [`.cursor/rules/`](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/b5ae5d7c1a5f77d83285b7d891ac5ebce92bceca/.cursor/rules) | Agent engineering contract (mirrors CONTRIBUTING) |
+| [`.cursor/rules/`](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/2788356e078e7ddf41f5167d3a75f6506529c381/.cursor/rules) | Agent engineering contract (mirrors CONTRIBUTING) |
