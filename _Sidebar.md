@@ -93,6 +93,14 @@
 - [docs-release-evidence-p09-t02-compatibility](docs-release-evidence-p09-t02-compatibility.md)
 - [docs-release-evidence-p09-t04-functional-planning](docs-release-evidence-p09-t04-functional-planning.md)
 - [docs-release-evidence-p09-t05-wiki-overview](docs-release-evidence-p09-t05-wiki-overview.md)
+- [docs-release-evidence-p10-t01-contract-harness](docs-release-evidence-p10-t01-contract-harness.md)
+- [docs-release-evidence-p10-t02-community-read-cache](docs-release-evidence-p10-t02-community-read-cache.md)
+- [docs-release-evidence-p10-t03-device-keys](docs-release-evidence-p10-t03-device-keys.md)
+- [docs-release-evidence-p10-t04-capture-ocr](docs-release-evidence-p10-t04-capture-ocr.md)
+- [docs-release-evidence-p10-t05-outbox-media](docs-release-evidence-p10-t05-outbox-media.md)
+- [docs-release-evidence-p10-t06-price-ui](docs-release-evidence-p10-t06-price-ui.md)
+- [docs-release-evidence-p10-t07-confirm-dispute](docs-release-evidence-p10-t07-confirm-dispute.md)
+- [docs-release-evidence-p10-t08-offline-release](docs-release-evidence-p10-t08-offline-release.md)
 - [docs-release-evidence-p13-t01-account-rules](docs-release-evidence-p13-t01-account-rules.md)
 - [docs-release-evidence-p13-t02a-account-service](docs-release-evidence-p13-t02a-account-service.md)
 - [docs-release-evidence-p13-t02b-pgstore](docs-release-evidence-p13-t02b-pgstore.md)
@@ -150,4 +158,4 @@
 - [docs-use-cases-uc-015-find-nearest-best-price-station](docs-use-cases-uc-015-find-nearest-best-price-station.md)
 - [docs-user-business-logic](docs-user-business-logic.md)
 
-_Source: AlexandreZanata/brazil-fuel-prices @ cb131b0e0e03de9c38eae7e9a16fca6d9c6c7255_
+_Source: AlexandreZanata/brazil-fuel-prices @ be680d1b3b6ec0a0bfd62a9945159ade8d920960_

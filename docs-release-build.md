@@ -105,4 +105,4 @@ GitHub Actions CI runs unit tests only. Signed release builds are **maintainer-l
 - [play-store-listing.md](docs-play-store-listing.md) — store copy draft (Phase 10.4)
 - [privacy-policy.md](docs-privacy-policy.md) — required for Play Store
 - [releases/v1.0.0.md](docs-releases-v1.0.0.md) — GitHub Release v1.0.0 draft notes (Phase 10.6)
-- [CONTRIBUTING.md](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/cb131b0e0e03de9c38eae7e9a16fca6d9c6c7255/CONTRIBUTING.md) — secrets policy
+- [CONTRIBUTING.md](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/be680d1b3b6ec0a0bfd62a9945159ade8d920960/CONTRIBUTING.md) — secrets policy
