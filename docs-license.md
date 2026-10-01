@@ -1,12 +1,12 @@
 # License
 
-**ANP Fuel Prices** is **100% open source** and **free to use** — for personal, educational, commercial, or any other purpose — under the [MIT License](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/9c090c6577b9cedb6119f9d5f8f8de96f2c6aa96/LICENSE).
+**ANP Fuel Prices** is **100% open source** and **free to use** — for personal, educational, commercial, or any other purpose — under the [MIT License](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bad31b79d6b83bf0fede7b456321f05846c2e06a/LICENSE).
 
 ## Summary
 
 | | |
 |---|---|
-| **License** | [MIT](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/9c090c6577b9cedb6119f9d5f8f8de96f2c6aa96/LICENSE) |
+| **License** | [MIT](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bad31b79d6b83bf0fede7b456321f05846c2e06a/LICENSE) |
 | **Cost** | Free — no fees, subscriptions, or usage limits |
 | **Source** | Fully open; you may inspect, fork, and modify the code |
 | **Your obligation** | **Attribution only** — reference the original project when you use or redistribute this software |
@@ -27,7 +27,7 @@ There are **no copyleft requirements**: you are not required to open-source your
 
 The **only mandatory requirement** is to **credit the original project**. When you distribute this software (or a substantial portion of it), you must:
 
-1. **Keep the copyright notice** and the MIT License text (see [LICENSE](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/9c090c6577b9cedb6119f9d5f8f8de96f2c6aa96/LICENSE)).
+1. **Keep the copyright notice** and the MIT License text (see [LICENSE](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bad31b79d6b83bf0fede7b456321f05846c2e06a/LICENSE)).
 2. **Reference the project origin** so users can find the upstream source.
 
 ### Recommended attribution
@@ -57,7 +57,7 @@ A link to the repository is enough; you do not need prior written approval from 
 |---|---|
 | **Repository** | https://github.com/AlexandreZanata/TABELA-ANP-COMBUSTIVEIS |
 | **Copyright holder** | Alexandre Zanata |
-| **License file** | [LICENSE](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/9c090c6577b9cedb6119f9d5f8f8de96f2c6aa96/LICENSE) |
+| **License file** | [LICENSE](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bad31b79d6b83bf0fede7b456321f05846c2e06a/LICENSE) |
 
 ## Third-party dependencies
 
@@ -67,8 +67,8 @@ This project uses open-source libraries (Kotlin, Jetpack Compose, Room, OkHttp, 
 
 The **application source code** is MIT-licensed. **Fuel price data** displayed in the app comes from [ANP](https://www.gov.br/anp) (Brazilian National Petroleum Agency) under open government data policies. If you redistribute ANP datasets, follow ANP's terms in addition to this project's license.
 
-See also: [Data attribution](Project-Overview.md#data-attribution) in the README.
+See also: [Data attribution](Home.md#data-attribution) in the README.
 
 ## No warranty
 
-The software is provided **"as is"**, without warranty of any kind. See the full [MIT License](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/9c090c6577b9cedb6119f9d5f8f8de96f2c6aa96/LICENSE) for the legal text.
+The software is provided **"as is"**, without warranty of any kind. See the full [MIT License](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bad31b79d6b83bf0fede7b456321f05846c2e06a/LICENSE) for the legal text.
