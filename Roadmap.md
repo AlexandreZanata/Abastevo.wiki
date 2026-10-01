@@ -4,7 +4,7 @@ Planning revision: 2026-09-30. Historical P01–P09 evidence is preserved in [pr
 
 ## How to execute
 
-Read [AGENTS](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/047a347ab9bdf85b15817e8c039ead52bf5b9109/AGENTS.md), [FAST_EXECUTION](docs-planning-FAST_EXECUTION.md), current [PROGRESS](docs-planning-PROGRESS.md) and the selected task. [DELIVERY_WORKFLOW](docs-planning-DELIVERY_WORKFLOW.md) and [CI_PLAN](docs-planning-CI_PLAN.md) govern one issue/atomic commit per task and one milestone/branch/draft PR per phase. Helpers and required Quick verification are active; protection was reverified on 2026-09-30. Historical task labels remain as original estimates where not individually reconciled; Git and linked evidence determine actual state.
+Read [AGENTS](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/fd3dbcd7e5eb7cd8b1ee6e58c72615156011bba9/AGENTS.md), [FAST_EXECUTION](docs-planning-FAST_EXECUTION.md), current [PROGRESS](docs-planning-PROGRESS.md) and the selected task. [DELIVERY_WORKFLOW](docs-planning-DELIVERY_WORKFLOW.md) and [CI_PLAN](docs-planning-CI_PLAN.md) govern one issue/atomic commit per task and one milestone/branch/draft PR per phase. Helpers and required Quick verification are active; protection was reverified on 2026-09-30. Historical task labels remain as original estimates where not individually reconciled; Git and linked evidence determine actual state.
 
 [Functional multiplatform delivery](docs-planning-MOBILE_DELIVERY_PLAN.md) is the new plan. **G09 is a deferred real-production RELEASE after G18, not an app-entry blocker.** App work requires **G09-LOCAL**: the locally validated corrections integrated with current-head required CI. Free email-code/Google/Apple accounts and 280-character comments are user-confirmed; future functionality is NOT IMPLEMENTED merely by this plan. Existing Android regression remains allowed at any time.
 
@@ -15,6 +15,59 @@ Tests have three levels: immediate targeted task/risk checks; specialized phase 
 Completed backend phase history remains P01–P08 → P09 local rehearsal/corrections. Next: **G09-LOCAL → P12 → P13 → P14 → P15 → P16 → P10 local integration → P17 → P18/G18 → P09/G09 real production release → P10-T09 public pilot → P11 optional paid benefits**. Preserve IDs; dependency order controls execution. P11-T02 account linking is superseded by free P13. No real production deployment or stable release is authorized by a merged plan.
 
 Existing phase tasks below retain their detailed scoped checks; “all earlier phase gates” means this dependency graph, not ascending phase number or a dependency on deferred G09. Elapsed dates/costs are not invented. Split oversized tasks into letter-suffixed IDs with explicit acceptance before coding. New owning tasks must introduce/document executable acceptance commands when the plan names a descriptive gate.
+
+## P00 — Project identity documentation and visual preview
+
+Entry: maintainer-selected name/logo (2026-10-01). Exit: publish the approved identity/assets/README via guarded phase merge and wiki mirror. Maintainer approved V2 publication on 2026-10-01. This task does not block or alter the ongoing functional phase.
+
+<a id="p00-t01"></a>
+
+### P00-T01 — abastevo identity and README artwork proposal
+
+- **ID / priority / status:** P00-T01 / MUST / LOCAL_DONE — APPROVED_FOR_PUBLICATION.
+- **Goal:** Reflect the selected abastevo name and supplied logo in current documentation; prepare one minimal professional README banner.
+- **Why:** Replace the provisional project name with the maintainer's chosen identity.
+- **Inputs:** Maintainer's 2026-10-01 request and attached logo; docs/brand/IDENTITY.md; existing attribution/rights notices.
+- **Files/areas expected:** README/TRADEMARKS; current product docs/decisions; docs/assets/brand; local README.brand-preview.md.
+- **Dependencies:** No runtime dependency; isolated worktree while P17 occupies the primary checkout.
+- **Tests first:** Inspect original logo and current naming references; verify exact source-byte copy, banner wordmark/legibility, image links and unchanged source/license files.
+- **Implementation outline:** Preserve the supplied logo source; use built-in imagegen for a white-space composition with lowercase wordmark; record exact prompt/provenance and show the banner before adoption.
+- **Acceptance criteria:** Selected name recorded; one usable visual draft and README preview shown for approval. No premature published banner or runtime/package rename.
+- **Validation commands:** `git diff --check`; scoped Markdown-link/image inspection, source hash equality and changed-file review. No backend/Android aggregate suite for docs/assets.
+- **Risks:** Misrepresenting draft art as approved; disturbing the occupied phase checkout; changing historic attribution.
+- **Rollback/Recovery:** Keep original/logo history and isolated edits; discard only owned draft files if requested.
+- **Definition of done:** Local draft validated and delivered; visual approval/publication are separate pending states. No remote issue/PR/wiki operation during preview.
+
+<a id="p00-t02"></a>
+
+### P00-T02 — Vectorize the original abastevo logo for app assets
+
+- **ID / priority / status:** P00-T02 / MUST / LOCAL_DONE (assets only; not runtime-integrated).
+- **Goal:** Save a scalable native-vector rendition of the supplied original logo for future app use.
+- **Why:** Avoid scaling a fixed-resolution PNG in future branding work.
+- **Inputs:** Original logo asset and maintainer request 2026-10-01; docs/brand/IDENTITY.md.
+- **Files/areas expected:** docs/assets/brand vector master/platform exports; usage/evidence notes.
+- **Dependencies:** Supplied logo selected; no dependency on README banner approval.
+- **Tests first:** Inspect alpha/contours and color folds; render fidelity/size checks; reject embedded raster, unsafe SVG and external references.
+- **Implementation outline:** Trace cleaned contours as curves, reconstruct native gradients and preserve transparent negative space; validate platform exports.
+- **Acceptance criteria:** Genuine vector geometry, recognizably faithful silhouette/gradients, original source preserved and future app import instructions.
+- **Validation commands:** SVG XML/path inspection, Inkscape render/export and visual checks; git diff --check and scoped secret review. No aggregate runtime tests for assets.
+- **Risks:** Posterized color bands, raster embedding, altered silhouette or falsely claiming pixel-exact lossless recovery from PNG.
+- **Rollback/Recovery:** Keep original PNG and use versioned generated filenames; do not replace active launcher assets.
+- **Definition of done:** Assets validated and saved locally with provenance; runtime adoption and remote publication remain separate.
+
+<a id="p00-t03"></a>
+
+### P00-T03 — Reference lettering and native-vector README composition
+
+- **ID / priority / status:** P00-T03 / MUST / LOCAL_DONE — APPROVED_FOR_PUBLICATION.
+- **Goal:** Publish reference lettering and the combined native-vector README composition.
+- **Dependencies:** P00-T02; maintainer publication approval 2026-10-01.
+- **Acceptance criteria:** Eight faithful uppercase glyphs, native paths, unchanged logo geometry, approved V2 SVG embedded in README.
+- **Validation commands:** SVG safety/geometry/hash checks; Inkscape renders; local links and git diff --check; phase quick gate through finish.
+- **Scope:** Trace only the reference ABASTEVO text; combine it with the unchanged P00-T02 SVG logo in the existing horizontal README layout. No source/runtime changes or remote publication.
+- **Acceptance/checks:** Preserve eight uppercase glyphs/counters, native paths without raster/font/external content, unchanged logo hash, render/visual comparison, local links, whitespace and scoped secret review. Present the revised preview for visual approval.
+- **Evidence:** docs/brand/IDENTITY.md and docs/assets/brand wordmark provenance; no backend/mobile aggregate tests for artwork.
 
 ## P01 — Backend foundations
 
@@ -2164,4 +2217,3 @@ Exit gate: **G18: integrated functional Android/iOS candidate accepted locally; 
 - [ ] Load/fault/cache tests meet accepted capacity and freshness budgets.
 - [ ] Operator can deploy, monitor, moderate, revoke, rollback and restore using tested runbooks.
 - [ ] G18 functional Android/iOS acceptance is integrated; release evidence signed off; public P10-T09 pilot may start.
-

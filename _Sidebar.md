@@ -23,6 +23,7 @@
 - [docs-adr-014-functional-app-before-production-release](docs-adr-014-functional-app-before-production-release.md)
 - [docs-adr-015-kotlin-multiplatform-shared-domain](docs-adr-015-kotlin-multiplatform-shared-domain.md)
 - [docs-architecture](docs-architecture.md)
+- [docs-assets-brand-README](docs-assets-brand-README.md)
 - [docs-assets-flags-ATTRIBUTION](docs-assets-flags-ATTRIBUTION.md)
 - [docs-attribution](docs-attribution.md)
 - [docs-backend-ANP_INGESTION](docs-backend-ANP_INGESTION.md)
@@ -35,6 +36,7 @@
 - [docs-backend-TARGET_ARCHITECTURE](docs-backend-TARGET_ARCHITECTURE.md)
 - [docs-backend-TEST_STRATEGY](docs-backend-TEST_STRATEGY.md)
 - [docs-backend-TOOLCHAIN](docs-backend-TOOLCHAIN.md)
+- [docs-brand-IDENTITY](docs-brand-IDENTITY.md)
 - [docs-commit-conventions](docs-commit-conventions.md)
 - [docs-data-sources](docs-data-sources.md)
 - [docs-glossary](docs-glossary.md)
@@ -86,6 +88,7 @@
 - [docs-release-build](docs-release-build.md)
 - [docs-release-evidence-G09](docs-release-evidence-G09.md)
 - [docs-release-evidence-g09-historical-4ce5aaf](docs-release-evidence-g09-historical-4ce5aaf.md)
+- [docs-release-evidence-p00-brand-publication](docs-release-evidence-p00-brand-publication.md)
 - [docs-release-evidence-p08-t04-restore-drill](docs-release-evidence-p08-t04-restore-drill.md)
 - [docs-release-evidence-p08-t07-load](docs-release-evidence-p08-t07-load.md)
 - [docs-release-evidence-p08-t08-security](docs-release-evidence-p08-t08-security.md)
@@ -163,4 +166,4 @@
 - [docs-use-cases-uc-015-find-nearest-best-price-station](docs-use-cases-uc-015-find-nearest-best-price-station.md)
 - [docs-user-business-logic](docs-user-business-logic.md)
 
-_Source: AlexandreZanata/brazil-fuel-prices @ 047a347ab9bdf85b15817e8c039ead52bf5b9109_
+_Source: AlexandreZanata/brazil-fuel-prices @ fd3dbcd7e5eb7cd8b1ee6e58c72615156011bba9_

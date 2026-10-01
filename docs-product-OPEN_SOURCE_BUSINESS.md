@@ -1,6 +1,6 @@
 # Open source and business boundaries
 
-Status: planning. Preserve the existing MIT license and attribution. Product/brand “Postô” is provisional; do not rename packages, publish a new app identity or register marks/domains in this task.
+Status: planning. Preserve the existing MIT license and attribution. The project name is **abastevo**, selected on 2026-10-01; the maintainer supplied its logo. The README composition is pending visual approval. This documentation task does not rename packages, publish a new mobile app identity or register marks/domains.
 
 ## Free product and hosted value
 
@@ -10,7 +10,7 @@ A future API/fleet/merchant offering needs validation of demand, data licensing,
 
 ## License and contributions
 
-The actual [MIT license](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/047a347ab9bdf85b15817e8c039ead52bf5b9109/LICENSE) is authoritative; preserve its copyright and permission notices. A repository hyperlink alone does not replace those notices. The [OSI MIT text](https://opensource.org/license/mit) supports commercial reuse under its terms. Past MIT distributions retain those granted rights; a new licensing decision cannot erase them.
+The actual [MIT license](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/fd3dbcd7e5eb7cd8b1ee6e58c72615156011bba9/LICENSE) is authoritative; preserve its copyright and permission notices. A repository hyperlink alone does not replace those notices. The [OSI MIT text](https://opensource.org/license/mit) supports commercial reuse under its terms. Past MIT distributions retain those granted rights; a new licensing decision cannot erase them.
 
 Current recommendation: keep MIT during backend MVP development to avoid an accidental mixed-license boundary. Decision pending before accepting contributions under any changed terms: MIT throughout versus Apache-2.0 client/new code versus AGPL-3.0 backend. Evaluate network-copyleft obligations, dependency compatibility, copyright ownership and contributor consent with qualified review before any change. No relicensing is performed here.
 
@@ -30,4 +30,4 @@ Keep private: production database, personal data, evidence photos, signing keys,
 
 Play Billing integration is LATER; backend verifies purchase state against the provider and translates it to Entitlement. Never accept a client `isPremium` flag as authorization. Handle renewals, revocations, replay and reconciliation before selling hosted access. Account linking preserves contributor identity only after proofs; a paid account does not inherit unrelated reputation.
 
-Brand/trademark is separate from software license. [TRADEMARKS.md](Trademarks.md) records provisional status without claiming an unverified registration. Revenue experiments must cover measured hosting/operation costs and maintain a credible free product. No prices or revenue forecasts are invented in this plan.
+Brand/trademark is separate from software license. [TRADEMARKS.md](Trademarks.md) records the selected project identity without claiming an unverified registration. Revenue experiments must cover measured hosting/operation costs and maintain a credible free product. No prices or revenue forecasts are invented in this plan.
