@@ -69,12 +69,17 @@
 - [docs-mobile-p22-t02-ratings-comments-votes](docs-mobile-p22-t02-ratings-comments-votes.md)
 - [docs-mobile-p22-t03-moderation-support](docs-mobile-p22-t03-moderation-support.md)
 - [docs-mobile-p22-t04-abuse-acceptance](docs-mobile-p22-t04-abuse-acceptance.md)
+- [docs-mobile-p23-t01-return-flows](docs-mobile-p23-t01-return-flows.md)
+- [docs-mobile-p23-t02-onboarding-rules](docs-mobile-p23-t02-onboarding-rules.md)
+- [docs-mobile-p23-t03-metrics-operations](docs-mobile-p23-t03-metrics-operations.md)
+- [docs-mobile-p23-t04-community-rehearsal](docs-mobile-p23-t04-community-rehearsal.md)
 - [docs-operator-access](docs-operator-access.md)
 - [docs-operator-backup](docs-operator-backup.md)
 - [docs-operator-deploy](docs-operator-deploy.md)
 - [docs-operator-edge-cache](docs-operator-edge-cache.md)
 - [docs-operator-feedback-moderation](docs-operator-feedback-moderation.md)
 - [docs-operator-monitoring](docs-operator-monitoring.md)
+- [docs-operator-pilot-city](docs-operator-pilot-city.md)
 - [docs-operator-recovery](docs-operator-recovery.md)
 - [docs-operator-retention](docs-operator-retention.md)
 - [docs-planning-BASELINE_VALIDATION](docs-planning-BASELINE_VALIDATION.md)
@@ -105,6 +110,7 @@
 - [docs-play-store-listing](docs-play-store-listing.md)
 - [docs-privacy-policy](docs-privacy-policy.md)
 - [docs-product-COMMUNITY_EXPERIENCE](docs-product-COMMUNITY_EXPERIENCE.md)
+- [docs-product-COMMUNITY_METRICS](docs-product-COMMUNITY_METRICS.md)
 - [docs-product-COMMUNITY_MODERATION](docs-product-COMMUNITY_MODERATION.md)
 - [docs-product-OPEN_SOURCE_BUSINESS](docs-product-OPEN_SOURCE_BUSINESS.md)
 - [docs-product-PRODUCT_CONTRACT](docs-product-PRODUCT_CONTRACT.md)
@@ -195,4 +201,4 @@
 - [docs-use-cases-uc-015-find-nearest-best-price-station](docs-use-cases-uc-015-find-nearest-best-price-station.md)
 - [docs-user-business-logic](docs-user-business-logic.md)
 
-_Source: AlexandreZanata/brazil-fuel-prices @ cdd395fb33a65e25fca285547e3854ee818c1126_
+_Source: AlexandreZanata/brazil-fuel-prices @ b4f664e6b12cb3e053dff6aeb84607dd5dbe5d62_
