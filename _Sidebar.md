@@ -73,6 +73,10 @@
 - [docs-mobile-p23-t02-onboarding-rules](docs-mobile-p23-t02-onboarding-rules.md)
 - [docs-mobile-p23-t03-metrics-operations](docs-mobile-p23-t03-metrics-operations.md)
 - [docs-mobile-p23-t04-community-rehearsal](docs-mobile-p23-t04-community-rehearsal.md)
+- [docs-mobile-p24-t01-device-matrix](docs-mobile-p24-t01-device-matrix.md)
+- [docs-mobile-p24-t02-usability-accessibility](docs-mobile-p24-t02-usability-accessibility.md)
+- [docs-mobile-p24-t03-performance-memory](docs-mobile-p24-t03-performance-memory.md)
+- [docs-mobile-p24-t04-security-signoff](docs-mobile-p24-t04-security-signoff.md)
 - [docs-operator-access](docs-operator-access.md)
 - [docs-operator-backup](docs-operator-backup.md)
 - [docs-operator-deploy](docs-operator-deploy.md)
@@ -172,6 +176,7 @@
 - [docs-release-evidence-p18-t01-feature-matrix](docs-release-evidence-p18-t01-feature-matrix.md)
 - [docs-release-evidence-p18-t02-performance-baselines](docs-release-evidence-p18-t02-performance-baselines.md)
 - [docs-release-evidence-p18-t03-security-signoff](docs-release-evidence-p18-t03-security-signoff.md)
+- [docs-release-evidence-p24-g24-user-acceptance](docs-release-evidence-p24-g24-user-acceptance.md)
 - [docs-releases-v1.0.0](docs-releases-v1.0.0.md)
 - [docs-releases-v2.0.0](docs-releases-v2.0.0.md)
 - [docs-releases-v3.0.0](docs-releases-v3.0.0.md)
@@ -201,4 +206,4 @@
 - [docs-use-cases-uc-015-find-nearest-best-price-station](docs-use-cases-uc-015-find-nearest-best-price-station.md)
 - [docs-user-business-logic](docs-user-business-logic.md)
 
-_Source: AlexandreZanata/brazil-fuel-prices @ b4f664e6b12cb3e053dff6aeb84607dd5dbe5d62_
+_Source: AlexandreZanata/brazil-fuel-prices @ aedfdd369f128e3e147adad2f2e7404ce63c49a7_
