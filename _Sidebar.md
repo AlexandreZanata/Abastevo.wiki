@@ -118,6 +118,7 @@
 - [docs-product-COMMUNITY_METRICS](docs-product-COMMUNITY_METRICS.md)
 - [docs-product-COMMUNITY_MODERATION](docs-product-COMMUNITY_MODERATION.md)
 - [docs-product-LANDING_CONTENT_CONTRACT](docs-product-LANDING_CONTENT_CONTRACT.md)
+- [docs-product-LANDING_GUIDES_CONTRACT](docs-product-LANDING_GUIDES_CONTRACT.md)
 - [docs-product-OPEN_SOURCE_BUSINESS](docs-product-OPEN_SOURCE_BUSINESS.md)
 - [docs-product-PRODUCT_CONTRACT](docs-product-PRODUCT_CONTRACT.md)
 - [docs-product-STATION_FUEL_FEEDBACK](docs-product-STATION_FUEL_FEEDBACK.md)
@@ -183,6 +184,7 @@
 - [docs-release-evidence-p18-t03-security-signoff](docs-release-evidence-p18-t03-security-signoff.md)
 - [docs-release-evidence-p24-g24-user-acceptance](docs-release-evidence-p24-g24-user-acceptance.md)
 - [docs-release-evidence-p25-static-landing](docs-release-evidence-p25-static-landing.md)
+- [docs-release-evidence-p26-landing-guides](docs-release-evidence-p26-landing-guides.md)
 - [docs-releases-v1.0.0](docs-releases-v1.0.0.md)
 - [docs-releases-v2.0.0](docs-releases-v2.0.0.md)
 - [docs-releases-v3.0.0](docs-releases-v3.0.0.md)
@@ -212,4 +214,4 @@
 - [docs-use-cases-uc-015-find-nearest-best-price-station](docs-use-cases-uc-015-find-nearest-best-price-station.md)
 - [docs-user-business-logic](docs-user-business-logic.md)
 
-_Source: AlexandreZanata/brazil-fuel-prices @ a3c1eb350775d7505693cf464c45d3dd14c4e097_
+_Source: AlexandreZanata/brazil-fuel-prices @ 938fc1f408de5c5679e9436ae352282616984848_
