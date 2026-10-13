@@ -4,6 +4,24 @@ State: **LOCAL_DONE — APPROVED**, 2026-10-05. Scope: documentation and two sta
 
 This contract freezes what P25-T02–T05 build. Changing copy, section order, tokens or a claim class goes back through this document first.
 
+## Typography amendment — user decision 2026-10-11
+
+For the landing, use **Manrope** for headings, CTAs, navigation, cards, prices and
+emphasis (700/800 for headings and 700 for prices); use **Source Sans 3** for
+long text, descriptions, FAQ answers, legal copy and informational subtitles
+(400/500). This supersedes the system-only family row below. Self-host official
+variable WOFF2 Latin/Latin Extended subsets, with `font-display: swap`, system
+fallbacks, content-hash filenames and original SIL OFL 1.1 notices. Preserve the
+approved vector wordmark; this does not authorize changing mobile typography.
+Need/license/security provenance: `landing/static/assets/fonts/provenance.json`.
+No runtime font CDN, new package or tracker is added. Include font bytes in
+initial-transfer measurement and inspect layout/contrast after loading/fallback.
+
+The follow-up visual/tutorial request uses branch `landing`; see the
+[bounded redesign plan](docs-planning-LANDING_REDESIGN_EXECUTION_PLAN.md).
+The home opening introduces the genuine app gallery and tutorial section.
+Only actual app captures may appear in mockups or step walkthroughs.
+
 ## Page inventory
 
 | Path | Purpose | Indexed / sitemap | Notes |
@@ -12,9 +30,32 @@ This contract freezes what P25-T02–T05 build. Changing copy, section order, to
 | `/privacidade/` | Privacy statement (B-BR-L07) | Yes / Yes | Derived from maintained policy; see [Legal pages](#legal-pages-b-br-l07) |
 | `/excluir-conta/` | Web path to request account/data deletion | Yes / Yes | Required by Google Play for apps with account creation |
 | `/termos/` | Community terms | Yes / Yes | Reporting/moderation rules from the moderation policy |
+| `/guias/` + 3 evergreen guides | Education (P26) | Yes / Yes | Retained unchanged by the redesign |
+| `/como-usar/` | Tutorial hub: grouped chapter links, step counts, availability labels | Yes / Yes | New in redesign (LR15); crawlable links, no placeholders |
+| `/como-usar/<slug>/` | 30 chapters, one per TU01–TU30 slug frozen in the [tutorial catalog](docs-product-LANDING_MOBILE_TUTORIAL_CATALOG.md) | Yes / Yes | New in redesign (LR16–LR24); pending chapters show a factual note, never invented screens |
 | `/404.html` | Real 404 | No / No | Short message with links to home and repository |
 
 Not in scope: blog, city pages, translations, dashboards, forms, analytics, newsletter.
+
+## Information architecture freeze (LR02) — 2026-10-11
+
+Home section order for the redesign (plan §Visual direction): compact header →
+text hero with an authentic Android-home mockup (LH01 amendment below) → quiet principles strip → app gallery
+(`#aplicativo`, existing anchor kept) → feature stories → tutorial teaser
+(`#tutoriais`, new) → source explanation (`#fontes`, new) → project/privacy
+(`#o-projeto`, existing anchor kept) → FAQ (`#faq`, new) → availability
+(`#disponibilidade`, new) → footer. Existing anchors `#como-funciona` and
+`#aplicativo`/`#o-projeto` keep their names; new anchors land with their
+sections (LR10–LR12/LR15), never as empty targets.
+
+Chapter slugs are frozen to the parenthesized slug in each TU01–TU30 catalog
+heading (e.g. TU02 → `/como-usar/escolher-cidade/`); never renumber chapters,
+never add city/keyword doorway pages. Hub groups: driver/discovery
+(TU01–TU10), accounts/participation (TU11–TU21), representatives/tools
+(TU22–TU28), help/offline (TU29–TU30). Availability labels: chapter headers
+use `Disponível` (captured), `Em breve` (accepted capture, chapter pending) or
+`Planejado` (gated per LR01); the prelaunch store notice stays
+`Em breve na Google Play` (plain text, B-BR-L03) until a verified listing.
 
 ## Verified-feature inventory and claim classes
 
@@ -33,7 +74,7 @@ Public wording follows the class of each capability. Classes are checked against
 | Optional one-shot device location, navigation to Maps/Waze, local price-drop alerts | README imported features | E1 |
 | Community price observations, source/date/condition display, “unknown/disputed” outcomes | [Product contract](docs-product-PRODUCT_CONTRACT.md), PROGRESS P19–P24 | E2 |
 | Photo contribution with private evidence limited to 24 hours | [Local media policy](docs-security-LOCAL_MEDIA_LOCATION_POLICY.md), PROGRESS P21 | E2 |
-| Free accounts (email code, Google, Apple), ratings, 280-character comments, votes, reports | [Free account access](docs-security-FREE_ACCOUNT_ACCESS.md), [moderation policy](docs-product-COMMUNITY_MODERATION.md), PROGRESS P22 | E2 |
+| Free accounts (username + saved account key; provider/email paths code-present but device-gated, tutorials pending proof), ratings, 280-character comments, votes, reports | [Free account access](docs-security-FREE_ACCOUNT_ACCESS.md), [moderation policy](docs-product-COMMUNITY_MODERATION.md), PROGRESS P22, LR01 route audit (`AuthViewModel`, `AnpNavGraph`) | E2 |
 | Paid optional hosted benefits | Product contract (LATER) | P — not mentioned except the “payment never buys trust” commitment |
 | Ethanol-versus-gasoline comparison | No verified feature | Excluded from copy and FAQ until a feature exists |
 | “Cheapest near me”, savings figures, coverage claims, user counts, ratings | No evidence | Forbidden (B-BR-L01) |
@@ -44,10 +85,11 @@ Frozen strings for the home page. Section order matches the [wireframes](#visual
 
 **Title** (50 characters): `abastevo | Preços de combustíveis com a comunidade`
 **Meta description** (146 characters): `Projeto de código aberto para consultar preços de combustíveis com fonte e data visíveis, separando observações da comunidade e referências da ANP.`
-**H1:** `abastevo: preços de combustíveis com a comunidade`
-**Lead:** `Um projeto de código aberto para consultar preços de combustíveis em postos brasileiros, com a fonte e a data de cada informação sempre visíveis. Comunidade e ANP aparecem separadas: uma nunca substitui a outra.`
+**H1 (user review):** `Mais informação para quem vive na estrada.` (last line green)
+**Lead:** `Encontre preços de combustíveis, veja dados da ANP e conte com a comunidade de motoristas.`
 **Status line:** `Em desenvolvimento. O aplicativo para Android ainda não foi publicado.`
-**Primary link:** `Ver no GitHub` → repository (ordinary link; same tab).
+**Hero buttons:** `Ver no GitHub` (open-source project, official CC0 GitHub mark, new tab) + `Em breve no Google Play` (honest non-link pill in prelaunch with official CC0 Play mark; verified store link only when published, new tab). No cheapest/savings/coverage/ranking promises anywhere: "melhor preço", "pagando menos", station counts, live maps and ratings are forbidden. Illustrated scenery and map lights are decorative, never station coordinates or coverage evidence.
+**Secondary action:** `Copiar link` copies the repository URL without navigation.
 **Store notice [prelaunch]:** `Em breve na Google Play` (plain text). **[published]:** `Ver na Google Play`, one link or the official badge, in one place only.
 
 **Illustrative comparison** (heading `Comunidade e ANP, lado a lado`; label `Exemplo ilustrativo · dados fictícios`): two cards with the fictional place `Posto Exemplo` and the fictional value `R$ X,XX`; the community card reads `Observação enviada por pessoa · há algumas horas · apoio visível`; the ANP card reads `Levantamento publicado pela ANP · semana da pesquisa · não é preço da bomba agora`. Example values are always visibly fictional (no realistic price); text alternative: “Exemplo ilustrativo com dados fictícios: a mesma pergunta respondida pela comunidade e pela referência da ANP.”
@@ -98,7 +140,7 @@ Evaluate the chosen host against these before publication (document the verifica
 
 ## Visual contract
 
-Maintainer-reviewable static artifacts: [375 px wireframe](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/938fc1f408de5c5679e9436ae352282616984848/docs/assets/landing/wireframe-375.svg) and [1280 px wireframe](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/938fc1f408de5c5679e9436ae352282616984848/docs/assets/landing/wireframe-1280.svg). They are low-fidelity (structure, hierarchy, copy), generated as plain SVG with no script, font file, image or external reference, and are **not** the final visual style. Layout decisions captured there:
+Maintainer-reviewable static artifacts: [375 px wireframe](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/68483db9ffb6c3a440c1af875ecefdcd873d136b/docs/assets/landing/wireframe-375.svg) and [1280 px wireframe](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/68483db9ffb6c3a440c1af875ecefdcd873d136b/docs/assets/landing/wireframe-1280.svg). They are low-fidelity (structure, hierarchy, copy), generated as plain SVG with no script, font file, image or external reference, and are **not** the final visual style. Layout decisions captured there:
 
 - Mobile: one column; header logo plus three anchor links in a row (no JS); hero, comparison cards stacked, three step cards stacked, optional profiles as a list, project block with privacy summary card, app card, FAQ as full-width disclosures, quiet footer.
 - Desktop: content width about 60 rem (960 px); hero with the illustrative comparison beside the introduction; three columns for “Como funciona” and “Para quem é”; project block as two columns; app and FAQ side by side.
@@ -137,11 +179,48 @@ Contrast ratios computed from the WCAG relative-luminance formula on 2026-10-05:
 | `#7b87a3` interactive boundary on white | 3.60 | Non-text 3 |
 | `#c5cee0` decorative outline on white | 1.58 | Decorative only; never the sole indicator of a control |
 
-**Dark appearance: not in P25.** The approved wordmark is navy and the project has no dark-background logo variant; creating one would invent brand artwork. Automatic dark mode is deferred until an approved variant exists. This resolves the plan's conditional dark-scheme allowance.
+**Dark appearance (fused Codex grayscale, owner-authorized 2026-10-11/12):**
+the site follows the OS scheme with a header toggle and persisted choice;
+the navy wordmark is shown through a CSS presentation filter only in dark
+mode because no light-background wordmark variant exists. Measured dark
+pairs AA (body 19.08, muted 10.48, links 17.47, dark-text-on-button 16.13).
+
+**New-tab policy:** store and GitHub CTA buttons open a new tab with
+`rel="noopener"`; text and legal links keep same-tab navigation.
+
+## Visual revision (LR03) — 2026-10-11
+
+Composition reference: `docs/assets/landing/redesign-20261011/landing-reference-v2.html`
+(authored HTML/CSS with unmodified app PNGs; the AI-generated concept is
+superseded and excluded). It is a reference, not production markup.
+
+Explicit supersessions of the P25 flat contract above:
+
+| Old token | Revised value | Scope |
+|---|---|---|
+| Content width ~60 rem (960 px) | 1152 px max, 32 px gutters (measured from reference) | Desktop layout |
+| System font stack | Manrope (headings/CTAs/nav/cards/prices, 700/800, 700 prices) + Source Sans 3 (prose/FAQ/legal, 400/500), self-hosted WOFF2, swap fallback (see Typography amendment) | Type |
+| No shadows | One soft device-frame shadow only (`0 16px 24px #0b184915`); content cards stay flat | Gallery/tutorial phone frames |
+| 8/12 px radii | 16 px gallery cards, 20 px tutorial visual, 23–29 px device frames | Frames |
+| `--text-muted #44506b`, `--surface #f5f8fc` | Muted `#53617b`, pale `#f4f7fc`, line `#dce3ee`, teal `#03664b` (same as `--green-text`), red `#df231b` for tutorial overlays only | Palette |
+| H1 2–2.75 rem fluid | H1 56 px desktop / 32–40 px mobile, body 18 px, section H2 30–36 px (measured from reference; verify at LR10–LR12) | Scale |
+
+Measured WCAG contrast (relative-luminance formula, 2026-10-11): navy on
+white 16.92 / on pale 15.76; muted on white 6.24 / on pale 5.81; blue on
+white 8.12; teal on white 6.99 / on pale 6.51 / on `#edf6f2` 6.34; white CTA
+text on blue 8.12. All meet AA text 4.5. Red `#df231b` is never body text.
+
+Logo provenance: brand SVGs under `docs/assets/brand/` used verbatim (reference
+`209 px` header / `145 px` footer wordmark widths are measured, not new
+artwork). Prototype deviations kept out of production: red focus ring and
+tutorial overlay red stay prototype-only; production keeps the 3 px `--link`
+focus ring. No phone mockup in the hero; device frames only in gallery and
+tutorial sections. Wireframes `wireframe-375.svg`/`wireframe-1280.svg` remain
+the approved low-fi structure; this revision changes style tokens, not layout.
 
 ## Identity assets
 
-Use only approved sources under `docs/assets/brand/`: [logo SVG](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/938fc1f408de5c5679e9436ae352282616984848/docs/assets/brand/abastevo-logo.svg), [wordmark SVG](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/938fc1f408de5c5679e9436ae352282616984848/docs/assets/brand/abastevo-wordmark.svg), [app icon SVG](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/938fc1f408de5c5679e9436ae352282616984848/docs/assets/brand/abastevo-app-icon.svg) and [1024 px icon PNG](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/938fc1f408de5c5679e9436ae352282616984848/docs/assets/brand/abastevo-app-icon-1024.png). T04 derives the favicon set (SVG, ICO, 180, 192, 512), `site.webmanifest` icons and the 1200×630 social image from them with recorded provenance; no new logo, lettering or illustration is created.
+Use only approved sources under `docs/assets/brand/`: [logo SVG](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/68483db9ffb6c3a440c1af875ecefdcd873d136b/docs/assets/brand/abastevo-logo.svg), [wordmark SVG](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/68483db9ffb6c3a440c1af875ecefdcd873d136b/docs/assets/brand/abastevo-wordmark.svg), [app icon SVG](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/68483db9ffb6c3a440c1af875ecefdcd873d136b/docs/assets/brand/abastevo-app-icon.svg) and [1024 px icon PNG](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/68483db9ffb6c3a440c1af875ecefdcd873d136b/docs/assets/brand/abastevo-app-icon-1024.png). T04 derives the favicon set (SVG, ICO, 180, 192, 512), `site.webmanifest` icons and the 1200×630 social image from them with recorded provenance; no new logo, lettering or illustration is created.
 
 ## Approvals and open inputs
 
@@ -150,3 +229,86 @@ Required before T02 opens: **D-L05** (maintainer reviews the wireframes, copy de
 ## Validation record
 
 Checks run for this docs-only task: local link and anchor check of this contract and the plan; SVG well-formedness and absence of script/image/external references in both wireframes; rendered-image inspection of both wireframes at their native widths; contrast computation as listed; character counts of title and description; repository, redirect, releases and registry observations dated above; `git diff --check` and scoped secret/private-data review. No browser acceptance, runtime or publication check is claimed.
+
+## LH01 visual amendment — 2026-10-11
+
+LH04 synchronization (2026-10-12, explicit user instruction): adopt the text,
+GitHub/Google Play two-line action buttons and four-point hero strip from the
+local 8099 preview (landing-refresh df2b992). Keep LH01–LH03 authentic mockup,
+six illustrations, external source badges and grayscale theme. Header links
+remain accessible through a native disclosure when the action buttons occupy
+the header row. Prelaunch Play treatment is a non-link status; only the verified
+published build state may turn it into a store link. GitHub opens a separate
+tab with noopener and retains a usable accessible name at narrow widths.
+
+The maintainer explicitly replaces the illustrative comparison in the opening
+with a professional responsive Android mockup using the real home capture.
+This supersedes the prior no-phone opening and illustrative comparison copy
+for this block only. B-BR-L01/L02 and BUC-L01/L02 remain: original app pixels,
+source/week context, explicit development status, no invented prices or live
+map claims. Generated cartography is decorative and labelled illustrative;
+ANP and community callouts remain semantic HTML. The existing source section
+continues to explain the distinction. Theme preference stores only light/dark
+locally, with system default and graceful storage-failure handling.
+
+
+LH03 refinement (2026-10-12, explicit user instruction): replace dark navy/blue
+theme surfaces and accents with black/grayscale surfaces and prominent white
+text. Exactly one theme action icon is visible at any time on desktop/mobile.
+Regenerate the check/clock and contribution-camera artwork, then normalize solid
+ink and trace actual SVG geometry so alpha holes, dark smudges and blurred marks
+cannot appear in the final pictograms. Original PNG inputs remain documented.
+
+LH02 refinement (same user session): the desktop artwork occupies the same grid
+row and exact height as the headline/description. Both semantic source badges
+sit below the artwork, outside the phone screen. Background uses an artistic
+Brazil silhouette with symbolic station lights, without asserting app coverage.
+Six generated-then-traced SVG pictograms illustrate consult/check/contribute
+and private driver/ride-hailing driver/small fleet cards; card text is retained.
+
+
+## LH05 illustrated landing amendment — 2026-10-12
+
+The owner requests the warm illustrated landscape composition of the supplied
+reference: cream canvas, green emphasis, city, road, trees and sun around a real
+Android home mockup. Generate a separate text-free landscape and six minimal
+action/persona scenes, each with a unique dominant color (blue, green, orange,
+violet, teal and rose). Keep copy semantic HTML and real app pixels untouched;
+art is illustrative and never coverage or current price evidence. Keep existing
+prelaunch/store semantics and neutral dark mode. Preserve OpenCode changes at
+landing 41d1372: 12px gutters, revised brand scale, removed hero statistics and
+its 404 recovery header. Only hero/cards and necessary responsive styling are
+authorized. Ship responsive hash-named WebP derivatives with explicit dimensions,
+lazy card loading and verified hashes/size budgets; keep masters out of dist.
+
+LH05 follow-up: the owner rejects a contained illustration block and requests
+an edge-to-edge, first-viewport hero using the supplied flat editorial landscape
+reference, with a 3840×2160 master/export and reusable matching trees, skyline,
+road and vehicle assets. The landscape belongs behind the whole hero, outside
+the content-width container. Preserve a readable left copy area, authentic phone,
+source/date disclosure, the completed six category scenes and OpenCode changes.
+The full-height opening supersedes the earlier equal copy/art-height constraint.
+Record generator-native dimensions separately from any 4K export dimensions.
+
+## LH06 fleet action and Android framing amendment — 2026-10-12
+
+The owner authorizes regenerating only the small-fleet illustration: a person
+actively organizing fuel costs beside a few vehicles, in the same soft 3D family
+as the other five cards and retaining the exclusive rose accent. The other five
+artworks remain byte-identical. The landscape remains full bleed, while header
+controls and hero foreground use the site's standard 72rem container and 12px
+gutters. Refine the device as an Android handset with a centered small punch-hole
+camera, subtle metal frame, narrow bezels and side controls; no iOS notch. Keep
+the authentic Android screenshot untouched, selecting at least the existing
+720px derivative for a sharper display. Keep source badges outside the screen.
+
+## LH07 minimal opening amendment — 2026-10-12
+
+The owner explicitly rejects the illustrated hero background and authorizes a
+minimal professional opening instead. Remove the landscape from the homepage
+and emitted runtime art manifest; retain generated masters for later reuse.
+Use a clean neutral background, restrained geometric device support, balanced
+typography/spacing and the existing authentic Android mockup. Header/foreground
+keep the standard container. Preserve six card artworks, current buttons/copy,
+source/date disclosures, prelaunch status and black/grayscale dark mode. The
+latest instruction supersedes the LH05/LH06 landscape presentation requirements.

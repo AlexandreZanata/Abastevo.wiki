@@ -27,6 +27,8 @@ Native iOS implementation/acceptance is parked outside this path. Preserve pure 
 
 ## Phase tasks and acceptance
 
+2026-10-05 source execution priority: [Android/VPS P34–P38](docs-planning-ANDROID_VPS_PLAN.md) before national catalog P25–P29 and verified profiles P30–P33. Preserve completed P19–P24 history. [ADR-019](docs-adr-019-android-vps-integration-first.md) owns sequence; ADR-018 moves CI/PR merge/wiki to final project closure. Device/manual rows remain owed until the end acceptance batch.
+
 Every task below has a stable ROADMAP anchor. At opening, record exact affected paths, existing commands, B-BR/BUC, fixtures and risk class. Split an oversized task into bounded letter-suffixed slices before coding. No future issues/milestones are opened by this planning publication.
 
 ### P19 — Product and identity foundation
@@ -87,7 +89,7 @@ Entry G19–G23 integrated, all required P18 Android/backend gaps resolved. Exit
 
 Each current phase opens one milestone/draft PR and `codex/phase-NN-slug`; each bounded task owns one issue/atomic commit. Use a worktree if the checkout is occupied. Contracts first, domain RED → GREEN → REFACTOR; reuse existing test fixtures/ports and keep feature/state tests meaningful. Do not write tests that only mirror theme constants or generated asset filenames.
 
-For Android changes, select affected `:domain`, `:application`, `:data`, `:app` test/compile tasks from the existing Gradle build and record the actual selected commands; use `:app:assembleDebug` for launcher/resources and relevant instrumentation for native behavior. Backend changes follow [TEST_STRATEGY](docs-backend-TEST_STRATEGY.md) and evidence-backed [backend commands](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/938fc1f408de5c5679e9436ae352282616984848/backend/README.md), with immediate critical auth/privacy/money/SQL/real-PostGIS/concurrency checks. Descriptive future gates must acquire executable, proven entry points in their owning tasks, not invented command names.
+For Android changes, select affected `:domain`, `:application`, `:data`, `:app` test/compile tasks from the existing Gradle build and record the actual selected commands; use `:app:assembleDebug` for launcher/resources and relevant instrumentation for native behavior. Backend changes follow [TEST_STRATEGY](docs-backend-TEST_STRATEGY.md) and evidence-backed [backend commands](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/68483db9ffb6c3a440c1af875ecefdcd873d136b/backend/README.md), with immediate critical auth/privacy/money/SQL/real-PostGIS/concurrency checks. Descriptive future gates must acquire executable, proven entry points in their owning tasks, not invented command names.
 
 Every task runs `git diff --check` and scoped secret review. At phase closure, specialized exit checks once → actual `scripts/git-flow.sh finish --required "Quick verification" --pr <number>` → current-head/base guarded merge preserving task commits → wiki from merged SHA once. Missing/failed/skipped checks block merge. No duplicate aggregate before finish, no full production suite for every screen, no force push/admin bypass. A wiki failure is WIKI_PENDING and retries documentation only.
 

@@ -1,10 +1,16 @@
 # abastevo documentation
 
+[Notification content/OneSignal plan](docs-product-NOTIFICATION_CONTENT_CONTRACT.md) defines proposed bodies and PRM11–PRM14; implementation and live sends remain deferred.
+
+[Premium execution plan](docs-planning-PREMIUM_BACKEND_APP_PLAN.md), [product contract](docs-product-PREMIUM_PRODUCT_CONTRACT.md) and [first-ten evidence](docs-backend-evidence-premium-PRM_FIRST_TEN.md) track the isolated backend batch and deferred real payments.
+
 Current commercial direction: [community delivery plan](docs-planning-COMMERCIAL_COMMUNITY_PLAN.md), [experience contract](docs-product-COMMUNITY_EXPERIENCE.md), [Android/iOS scope ADR](docs-adr-016-android-commercial-community-ios-deferred.md), [parked iOS backlog](docs-planning-archive-IOS_DEFERRED.md) and [native icon guide](docs-brand-APP_ICONS.md).
 
 This repository contains the preserved Android app, integrated backend phase history and the next functional multiplatform plan. Current status is in [PROGRESS](docs-planning-PROGRESS.md); prior command outcomes are preserved as evidence, not rerun claims. Next implementation: [P12-T01](Roadmap.md#p12-t01) after G09-LOCAL correction integration; real-production G09 waits until G18.
 
 ## Canonical planning documents
+
+Next construction: [Android/VPS P34–P38](docs-planning-ANDROID_VPS_PLAN.md) and [continuation prompt](docs-planning-CONTINUE_ANDROID_VPS_PROMPT.md); subsequent [national catalog](docs-planning-STATION_CATALOG_PLAN.md) and [station representation](docs-planning-STATION_PROFILE_PLAN.md). Plans are not runtime proof.
 
 - [CURRENT_STATE_AUDIT](docs-CURRENT_STATE_AUDIT.md) — source provenance, real implementation, reuse and inconsistencies.
 - [PRODUCT_CONTRACT](docs-product-PRODUCT_CONTRACT.md) — free/community scope and revised local-backend → functional-app → real-production ordering.
@@ -17,9 +23,9 @@ This repository contains the preserved Android app, integrated backend phase his
 - [SECURITY_PRIVACY](docs-security-SECURITY_PRIVACY.md) — STRIDE, identity/media security, inventory and rights.
 - [TEST_STRATEGY](docs-backend-TEST_STRATEGY.md) — unit/integration/contracts/golden/migration/E2E/load and risk-based gates.
 - [INFRASTRUCTURE_PLAN](docs-backend-INFRASTRUCTURE_PLAN.md) — environments, deployment, recovery, observability and cost assumptions.
-- [DELIVERY_WORKFLOW](docs-planning-DELIVERY_WORKFLOW.md), [FAST_EXECUTION](docs-planning-FAST_EXECUTION.md) and [CI_PLAN](docs-planning-CI_PLAN.md) — phase branches/PRs, task issues/commits, targeted tests, quick integration, full release and wiki synchronization.
+- [DELIVERY_WORKFLOW](docs-planning-DELIVERY_WORKFLOW.md), [FAST_EXECUTION](docs-planning-FAST_EXECUTION.md) and [CI_PLAN](docs-planning-CI_PLAN.md) — isolated phase branches/checkpoints, task issues/commits, immediate targeted tests, final project batch CI/PR merge/wiki and separate full release.
 - [Phase record](docs-planning-templates-PHASE_RECORD.md), [task issue](docs-planning-templates-TASK_ISSUE.md) and [phase PR](docs-planning-templates-PHASE_PR.md) — templates for G01-FLOW helpers; no remote records are implied.
-- [AI_ENGINEERING_CONTRACT](docs-AI_ENGINEERING_CONTRACT.md) and [AGENTS](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/938fc1f408de5c5679e9436ae352282616984848/AGENTS.md) — bounded task workflow and DOD-1.
+- [AI_ENGINEERING_CONTRACT](docs-AI_ENGINEERING_CONTRACT.md) and [AGENTS](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/68483db9ffb6c3a440c1af875ecefdcd873d136b/AGENTS.md) — bounded task workflow and DOD-1.
 - [MIGRATION_PLAN](docs-MIGRATION_PLAN.md) — each existing feature, offline/conflict behavior and P10 integration.
 - [Backend BUC-001…008](docs-use-cases-backend-use-cases.md) — actor/preconditions/flows/rules/events/acceptance.
 - [ADR_INDEX](docs-ADR_INDEX.md) — existing decisions plus backend and delivery policy decisions.
@@ -31,7 +37,7 @@ This repository contains the preserved Android app, integrated backend phase his
 
 Every task: AGENTS → PROGRESS → selected roadmap task → relevant product/rule/BUC → ADR → specific API/schema → relevant tests/code. Import work adds ANP_INGESTION; security/media adds SECURITY_PRIVACY; deployment adds INFRASTRUCTURE_PLAN. No need to reload every plan per task.
 
-Legacy Android references: [user-business-logic](docs-user-business-logic.md), [architecture](docs-architecture.md), [tech-stack](docs-tech-stack.md), [glossary/BR-001…028](docs-glossary.md), [data-sources](docs-data-sources.md), [local build](docs-local-build.md), [privacy policy](docs-privacy-policy.md), [use cases](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/938fc1f408de5c5679e9436ae352282616984848/docs/use-cases). These remain historical/current-app context; audit conflicts are explicitly tracked.
+Legacy Android references: [user-business-logic](docs-user-business-logic.md), [architecture](docs-architecture.md), [tech-stack](docs-tech-stack.md), [glossary/BR-001…028](docs-glossary.md), [data-sources](docs-data-sources.md), [local build](docs-local-build.md), [privacy policy](docs-privacy-policy.md), [use cases](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/68483db9ffb6c3a440c1af875ecefdcd873d136b/docs/use-cases). These remain historical/current-app context; audit conflicts are explicitly tracked.
 
 ## References checked for this plan
 

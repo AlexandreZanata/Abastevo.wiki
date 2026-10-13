@@ -1,5 +1,7 @@
 # Open source and business boundaries
 
+The [Premium plan](docs-planning-PREMIUM_BACKEND_APP_PLAN.md) covers optional cloud services and private individual vehicle-work tools. Three local vehicles/history/basic alerts, free recovery/export/deletion and community trust stay independent of payment. The first ten backend tasks are authorized; real payments remain OFF pending the future payment module.
+
 Status: planning. Preserve the existing MIT license and attribution. The project name is **abastevo**, selected on 2026-10-01; the maintainer supplied its logo. The README composition is pending visual approval. This documentation task does not rename packages, publish a new mobile app identity or register marks/domains.
 
 ## Free product and hosted value
@@ -10,7 +12,7 @@ A future API/fleet/merchant offering needs validation of demand, data licensing,
 
 ## License and contributions
 
-The actual [MIT license](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/938fc1f408de5c5679e9436ae352282616984848/LICENSE) is authoritative; preserve its copyright and permission notices. A repository hyperlink alone does not replace those notices. The [OSI MIT text](https://opensource.org/license/mit) supports commercial reuse under its terms. Past MIT distributions retain those granted rights; a new licensing decision cannot erase them.
+The actual [MIT license](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/68483db9ffb6c3a440c1af875ecefdcd873d136b/LICENSE) is authoritative; preserve its copyright and permission notices. A repository hyperlink alone does not replace those notices. The [OSI MIT text](https://opensource.org/license/mit) supports commercial reuse under its terms. Past MIT distributions retain those granted rights; a new licensing decision cannot erase them.
 
 Current recommendation: keep MIT during backend MVP development to avoid an accidental mixed-license boundary. Decision pending before accepting contributions under any changed terms: MIT throughout versus Apache-2.0 client/new code versus AGPL-3.0 backend. Evaluate network-copyleft obligations, dependency compatibility, copyright ownership and contributor consent with qualified review before any change. No relicensing is performed here.
 
