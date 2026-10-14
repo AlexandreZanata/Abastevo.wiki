@@ -27,6 +27,7 @@
 - [docs-adr-018-project-batch-delivery](docs-adr-018-project-batch-delivery.md)
 - [docs-adr-019-android-vps-integration-first](docs-adr-019-android-vps-integration-first.md)
 - [docs-adr-020-maintained-dev-main-delivery](docs-adr-020-maintained-dev-main-delivery.md)
+- [docs-adr-021-community-first-contribution](docs-adr-021-community-first-contribution.md)
 - [docs-architecture](docs-architecture.md)
 - [docs-assets-brand-README](docs-assets-brand-README.md)
 - [docs-assets-flags-ATTRIBUTION](docs-assets-flags-ATTRIBUTION.md)
@@ -49,6 +50,7 @@
 - [docs-backend-API_PLAN](docs-backend-API_PLAN.md)
 - [docs-backend-CI_PR127_RECOVERY](docs-backend-CI_PR127_RECOVERY.md)
 - [docs-backend-CI_PR128_PR129_RECOVERY](docs-backend-CI_PR128_PR129_RECOVERY.md)
+- [docs-backend-COMMUNITY_FIRST_POLICY](docs-backend-COMMUNITY_FIRST_POLICY.md)
 - [docs-backend-COMMUNITY_PRICING_SPEC](docs-backend-COMMUNITY_PRICING_SPEC.md)
 - [docs-backend-DATA_MODEL](docs-backend-DATA_MODEL.md)
 - [docs-backend-DOMAIN_MODEL](docs-backend-DOMAIN_MODEL.md)
@@ -65,6 +67,8 @@
 - [docs-backend-TARGET_ARCHITECTURE](docs-backend-TARGET_ARCHITECTURE.md)
 - [docs-backend-TEST_STRATEGY](docs-backend-TEST_STRATEGY.md)
 - [docs-backend-TOOLCHAIN](docs-backend-TOOLCHAIN.md)
+- [docs-backend-evidence-community-safety-COMMUNITY_FINAL_SAFETY](docs-backend-evidence-community-safety-COMMUNITY_FINAL_SAFETY.md)
+- [docs-backend-evidence-community-safety-COMMUNITY_HOME_CONSOLIDATION](docs-backend-evidence-community-safety-COMMUNITY_HOME_CONSOLIDATION.md)
 - [docs-backend-evidence-community-safety-CS00_AUDIT](docs-backend-evidence-community-safety-CS00_AUDIT.md)
 - [docs-backend-evidence-community-safety-CS01_HELPFULNESS_CONTRACT](docs-backend-evidence-community-safety-CS01_HELPFULNESS_CONTRACT.md)
 - [docs-backend-evidence-community-safety-CS02A_HELPFULNESS_STORE](docs-backend-evidence-community-safety-CS02A_HELPFULNESS_STORE.md)
@@ -89,6 +93,8 @@
 - [docs-backend-evidence-community-safety-CS11B_CONSENT_VIEW](docs-backend-evidence-community-safety-CS11B_CONSENT_VIEW.md)
 - [docs-backend-evidence-community-safety-CS11C_PHOTO_OPT_IN](docs-backend-evidence-community-safety-CS11C_PHOTO_OPT_IN.md)
 - [docs-backend-evidence-community-safety-CS12A_CONSENT_LIVE](docs-backend-evidence-community-safety-CS12A_CONSENT_LIVE.md)
+- [docs-backend-evidence-community-safety-PRM_COMMUNITY_FIRST](docs-backend-evidence-community-safety-PRM_COMMUNITY_FIRST.md)
+- [docs-backend-evidence-community-safety-PRM_COMMUNITY_FIRST_ROLLOUT](docs-backend-evidence-community-safety-PRM_COMMUNITY_FIRST_ROLLOUT.md)
 - [docs-backend-evidence-community-safety-RVA01_INGRESS_CONTRACT](docs-backend-evidence-community-safety-RVA01_INGRESS_CONTRACT.md)
 - [docs-backend-evidence-community-safety-RVA02_ADMISSION_CONTRACT](docs-backend-evidence-community-safety-RVA02_ADMISSION_CONTRACT.md)
 - [docs-backend-evidence-community-safety-RVA03_ERASURE_RECOVERY](docs-backend-evidence-community-safety-RVA03_ERASURE_RECOVERY.md)
@@ -258,6 +264,8 @@
 - [docs-planning-PHOTO_PRICE_CONTRIBUTION_PLAN](docs-planning-PHOTO_PRICE_CONTRIBUTION_PLAN.md)
 - [docs-planning-PREMIUM_BACKEND_APP_PLAN](docs-planning-PREMIUM_BACKEND_APP_PLAN.md)
 - [docs-planning-PREMIUM_PLAN_VALIDATION](docs-planning-PREMIUM_PLAN_VALIDATION.md)
+- [docs-planning-PRM_COMMUNITY_FIRST_PROMPT](docs-planning-PRM_COMMUNITY_FIRST_PROMPT.md)
+- [docs-planning-PRM_COMMUNITY_FIRST_VALIDATION](docs-planning-PRM_COMMUNITY_FIRST_VALIDATION.md)
 - [docs-planning-PROGRESS](docs-planning-PROGRESS.md)
 - [docs-planning-PROJECT_BATCH_FLOW_VALIDATION](docs-planning-PROJECT_BATCH_FLOW_VALIDATION.md)
 - [docs-planning-REQUIREMENTS_TRACEABILITY](docs-planning-REQUIREMENTS_TRACEABILITY.md)
@@ -471,4 +479,4 @@
 - [docs-use-cases-uc-015-find-nearest-best-price-station](docs-use-cases-uc-015-find-nearest-best-price-station.md)
 - [docs-user-business-logic](docs-user-business-logic.md)
 
-_Source: AlexandreZanata/brazil-fuel-prices @ 68483db9ffb6c3a440c1af875ecefdcd873d136b_
+_Source: AlexandreZanata/brazil-fuel-prices @ 08a54dc49c2e43a85aba56a7b56ae96d692cec61_

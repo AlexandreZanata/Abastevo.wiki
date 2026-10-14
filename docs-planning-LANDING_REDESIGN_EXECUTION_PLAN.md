@@ -183,7 +183,7 @@ all phone images. New page budgets must be explicit before implementation.
 The initial AI-generated concept is SUPERSEDED and excluded from this delivery.
 The user refinement requires **no generated app interface in any mockup or
 tutorial**, and no phone mockup in the home opening. Use the
-[revised authentic-screen prototype](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/68483db9ffb6c3a440c1af875ecefdcd873d136b/docs/assets/landing/redesign-20261011/landing-reference-v2.html)
+[revised authentic-screen prototype](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/08a54dc49c2e43a85aba56a7b56ae96d692cec61/docs/assets/landing/redesign-20261011/landing-reference-v2.html)
 and its browser-rendered PNG as the current composition reference. It combines
 HTML/CSS with unmodified screenshots from the actual connected app. The two-step
 interactive preview demonstrates the treatment; it is not the complete tutorial

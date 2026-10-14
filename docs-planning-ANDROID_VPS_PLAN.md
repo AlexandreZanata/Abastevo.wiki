@@ -1,12 +1,14 @@
 # Android-first VPS integration plan
 
+Current initial-policy amendment: [ADR-021](docs-adr-021-community-first-contribution.md) / PRM15–PRM21 supersedes mandatory 150m/GPS contribution admission and proximity-based price confidence. Identity, media, privacy and source-integrity checks remain. Historical location evidence and optional nearby geometry retain their original scope; future mandatory proximity is PRM22 DEFERRED.
+
 State: PLANNED / LOCAL_ONLY, 2026-10-05. [ADR-019](docs-adr-019-android-vps-integration-first.md) owns sequencing; [ADR-018](docs-adr-018-project-batch-delivery.md) owns rapid delivery. This batch edits plans only. No app/backend runtime change, issue creation, VPS write/deploy, fixture seeding, GitHub publication or pilot occurs here.
 
 ## Goal and current evidence
 
 Make the existing Android journeys work against `https://teste.abastevo.com.br` before national catalog expansion. Preserve `com.anpfuel`, MIT, KMP ports, existing expert/offline functions and current brand; focus on functional journeys, not visual redesign. iOS remains archived until a new explicit request.
 
-The supplied nearby URL is a sample read, not the base origin or a fixed user location: `/v1/stations/nearby?lat=-23.55&lon=-46.63`. Freeze payloads and bounds against [OpenAPI](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/68483db9ffb6c3a440c1af875ecefdcd873d136b/contracts/openapi/v1.yaml); use current backend Directory UUIDs, existing account/identity proof, feedback, price and media contracts. Never invent successful endpoints or trust an unverified client field.
+The supplied nearby URL is a sample read, not the base origin or a fixed user location: `/v1/stations/nearby?lat=-23.55&lon=-46.63`. Freeze payloads and bounds against [OpenAPI](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/08a54dc49c2e43a85aba56a7b56ae96d692cec61/contracts/openapi/v1.yaml); use current backend Directory UUIDs, existing account/identity proof, feedback, price and media contracts. Never invent successful endpoints or trust an unverified client field.
 
 Inspected current main `b4754b2` and the existing VPS [smoke record](docs-release-evidence-p10-t09-temp-smoke.md): API/PostGIS health and empty reads passed in that earlier slice, no ANP import/contributors/prices, private media not attached. Android DI has separate `.example.invalid` constants in AuthModule, AnonymousModule, CommunityModule and ContributionModule; FeedbackModule inherits CommunityModule. Community read/feedback/capture/outbox flags must be inventoried and deliberately enabled for a staging build, not assumed ON. StationDetailSheet still has a pending-community card; P22 records CNPJ-to-UUID screen integration outstanding. Account data export has no endpoint and requires a separate documented extension before a consumer.
 

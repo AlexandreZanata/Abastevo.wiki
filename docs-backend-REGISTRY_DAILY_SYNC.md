@@ -57,7 +57,7 @@ oversize/gzip expansion, foreign redirects, malformed references, cancellation,
 source tampering, overlap, missing DB evidence, rename recovery and bounded
 private artifact retention without deleting a neighboring directory.
 
-The deployment template is [the scoped CronJob](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/68483db9ffb6c3a440c1af875ecefdcd873d136b/infra/k8s/registry-sync-cronjob.yaml).
+The deployment template is [the scoped CronJob](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/08a54dc49c2e43a85aba56a7b56ae96d692cec61/infra/k8s/registry-sync-cronjob.yaml).
 It starts suspended, runs daily03:00 America/Cuiaba after validation, forbids
 scheduled overlap, allows at most two supervisor retries, and has a20-minute hard
 Job deadline. Resources are25m/32Mi requested and250m/256Mi maximum. The Go
@@ -230,11 +230,11 @@ and failed; it was corrected to distinguish source membership rather than create
 a synthetic profile or misreport acceptance. Existing API/general
 worker each have one intentional restart; storage/DB remain at zero.
 
-[Sanitized acceptance/provenance](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/68483db9ffb6c3a440c1af875ecefdcd873d136b/docs/backend/evidence/registry-sync-20261010/acceptance.json),
-[prepared manifest](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/68483db9ffb6c3a440c1af875ecefdcd873d136b/docs/backend/evidence/registry-sync-20261010/prepared-manifest.json),
-[mixed HTTPS](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/68483db9ffb6c3a440c1af875ecefdcd873d136b/docs/backend/evidence/registry-sync-20261010/https-mixed-5.json),
-[final API HTTPS](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/68483db9ffb6c3a440c1af875ecefdcd873d136b/docs/backend/evidence/registry-sync-20261010/https-postdeploy-5.json) and
-[executable hashes](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/68483db9ffb6c3a440c1af875ecefdcd873d136b/docs/backend/evidence/registry-sync-20261010/deployed-binaries.sha256)
+[Sanitized acceptance/provenance](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/08a54dc49c2e43a85aba56a7b56ae96d692cec61/docs/backend/evidence/registry-sync-20261010/acceptance.json),
+[prepared manifest](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/08a54dc49c2e43a85aba56a7b56ae96d692cec61/docs/backend/evidence/registry-sync-20261010/prepared-manifest.json),
+[mixed HTTPS](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/08a54dc49c2e43a85aba56a7b56ae96d692cec61/docs/backend/evidence/registry-sync-20261010/https-mixed-5.json),
+[final API HTTPS](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/08a54dc49c2e43a85aba56a7b56ae96d692cec61/docs/backend/evidence/registry-sync-20261010/https-postdeploy-5.json) and
+[executable hashes](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/08a54dc49c2e43a85aba56a7b56ae96d692cec61/docs/backend/evidence/registry-sync-20261010/deployed-binaries.sha256)
 record the measured revision, bounds, counters and raw artifact fingerprints.
 Only aggregate/method/provenance data is committed; source rows, photos,
 credentials and raw API logs remain excluded. RST20/21 prolonged stability,

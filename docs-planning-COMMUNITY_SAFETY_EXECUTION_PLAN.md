@@ -1,5 +1,7 @@
 # Community evaluation, abuse protection, reads and privacy
 
+Current initial-policy amendment: [ADR-021](docs-adr-021-community-first-contribution.md) / PRM15–PRM21 supersedes mandatory 150m/GPS contribution admission and proximity-based price confidence. Identity, media, privacy and source-integrity checks remain. Historical location evidence and optional nearby geometry retain their original scope; future mandatory proximity is PRM22 DEFERRED.
+
 Date: 2026-10-11. Status: PLANNING_LOCAL_DONE / IMPLEMENTATION_NOT_STARTED.
 Opening source: maintained `dev`, `0f3601c`. This document authorizes no runtime
 change by itself. [Execution prompt](docs-planning-COMMUNITY_SAFETY_EXECUTION_PROMPT.md).
@@ -896,7 +898,7 @@ edge dependency, coordinated genuine-account behavior and compromised-device ris
 
 ## Test and evidence contract
 
-Use [TEST_STRATEGY](docs-backend-TEST_STRATEGY.md) and [backend commands](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/68483db9ffb6c3a440c1af875ecefdcd873d136b/backend/README.md).
+Use [TEST_STRATEGY](docs-backend-TEST_STRATEGY.md) and [backend commands](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/08a54dc49c2e43a85aba56a7b56ae96d692cec61/backend/README.md).
 Select exact owning packages in CS00. Existing command building blocks:
 
 ```sh
