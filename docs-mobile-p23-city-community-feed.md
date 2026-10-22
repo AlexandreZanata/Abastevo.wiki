@@ -24,7 +24,7 @@ Validation: PASS
 
 ## Local source / Android acceptance
 
-Tested behavior is the working tree based on a6a8493, identified by the [41-file SHA-256 source manifest](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/a5b08ef5b3d73515028c6d7da5653799705760bb/docs/mobile/p23-city-community-feed.sha256). Manifest SHA-256: `26eb657bc18cd277381762fe0a94c15102e26585378da4e416beeeba631e3b3d`. This is task acceptance / INTEGRATION_PENDING, not complete P23/G23, deployment, merge or production certification.
+Tested behavior is the working tree based on a6a8493, identified by the [41-file SHA-256 source manifest](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/c3de5c03bce626300da3f10c1b64820d6451f1fc/docs/mobile/p23-city-community-feed.sha256). Manifest SHA-256: `26eb657bc18cd277381762fe0a94c15102e26585378da4e416beeeba631e3b3d`. This is task acceptance / INTEGRATION_PENDING, not complete P23/G23, deployment, merge or production certification.
 
 - Backend RED recorded: the first `go test .../application -run TestFeed` failed because ValidateFeed/FeedKey did not exist. Implemented the pure contract and obtained GREEN.
 - `go test -race -count=1 ./internal/modules/community/application ./internal/modules/community/adapters/read ./internal/modules/community/adapters/http ./internal/platform/apicontract`: PASS, including exact fuel vocabulary, invalid filters/cursors, unsigned public reads, outage redaction and private-field exclusion.

@@ -228,6 +228,9 @@
 - [docs-backend-evidence-mobile-expansion-MEX-22](docs-backend-evidence-mobile-expansion-MEX-22.md)
 - [docs-backend-evidence-mobile-expansion-MEX-23](docs-backend-evidence-mobile-expansion-MEX-23.md)
 - [docs-backend-evidence-mobile-expansion-MEX-24](docs-backend-evidence-mobile-expansion-MEX-24.md)
+- [docs-backend-evidence-mobile-expansion-MEX-25](docs-backend-evidence-mobile-expansion-MEX-25.md)
+- [docs-backend-evidence-mobile-expansion-MEX-26](docs-backend-evidence-mobile-expansion-MEX-26.md)
+- [docs-backend-evidence-mobile-expansion-MEX-27](docs-backend-evidence-mobile-expansion-MEX-27.md)
 - [docs-backend-evidence-mobile-expansion-MEX-28](docs-backend-evidence-mobile-expansion-MEX-28.md)
 - [docs-backend-evidence-mobile-expansion-MEX-29](docs-backend-evidence-mobile-expansion-MEX-29.md)
 - [docs-backend-evidence-mobile-expansion-MEX-30](docs-backend-evidence-mobile-expansion-MEX-30.md)
@@ -601,4 +604,4 @@
 - [docs-use-cases-uc-015-find-nearest-best-price-station](docs-use-cases-uc-015-find-nearest-best-price-station.md)
 - [docs-user-business-logic](docs-user-business-logic.md)
 
-_Source: AlexandreZanata/brazil-fuel-prices @ a5b08ef5b3d73515028c6d7da5653799705760bb_
+_Source: AlexandreZanata/brazil-fuel-prices @ c3de5c03bce626300da3f10c1b64820d6451f1fc_

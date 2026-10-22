@@ -24,14 +24,14 @@ migrations are changed. This is the fourth/final authorized unit of this batch.
 ## Delivered and exact acceptance
 
 [Typed data/port contract](docs-product-EV_TYPED_DATA_CONTRACT.md),
-[15 planned schema components](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/a5b08ef5b3d73515028c6d7da5653799705760bb/contracts/openapi/ev-support-planned.json)
-and [numeric policy](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/a5b08ef5b3d73515028c6d7da5653799705760bb/contracts/ev/numeric-policy-v1.json) freeze
+[15 planned schema components](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/c3de5c03bce626300da3f10c1b64820d6451f1fc/contracts/openapi/ev-support-planned.json)
+and [numeric policy](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/c3de5c03bce626300da3f10c1b64820d6451f1fc/contracts/ev/numeric-policy-v1.json) freeze
 propulsion/capability/legacy, optional specs, source rights/identity, separate
 place/EVSE/connector, operational status, component tariffs, private measurements
 and method-specific calculations. No paths in the fragment; existing live API,
 runtime models, applied migrations, MIT/package and dependencies stay unchanged.
 
-[46 shape examples](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/a5b08ef5b3d73515028c6d7da5653799705760bb/contracts/testdata/ev/support-v1.json):20 positive,
+[46 shape examples](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/c3de5c03bce626300da3f10c1b64820d6451f1fc/contracts/testdata/ev/support-v1.json):20 positive,
 26 negative. Cases include BEV without tank, one-ID PHEV, non-plug-in hybrid,
 additive legacy mapping, unknown specifications/connector, home/contact/GPS
 exclusion, licensed-versus-static status, exact/null money and energy, missing
@@ -39,7 +39,7 @@ fees, unsupported units/precision and method/unit compatibility. Schema limits
 are tied to numeric policy, with runtime/source acceptance explicitly false.
 These examples do not verify actual provider clocks, ownership or source rights.
 
-[24 shared CSV examples](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/a5b08ef5b3d73515028c6d7da5653799705760bb/contracts/testdata/ev/exact-v1.csv) execute
+[24 shared CSV examples](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/c3de5c03bce626300da3f10c1b64820d6451f1fc/contracts/testdata/ev/exact-v1.csv) execute
 independent exact arithmetic oracles in Go math/big, Kotlin BigInteger and Rust
 i128 over reviewed bounded examples. Covers all proposed financial groups:
 unit conversions, actual energy/session/parking/time, grace/step boundaries,

@@ -120,7 +120,7 @@ packs unless their specific license permits them.
 
 ## 4. Splicing into MEX without cycles or duplicate work
 
-The [machine-readable dependency map](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/a5b08ef5b3d73515028c6d7da5653799705760bb/docs/planning/EV_MEX_DEPENDENCIES.json) is planning
+The [machine-readable dependency map](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/c3de5c03bce626300da3f10c1b64820d6451f1fc/docs/planning/EV_MEX_DEPENDENCIES.json) is planning
 metadata, not runtime configuration. It contains 78 nodes: 77 execution units
 (including conditional EE-17) and the aggregate MEX-20 gate. Its acyclic order
 was checked as documentation. At execution revalidate real accepted checkpoints;

@@ -57,7 +57,7 @@ owed in recorded progress; future due dates or fake-clock tests cannot close the
 
 ### REV-01 — HIGH: declared upload bytes do not bound actual direct ingress
 
-Source: [presign.go](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/a5b08ef5b3d73515028c6d7da5653799705760bb/backend/internal/modules/evidence/adapters/storage/presign.go),
+Source: [presign.go](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/c3de5c03bce626300da3f10c1b64820d6451f1fc/backend/internal/modules/evidence/adapters/storage/presign.go),
 [SEC03-B](docs-backend-evidence-community-safety-SEC03B_TRANSFER_BOUNDARY.md),
 [SEC03-C](docs-backend-evidence-community-safety-SEC03C_PROVIDER_MATRIX.md).
 The direct PUT signature covers content type and host, not an enforced maximum
@@ -75,8 +75,8 @@ the existing bounded reader and namespace breakers as additional controls.
 
 ### REV-02 — HIGH: deleting credentials refunds the hourly signup budget
 
-Source: [accounts.sql](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/a5b08ef5b3d73515028c6d7da5653799705760bb/backend/db/queries/account/accounts.sql),
-[account pgstore](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/a5b08ef5b3d73515028c6d7da5653799705760bb/backend/internal/modules/account/adapters/pgstore.go).
+Source: [accounts.sql](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/c3de5c03bce626300da3f10c1b64820d6451f1fc/backend/db/queries/account/accounts.sql),
+[account pgstore](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/c3de5c03bce626300da3f10c1b64820d6451f1fc/backend/internal/modules/account/adapters/pgstore.go).
 `CountKeyAccountsSince` counts credential rows; `DeleteAccountKeys` removes
 those same rows. The advisory lock serializes admission but cannot preserve
 deleted accounting. Unit and real-SQL probes created/deleted 101 accounts at
@@ -90,11 +90,11 @@ session, intent and job growth must remain constrained across repeated cycles.
 
 ### REV-03 — HIGH: erasure can become unrecoverable after committing revocation
 
-Source: [DeleteAccount](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/a5b08ef5b3d73515028c6d7da5653799705760bb/backend/internal/modules/account/application/status.go),
-[account HTTP](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/a5b08ef5b3d73515028c6d7da5653799705760bb/backend/internal/modules/account/adapters/http/http.go),
-[API orchestration](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/a5b08ef5b3d73515028c6d7da5653799705760bb/backend/cmd/api/main.go),
-[Erase](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/a5b08ef5b3d73515028c6d7da5653799705760bb/backend/internal/modules/privacy/application/erase.go),
-[erasure job](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/a5b08ef5b3d73515028c6d7da5653799705760bb/backend/internal/modules/privacy/adapters/jobs/erasure.go).
+Source: [DeleteAccount](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/c3de5c03bce626300da3f10c1b64820d6451f1fc/backend/internal/modules/account/application/status.go),
+[account HTTP](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/c3de5c03bce626300da3f10c1b64820d6451f1fc/backend/internal/modules/account/adapters/http/http.go),
+[API orchestration](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/c3de5c03bce626300da3f10c1b64820d6451f1fc/backend/cmd/api/main.go),
+[Erase](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/c3de5c03bce626300da3f10c1b64820d6451f1fc/backend/internal/modules/privacy/application/erase.go),
+[erasure job](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/c3de5c03bce626300da3f10c1b64820d6451f1fc/backend/internal/modules/privacy/adapters/jobs/erasure.go).
 Account deletion commits revocation/unlinking and contributor intents before
 calling external cleanup orchestration. A callback failure leaves the next
 HTTP attempt unable to pass mandatory access validation. Direct application
@@ -114,9 +114,9 @@ all cleanup scopes. Never restore deleted authentication just to retry cleanup.
 
 ### REV-04 — HIGH, conditional: training revocation does not fence promotion
 
-Source: [consent.go](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/a5b08ef5b3d73515028c6d7da5653799705760bb/backend/internal/modules/privacy/application/consent.go),
-[promote.go](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/a5b08ef5b3d73515028c6d7da5653799705760bb/backend/internal/modules/privacy/application/promote.go),
-[promotion store](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/a5b08ef5b3d73515028c6d7da5653799705760bb/backend/internal/modules/privacy/adapters/promotion_store.go).
+Source: [consent.go](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/c3de5c03bce626300da3f10c1b64820d6451f1fc/backend/internal/modules/privacy/application/consent.go),
+[promote.go](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/c3de5c03bce626300da3f10c1b64820d6451f1fc/backend/internal/modules/privacy/application/promote.go),
+[promotion store](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/c3de5c03bce626300da3f10c1b64820d6451f1fc/backend/internal/modules/privacy/adapters/promotion_store.go).
 Revocation stores REVOKED and returns a deletion signal, but its API path does
 not invoke owner inventory revocation or durable purge enqueue. Existing ACTIVE
 derivatives therefore never enter `ListRevokedBefore`. Unit and real-SQL probes
@@ -134,7 +134,7 @@ during and after inventory/object commits and restored state.
 
 ### REV-05 — MEDIUM, conditional: promotion replays can lose or orphan bytes
 
-Source: [promotion job](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/a5b08ef5b3d73515028c6d7da5653799705760bb/backend/internal/modules/privacy/adapters/jobs/promote.go).
+Source: [promotion job](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/c3de5c03bce626300da3f10c1b64820d6451f1fc/backend/internal/modules/privacy/adapters/jobs/promote.go).
 Inventory commits before object output. On output failure the next proposal
 replays, and the handler returns success without retrying the missing write.
 The object key uses the queued consent revision while inventory uses the
@@ -148,8 +148,8 @@ between DB/object steps before enabling this producer.
 
 ### REV-06 — HIGH, conditional: sanitizer PASS does not mean content minimization
 
-Source: [promotion_sanitize.go](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/a5b08ef5b3d73515028c6d7da5653799705760bb/backend/internal/modules/privacy/adapters/promotion_sanitize.go),
-[media.go](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/a5b08ef5b3d73515028c6d7da5653799705760bb/backend/internal/modules/evidence/adapters/media/media.go).
+Source: [promotion_sanitize.go](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/c3de5c03bce626300da3f10c1b64820d6451f1fc/backend/internal/modules/privacy/adapters/promotion_sanitize.go),
+[media.go](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/c3de5c03bce626300da3f10c1b64820d6451f1fc/backend/internal/modules/evidence/adapters/media/media.go).
 Generic decode/re-encode strips metadata but preserves the entire frame. The
 adapter labels success PASS without a price-only crop or removal of identifying
 scene content. A synthetic 100×50 two-region image remained 100×50 with the
@@ -163,10 +163,10 @@ wiring the currently missing source loader.
 
 ### REV-07 — MEDIUM: cleanup scheduling and health do not prove the 24h deadline
 
-Source: [worker schedules](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/a5b08ef5b3d73515028c6d7da5653799705760bb/backend/cmd/worker/main.go),
-[evidence sweep](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/a5b08ef5b3d73515028c6d7da5653799705760bb/backend/internal/modules/evidence/application/sweep.go),
-[training sweep job](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/a5b08ef5b3d73515028c6d7da5653799705760bb/backend/internal/modules/privacy/adapters/jobs/sweep.go),
-[promotion store](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/a5b08ef5b3d73515028c6d7da5653799705760bb/backend/internal/modules/privacy/adapters/promotion_store.go),
+Source: [worker schedules](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/c3de5c03bce626300da3f10c1b64820d6451f1fc/backend/cmd/worker/main.go),
+[evidence sweep](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/c3de5c03bce626300da3f10c1b64820d6451f1fc/backend/internal/modules/evidence/application/sweep.go),
+[training sweep job](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/c3de5c03bce626300da3f10c1b64820d6451f1fc/backend/internal/modules/privacy/adapters/jobs/sweep.go),
+[promotion store](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/c3de5c03bce626300da3f10c1b64820d6451f1fc/backend/internal/modules/privacy/adapters/promotion_store.go),
 [SEC05-E](docs-backend-evidence-community-safety-SEC05E_EVERY_COPY_SOAK.md).
 Hourly evidence cleanup selects already expired records: up to almost one hour
 plus backlog after the deadline is possible. Daily training cleanup selects
@@ -188,8 +188,8 @@ Powered-off device limitations must remain explicit; they cannot be promised awa
 
 ### REV-08 — MEDIUM: local consent state is not bound to owner or server revision
 
-Source: [TrainingConsentUseCase](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/a5b08ef5b3d73515028c6d7da5653799705760bb/application/src/main/kotlin/com/anpfuel/application/usecase/privacy/TrainingConsentUseCase.kt),
-[TrainingConsentStateStore](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/a5b08ef5b3d73515028c6d7da5653799705760bb/data/src/main/kotlin/com/anpfuel/data/local/preferences/TrainingConsentStateStore.kt).
+Source: [TrainingConsentUseCase](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/c3de5c03bce626300da3f10c1b64820d6451f1fc/application/src/main/kotlin/com/anpfuel/application/usecase/privacy/TrainingConsentUseCase.kt),
+[TrainingConsentStateStore](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/c3de5c03bce626300da3f10c1b64820d6451f1fc/data/src/main/kotlin/com/anpfuel/data/local/preferences/TrainingConsentStateStore.kt).
 Preferences store one global toggle, revision and pending revoke, without
 account/origin identity. The use case checks account presence but does not bind
 the stored intent to it. A JVM probe queued owner A's OFF then synced under B's
@@ -208,9 +208,9 @@ old-owner work on switching, without silently dropping its pending erasure.
 
 ### REV-09 — FUNCTIONAL BLOCKER: panels, signed transport and collection producer are incomplete
 
-Source: [consent client](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/a5b08ef5b3d73515028c6d7da5653799705760bb/data/src/main/kotlin/com/anpfuel/data/remote/TrainingConsentHttpClient.kt),
-[helpfulness client](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/a5b08ef5b3d73515028c6d7da5653799705760bb/data/src/main/kotlin/com/anpfuel/data/remote/CommunityHelpfulnessHttpClient.kt),
-[app source](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/a5b08ef5b3d73515028c6d7da5653799705760bb/app/src/main/kotlin/com/anpfuel/app), [worker](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/a5b08ef5b3d73515028c6d7da5653799705760bb/backend/cmd/worker/main.go).
+Source: [consent client](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/c3de5c03bce626300da3f10c1b64820d6451f1fc/data/src/main/kotlin/com/anpfuel/data/remote/TrainingConsentHttpClient.kt),
+[helpfulness client](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/c3de5c03bce626300da3f10c1b64820d6451f1fc/data/src/main/kotlin/com/anpfuel/data/remote/CommunityHelpfulnessHttpClient.kt),
+[app source](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/c3de5c03bce626300da3f10c1b64820d6451f1fc/app/src/main/kotlin/com/anpfuel/app), [worker](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/c3de5c03bce626300da3f10c1b64820d6451f1fc/backend/cmd/worker/main.go).
 `TrainingConsentPanel`, `CommunityHelpfulnessPanel` and `TrainingPhotoOptInRow`
 have definitions but no production screen invocations. DI supplies plain HTTP
 clients; new calls do not carry the proof/session transport required by the
@@ -230,9 +230,9 @@ controller/contact details and activation wording require explicit completion.
 
 ### REV-10 — MEDIUM: bounded outbox reads do not enforce a complete retry/storage budget
 
-Source: [RoomContributionOutboxRepository](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/a5b08ef5b3d73515028c6d7da5653799705760bb/data/src/main/kotlin/com/anpfuel/data/repository/RoomContributionOutboxRepository.kt),
-[DispatchContributionUseCase](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/a5b08ef5b3d73515028c6d7da5653799705760bb/application/src/main/kotlin/com/anpfuel/application/usecase/contribution/DispatchContributionUseCase.kt),
-[outbox DAO](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/a5b08ef5b3d73515028c6d7da5653799705760bb/data/src/main/kotlin/com/anpfuel/data/local/dao/ContributionOutboxDao.kt).
+Source: [RoomContributionOutboxRepository](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/c3de5c03bce626300da3f10c1b64820d6451f1fc/data/src/main/kotlin/com/anpfuel/data/repository/RoomContributionOutboxRepository.kt),
+[DispatchContributionUseCase](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/c3de5c03bce626300da3f10c1b64820d6451f1fc/application/src/main/kotlin/com/anpfuel/application/usecase/contribution/DispatchContributionUseCase.kt),
+[outbox DAO](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/c3de5c03bce626300da3f10c1b64820d6451f1fc/data/src/main/kotlin/com/anpfuel/data/local/dao/ContributionOutboxDao.kt).
 `failDispatch` applies a finite Retry-After after the hard attempt budget has
 parked a command at MAX. A JVM probe at 25 attempts makes it due again. The
 domain comparison also checks the old count, allowing an extra attempt at the
@@ -253,8 +253,8 @@ plans/migrations and worker outcomes, not only fake DAO returned-page sizes.
 
 ### REV-11 — MEDIUM, conditional input: redirect contact and XLSX aggregate memory remain unsafe
 
-Source: [AnpFileDownloader](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/a5b08ef5b3d73515028c6d7da5653799705760bb/data/src/main/kotlin/com/anpfuel/data/remote/AnpFileDownloader.kt),
-[StreamingXlsxParser](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/a5b08ef5b3d73515028c6d7da5653799705760bb/data/src/main/kotlin/com/anpfuel/data/parser/StreamingXlsxParser.kt).
+Source: [AnpFileDownloader](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/c3de5c03bce626300da3f10c1b64820d6451f1fc/data/src/main/kotlin/com/anpfuel/data/remote/AnpFileDownloader.kt),
+[StreamingXlsxParser](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/c3de5c03bce626300da3f10c1b64820d6451f1fc/data/src/main/kotlin/com/anpfuel/data/parser/StreamingXlsxParser.kt).
 The default HTTP client follows redirects before the final file URL is checked;
 the listing path lacks that final check. A loopback characterization confirmed
 one contact with a disallowed redirected host before refusal. Fix by validating
@@ -271,8 +271,8 @@ interpret a 32 MiB child limit as the actual Android heap size.
 
 ### REV-12 — MEDIUM, deployment/operation: retention and quota configuration remain incomplete
 
-Source: [account store](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/a5b08ef5b3d73515028c6d7da5653799705760bb/backend/internal/modules/account/adapters/pgstore.go),
-[API](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/a5b08ef5b3d73515028c6d7da5653799705760bb/backend/cmd/api/main.go), [worker](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/a5b08ef5b3d73515028c6d7da5653799705760bb/backend/cmd/worker/main.go).
+Source: [account store](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/c3de5c03bce626300da3f10c1b64820d6451f1fc/backend/internal/modules/account/adapters/pgstore.go),
+[API](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/c3de5c03bce626300da3f10c1b64820d6451f1fc/backend/cmd/api/main.go), [worker](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/c3de5c03bce626300da3f10c1b64820d6451f1fc/backend/cmd/worker/main.go).
 Expired code/family purge methods exist but no runtime caller was found; their
 DELETEs are not bounded. A live-session limit does not cap repeated issue/revoke
 cycles or lifetime retained records. Admission and erasure-history growth need
@@ -308,7 +308,7 @@ never describe simulated geometry as proof of production presence.
 
 ### REV-14 — MEDIUM: unknown OIDC key IDs amplify upstream refreshes
 
-Source: [oidc.go](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/a5b08ef5b3d73515028c6d7da5653799705760bb/backend/internal/modules/account/adapters/oidc/oidc.go).
+Source: [oidc.go](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/c3de5c03bce626300da3f10c1b64820d6451f1fc/backend/internal/modules/account/adapters/oidc/oidc.go).
 An unknown `kid` bypasses fresh cache TTL before signature verification. There
 is no issuer refresh cooldown/negative-cache admission; a shared cache mutex
 covers network fetch and can serialize unrelated issuers. Twenty invalid-token
