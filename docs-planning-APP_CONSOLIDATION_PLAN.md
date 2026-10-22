@@ -143,7 +143,7 @@ Docs-only checks: changed/new Markdown paths/anchors, rule/task IDs, dependency
 order, D restrictions across owning plans, whitespace and scoped secret/PII
 review. No backend/Android runtime suite or live readiness claim for this edit.
 
-Future checks reuse [backend/README](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/6a04d1ac2f00c4be4a7ef18bd493b35a16a3232f/backend/README.md) and
+Future checks reuse [backend/README](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/08495125595f646034829c3131d0c01fd040958d/backend/README.md) and
 [TEST_STRATEGY](docs-backend-TEST_STRATEGY.md). Building blocks:
 
 ```sh

@@ -70,12 +70,12 @@ Evidence Store edit. Planning is isolated in the attached fuel-quality-plan
 worktree; no primary checkout file or occupied dev branch was changed.
 
 - [Rust station preparation](docs-planning-RUST_STATION_INGESTION_PLAN.md) and
-  [PMQC parser](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/6a04d1ac2f00c4be4a7ef18bd493b35a16a3232f/tools/station-prep/src/pmqc.rs) already exist. The current
+  [PMQC parser](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/08495125595f646034829c3131d0c01fd040958d/tools/station-prep/src/pmqc.rs) already exist. The current
   five-column PMQC extract creates coordinate candidates; it does not preserve
   assays, measured results, units or conformity. Its sample-level deduplication
   must not be reused to discard separate assays. Preserve its output contract
   and add a distinct versioned quality stream.
-- [Go prepared loader](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/6a04d1ac2f00c4be4a7ef18bd493b35a16a3232f/backend/internal/modules/directory/adapters/registry/prepared.go)
+- [Go prepared loader](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/08495125595f646034829c3131d0c01fd040958d/backend/internal/modules/directory/adapters/registry/prepared.go)
   and Directory own catalog writes and canonical identity. Rust prepares bounded
   artifacts; Go validates and publishes through explicitly owned modules.
   There is no Rust write access to canonical/shared tables.
@@ -600,7 +600,7 @@ cross-references, states/dependencies, whitespace and scoped secret/PII review.
 No runtime aggregate suite is needed for these documentation changes.
 
 For implementation, choose only affected commands from the existing
-[backend workspace](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/6a04d1ac2f00c4be4a7ef18bd493b35a16a3232f/backend/README.md) and
+[backend workspace](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/08495125595f646034829c3131d0c01fd040958d/backend/README.md) and
 [test strategy](docs-backend-TEST_STRATEGY.md). Existing building blocks:
 
 ```sh

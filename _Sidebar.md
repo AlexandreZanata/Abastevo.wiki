@@ -219,6 +219,11 @@
 - [docs-backend-evidence-mobile-expansion-MEX-18](docs-backend-evidence-mobile-expansion-MEX-18.md)
 - [docs-backend-evidence-mobile-expansion-MEX-19](docs-backend-evidence-mobile-expansion-MEX-19.md)
 - [docs-backend-evidence-mobile-expansion-MEX-20a](docs-backend-evidence-mobile-expansion-MEX-20a.md)
+- [docs-backend-evidence-mobile-expansion-MEX-20b](docs-backend-evidence-mobile-expansion-MEX-20b.md)
+- [docs-backend-evidence-mobile-expansion-MEX-20c](docs-backend-evidence-mobile-expansion-MEX-20c.md)
+- [docs-backend-evidence-mobile-expansion-MEX-20d](docs-backend-evidence-mobile-expansion-MEX-20d.md)
+- [docs-backend-evidence-mobile-expansion-MEX-20e](docs-backend-evidence-mobile-expansion-MEX-20e.md)
+- [docs-backend-evidence-mobile-expansion-MEX-20f](docs-backend-evidence-mobile-expansion-MEX-20f.md)
 - [docs-backend-evidence-mobile-expansion-MEX-28](docs-backend-evidence-mobile-expansion-MEX-28.md)
 - [docs-backend-evidence-mobile-expansion-MEX-29](docs-backend-evidence-mobile-expansion-MEX-29.md)
 - [docs-backend-evidence-premium-PRM08_T05_GATE_MATRIX](docs-backend-evidence-premium-PRM08_T05_GATE_MATRIX.md)
@@ -591,4 +596,4 @@
 - [docs-use-cases-uc-015-find-nearest-best-price-station](docs-use-cases-uc-015-find-nearest-best-price-station.md)
 - [docs-user-business-logic](docs-user-business-logic.md)
 
-_Source: AlexandreZanata/brazil-fuel-prices @ 6a04d1ac2f00c4be4a7ef18bd493b35a16a3232f_
+_Source: AlexandreZanata/brazil-fuel-prices @ 08495125595f646034829c3131d0c01fd040958d_

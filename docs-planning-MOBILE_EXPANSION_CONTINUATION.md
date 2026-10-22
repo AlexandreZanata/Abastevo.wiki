@@ -1,5 +1,12 @@
 # Resume mobile expansion from the current local checkpoint
 
+Current override 2026-10-22: maintained dev inherited PR141/142/143 and
+MEX-20a/b. The new authorized batch MEX-20c/d/e/f is locally tested and complete,
+with migration000111 and full-source acceptance. PR144 carries20b–f; next is
+current-head guarded delivery, then MEX-21 only on renewed implementation scope. Use current PROGRESS over the historical guidance
+below. Preserve the occupied primary checkout; use .worktrees/main-reconciliation.
+No intermediate PR/merge/CI wait; source activation remains OFF.
+
 Current checkpoint, 2026-10-22: MEX-00–07, MEX-09, MEX-10, MEX-17/18/19,
 EE-00–03 and reviewed EE-11 are LOCAL_DONE / INTEGRATION_PENDING; use
 [current PROGRESS](docs-planning-PROGRESS.md) and their linked evidence. The authorized
@@ -52,7 +59,7 @@ This file is continuation guidance, not additional execution authorization.
    be mocked away.
 5. Read the selected unit and linked rules; do not rerun the entire project for
    this audit. Relevant code/config/base changes invalidate affected evidence.
-   The [dependency JSON](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/6a04d1ac2f00c4be4a7ef18bd493b35a16a3232f/docs/planning/EV_MEX_DEPENDENCIES.json) has no completion flags.
+   The [dependency JSON](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/08495125595f646034829c3131d0c01fd040958d/docs/planning/EV_MEX_DEPENDENCIES.json) has no completion flags.
 
 ## Reuse and guardrails that must survive the handoff
 

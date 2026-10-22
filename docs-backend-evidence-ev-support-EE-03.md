@@ -34,7 +34,7 @@ duplicates + quarantined per kind), quarantine-inside-decisions, closed
 payload/provenance per kind/profile, REVIEWED_SOURCE_ID aliases and fatal
 whole-batch refusal. No live paths; station-prep formats untouched.
 
-[Trusted profiles](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/6a04d1ac2f00c4be4a7ef18bd493b35a16a3232f/contracts/ev/preparation-profiles-v1.json)
+[Trusted profiles](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/08495125595f646034829c3131d0c01fd040958d/contracts/ev/preparation-profiles-v1.json)
 (`CONTRACT_FROZEN_RUNTIME_PENDING`, admission false in all three):
 
 - `ocm-br-20261021-v1` CANDIDATE_NOT_ADMITTED: EE-01 commit
@@ -52,20 +52,20 @@ whole-batch refusal. No live paths; station-prep formats untouched.
   reference); four roots, 14 units = 6 accepted + 5 duplicates +
   3 quarantined; one reviewed synthetic alias outside census.
 
-[Planned schemas](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/6a04d1ac2f00c4be4a7ef18bd493b35a16a3232f/contracts/openapi/ev-preparation-planned.json)
+[Planned schemas](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/08495125595f646034829c3131d0c01fd040958d/contracts/openapi/ev-preparation-planned.json)
 (4 schemas: PreparedManifest/Entity/Decision/Alias + 5 Payloads, zero paths),
-[byte/identity goldens](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/6a04d1ac2f00c4be4a7ef18bd493b35a16a3232f/contracts/testdata/ev/prepared-v1/byte-goldens.json)
+[byte/identity goldens](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/08495125595f646034829c3131d0c01fd040958d/contracts/testdata/ev/prepared-v1/byte-goldens.json)
 (3 canonical vectors incl. U+2028/2029 + HTML literals, 4 identity vectors),
-[synthetic fixtures](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/6a04d1ac2f00c4be4a7ef18bd493b35a16a3232f/contracts/testdata/ev/prepared-v1)
+[synthetic fixtures](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/08495125595f646034829c3131d0c01fd040958d/contracts/testdata/ev/prepared-v1)
 (nested + empty batches with hand-counted `expected-census.json`).
 
-Primitives: [Rust](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/6a04d1ac2f00c4be4a7ef18bd493b35a16a3232f/tools/station-prep/src/ev_contract.rs)
-`canonical_bytes`/`source_key`; [Go test](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/6a04d1ac2f00c4be4a7ef18bd493b35a16a3232f/backend/internal/platform/apicontract/ev_preparation_test.go)
-independent kin-openapi schema + payload + golden oracle; [local verifier](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/6a04d1ac2f00c4be4a7ef18bd493b35a16a3232f/scripts/verify-ev-prepared-contract.py)
+Primitives: [Rust](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/08495125595f646034829c3131d0c01fd040958d/tools/station-prep/src/ev_contract.rs)
+`canonical_bytes`/`source_key`; [Go test](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/08495125595f646034829c3131d0c01fd040958d/backend/internal/platform/apicontract/ev_preparation_test.go)
+independent kin-openapi schema + payload + golden oracle; [local verifier](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/08495125595f646034829c3131d0c01fd040958d/scripts/verify-ev-prepared-contract.py)
 envelope oracle returning only a minimized summary, always with
 `source_admission_enabled:false` and `input_bytes_verified:false`; never
 reads raw sources, emits rows, touches network/DB or publishes.
-[17-case oracle](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/6a04d1ac2f00c4be4a7ef18bd493b35a16a3232f/scripts/tests/test-ev-prepared-contract.py)
+[17-case oracle](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/08495125595f646034829c3131d0c01fd040958d/scripts/tests/test-ev-prepared-contract.py)
 covers hand counts, goldens, strict-JSON negatives, tamper/truncation/
 framing/descriptor/census/parent/duplicate/provenance/alias/license gates
 with resealed hashes.

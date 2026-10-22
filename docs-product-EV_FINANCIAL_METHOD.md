@@ -20,7 +20,7 @@ This is contract arithmetic, not acceptance of the EE-11 runtime tariff engine,
 measurement/window method, provider billing or SQL/report implementation.
 
 **EE-11 checkpoint, 2026-10-21:** the pure tariff scenario engine is implemented
-in Go/Kotlin with a Rust parity oracle over [42 shared synthetic rows](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/6a04d1ac2f00c4be4a7ef18bd493b35a16a3232f/contracts/testdata/ev/tariff-v1.csv)
+in Go/Kotlin with a Rust parity oracle over [42 shared synthetic rows](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/08495125595f646034829c3131d0c01fd040958d/contracts/testdata/ev/tariff-v1.csv)
 ([evidence](docs-backend-evidence-ev-support-EE-11.md)). Only INCLUDED tax with
 complete mandatory components, no undeclared minimum/maximum stage and the
 supported final half-up rounding produce KNOWN centavos; absent energy,
