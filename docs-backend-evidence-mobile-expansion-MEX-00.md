@@ -170,7 +170,7 @@ Verified command definitions, not executed product acceptance in this task:
 - From backend, documented disposable DB/preparer variables first, then
   `go test -race -tags=integration ./internal/modules/quality/... -count=1`
   and `go test ./internal/platform/apicontract -count=1`.
-  [Backend README](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/08495125595f646034829c3131d0c01fd040958d/backend/README.md) owns exact variables and DB
+  [Backend README](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/a5b08ef5b3d73515028c6d7da5653799705760bb/backend/README.md) owns exact variables and DB
   provisioning; don't assume a port is disposable or expose credentials.
 - `sqlc vet`, affected gofmt/build/vet/static checks and
   `GOTOOLCHAIN=go1.27.1 staticcheck` per backend tooling guidance when affected.
@@ -189,5 +189,5 @@ publication, CI query, PR, merge to main, wiki, source activation or device run.
 
 Stop after this task as requested. [Continuation instructions](docs-planning-MOBILE_EXPANSION_CONTINUATION.md)
 start with MEX-01, or independently EE-00, on refreshed accepted inputs. The
-[combined dependency map](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/08495125595f646034829c3131d0c01fd040958d/docs/planning/EV_MEX_DEPENDENCIES.json) remains
+[combined dependency map](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/a5b08ef5b3d73515028c6d7da5653799705760bb/docs/planning/EV_MEX_DEPENDENCIES.json) remains
 planning metadata; only MEX-00 changes to LOCAL_DONE in this audit.

@@ -279,18 +279,18 @@ load1 4.231, zero lock waiters/guard violations, no observed OOM or unexpected
 service restart. Sampling does not prove the absence of every transient peak.
 Existing container CPU/memory limits were unchanged.
 
-See [machine-readable selected results](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/08495125595f646034829c3131d0c01fd040958d/docs/backend/evidence/rst-hardening-20261010/summary.json),
-[source provenance](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/08495125595f646034829c3131d0c01fd040958d/docs/backend/evidence/rst-hardening-20261010/provenance-portable.json),
-[deployed executable hashes](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/08495125595f646034829c3131d0c01fd040958d/docs/backend/evidence/rst-hardening-20261010/deployed-binaries.sha256)
-and [private raw bundle manifest](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/08495125595f646034829c3131d0c01fd040958d/docs/backend/evidence/rst-hardening-20261010/bundle.json).
+See [machine-readable selected results](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/a5b08ef5b3d73515028c6d7da5653799705760bb/docs/backend/evidence/rst-hardening-20261010/summary.json),
+[source provenance](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/a5b08ef5b3d73515028c6d7da5653799705760bb/docs/backend/evidence/rst-hardening-20261010/provenance-portable.json),
+[deployed executable hashes](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/a5b08ef5b3d73515028c6d7da5653799705760bb/docs/backend/evidence/rst-hardening-20261010/deployed-binaries.sha256)
+and [private raw bundle manifest](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/a5b08ef5b3d73515028c6d7da5653799705760bb/docs/backend/evidence/rst-hardening-20261010/bundle.json).
 Source API/worker/loader revision is2cd3fb6; transport tooling revision5d42cb6.
 API/worker use the documented read-only executable override; the unchanged
 image tags alone do not describe their running revision. Keep those executables
 and their owned host directory while the Deployment references them.
 
-![Measured Rust preparation](https://raw.githubusercontent.com/AlexandreZanata/brazil-fuel-prices/08495125595f646034829c3131d0c01fd040958d/docs/assets/rst-hardening-20261010/rust-preparation.svg)
+![Measured Rust preparation](https://raw.githubusercontent.com/AlexandreZanata/brazil-fuel-prices/a5b08ef5b3d73515028c6d7da5653799705760bb/docs/assets/rst-hardening-20261010/rust-preparation.svg)
 
-![Observed RAM reserve during import](https://raw.githubusercontent.com/AlexandreZanata/brazil-fuel-prices/08495125595f646034829c3131d0c01fd040958d/docs/assets/rst-hardening-20261010/host-reserve.svg)
+![Observed RAM reserve during import](https://raw.githubusercontent.com/AlexandreZanata/brazil-fuel-prices/a5b08ef5b3d73515028c6d7da5653799705760bb/docs/assets/rst-hardening-20261010/host-reserve.svg)
 
 ## HTTPS outcome and safe stopping
 
@@ -324,7 +324,7 @@ mobile reliability, uploads/OCR/writes and long-term headroom are UNPROVEN.
 The H13 formula permits only explicitly hypothetical behavior estimates after
 an accepted repeated rate; it is not a capacity promise from this pilot.
 
-![One completed HTTPS window, not replicated capacity](https://raw.githubusercontent.com/AlexandreZanata/brazil-fuel-prices/08495125595f646034829c3131d0c01fd040958d/docs/assets/rst-hardening-20261010/https-pooled-qualified-5-p95.svg)
+![One completed HTTPS window, not replicated capacity](https://raw.githubusercontent.com/AlexandreZanata/brazil-fuel-prices/a5b08ef5b3d73515028c6d7da5653799705760bb/docs/assets/rst-hardening-20261010/https-pooled-qualified-5-p95.svg)
 
 ## Reproduction and private artifact retention
 
@@ -366,14 +366,14 @@ prepare_registry` in tools/station-prep; use a target/runtime compatible with
 the pinned Debian2.41 job image. CLI argument order is CSV, aliases, unique output
 directory, source URL, edition, UUID and preparation timestamp. Frozen arguments
 and 250m/512Mi deployment are in
-[the preparation Job record](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/08495125595f646034829c3131d0c01fd040958d/infra/scripts/load/manifests/rst-prepare-20261010.yaml).
+[the preparation Job record](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/a5b08ef5b3d73515028c6d7da5653799705760bb/infra/scripts/load/manifests/rst-prepare-20261010.yaml).
 Build its static timing driver with `CGO_ENABLED=0 go build -o DRIVER
  tools/station-prep/bench/vps_prepare.go` from the repository root. It runs one
 excluded warm-up plus five measured serial children, checking output hashes.
 
 Build the Go loader from backend using `CGO_ENABLED=0 GOOS=linux GOARCH=amd64
 go build -o STATION_LOAD ./cmd/station-load`. The
-[load Job record](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/08495125595f646034829c3131d0c01fd040958d/infra/scripts/load/manifests/rst-load-official-20261010.yaml)
+[load Job record](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/a5b08ef5b3d73515028c6d7da5653799705760bb/infra/scripts/load/manifests/rst-load-official-20261010.yaml)
 uses the existing secret reference,250m/256Mi, one supervisor retry,900s hard
 wall and `--publish --timeout14m --attempts3`. Supply flags as separate tokens
 as shown in YAML (`--timeout`, `14m`); never embed a DSN in commands/logs.

@@ -56,19 +56,19 @@ engine; raw rates/totals remain untouched (no persistence in this unit).
 
 ## Delivered
 
-- [Shared vectors](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/08495125595f646034829c3131d0c01fd040958d/contracts/testdata/ev/tariff-v1.csv): 42
+- [Shared vectors](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/a5b08ef5b3d73515028c6d7da5653799705760bb/contracts/testdata/ev/tariff-v1.csv): 42
   reviewed synthetic rows (22 columns), covering worked example 4 and
   inclusive grace/step boundaries, free-energy-with-paid-parking, explicit
   zero, member/standard eligibility, absent energy, currency/tax/completeness/
   min/max/rounding unknowns, changed tariff and timezone offsets, half-up
   below/exact/above, no premature rounding, exact money boundary/overflow,
   missing quantities and structurally invalid tariff/scenario shapes.
-- [Go engine](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/08495125595f646034829c3131d0c01fd040958d/backend/internal/modules/charging/domain/tariff.go):
+- [Go engine](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/a5b08ef5b3d73515028c6d7da5653799705760bb/backend/internal/modules/charging/domain/tariff.go):
   pure package `charging`, exact `math/big` rational arithmetic, typed
   `ValidationError` codes and frozen UNKNOWN reasons.
-- [Kotlin engine](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/08495125595f646034829c3131d0c01fd040958d/domain/src/main/kotlin/com/anpfuel/domain/charging/TariffCalculator.kt):
+- [Kotlin engine](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/a5b08ef5b3d73515028c6d7da5653799705760bb/domain/src/main/kotlin/com/anpfuel/domain/charging/TariffCalculator.kt):
   same precedence and BigInteger arithmetic; `TariffValidationException`.
-- [Rust parity](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/08495125595f646034829c3131d0c01fd040958d/tools/station-prep/src/ev_tariff.rs): checked
+- [Rust parity](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/a5b08ef5b3d73515028c6d7da5653799705760bb/tools/station-prep/src/ev_tariff.rs): checked
   `i128` oracle for the reviewed envelope plus a minimal RFC3339 instant
   parser; the integration test executes the same CSV. It is a parity
   oracle, not the production billing service; no new dependency.
