@@ -8,7 +8,7 @@ Planning revision: 2026-10-05; [commercial community plan](docs-planning-COMMERC
 
 ## How to execute
 
-Read [AGENTS](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/2480d2cc2b4de4f181da666cc3f169fd812a88f1/AGENTS.md), [FAST_EXECUTION](docs-planning-FAST_EXECUTION.md), current [PROGRESS](docs-planning-PROGRESS.md) and the selected task. [DELIVERY_WORKFLOW](docs-planning-DELIVERY_WORKFLOW.md) and [CI_PLAN](docs-planning-CI_PLAN.md) govern one issue/atomic commit per task and one milestone/isolated branch per phase, local checkpoints and one cumulative final project batch PR under ADR-018. Helpers and required Quick verification are active; protection was reverified on 2026-09-30. Historical task labels remain as original estimates where not individually reconciled; Git and linked evidence determine actual state.
+Read [AGENTS](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/6a04d1ac2f00c4be4a7ef18bd493b35a16a3232f/AGENTS.md), [FAST_EXECUTION](docs-planning-FAST_EXECUTION.md), current [PROGRESS](docs-planning-PROGRESS.md) and the selected task. [DELIVERY_WORKFLOW](docs-planning-DELIVERY_WORKFLOW.md) and [CI_PLAN](docs-planning-CI_PLAN.md) govern one issue/atomic commit per task and one milestone/isolated branch per phase, local checkpoints and one cumulative final project batch PR under ADR-018. Helpers and required Quick verification are active; protection was reverified on 2026-09-30. Historical task labels remain as original estimates where not individually reconciled; Git and linked evidence determine actual state.
 
 [Functional multiplatform delivery](docs-planning-MOBILE_DELIVERY_PLAN.md) is the new plan. **G09 is a deferred real-production RELEASE after G24-ANDROID-COMMERCIAL for Android/backend scope, not an app-entry blocker (ADR-016).** Historical full G18 remains unaccepted; iOS is archived until a new explicit user request. App work requires **G09-LOCAL**: the locally validated corrections integrated with current-head required CI. Free email-code/Google/Apple accounts and 280-character comments are user-confirmed; future functionality is NOT IMPLEMENTED merely by this plan. Existing Android regression remains allowed at any time.
 
@@ -25,6 +25,35 @@ Existing phase tasks below retain their detailed scoped checks; “all earlier p
 **Independent website phase:** [P25 — Static landing page](#p25--static-landing-page) follows its own T01–T05 sequence after existing G09-LOCAL integration. It can be built locally before Play Store availability; it neither blocks nor accepts Android/backend release gates. This planning request authorizes local docs only, with website publication and store-link activation handled separately.
 
 **Fuel quality planning overlay (2026-10-14):** [FQ-00–FQ-17](#fuel-quality-evidence-and-station-reliability) adds official quality history, Rust preparation extensions, structured consumer reports and calibrated station/fuel reliability targets. Planning is local-only; implementation selection must reconcile the existing app-first/safety checkpoints. No phase reorder, score publication or new runtime acceptance follows from this overlay.
+
+**Mobile expansion overlay (2026-10-20):** [MEX-00–MEX-39](docs-planning-MOBILE_EXPANSION_EXECUTION_PLAN.md)
+coordinates the requested one-free-vehicle/Premium amendment, existing PRM
+financial/cloud Android completion, local place-search optimization, national
+price questions and FQ official-record/station filters. MEX-20 has six mandatory
+real-enforcement children. This is planning-only, with canonical PRM/FQ/OPT task
+reuse, no source activation or release inference, preserved retained data and
+future D still held. [Product rules](docs-product-MOBILE_EXPANSION_CONTRACT.md),
+[agent prompt](docs-planning-MOBILE_EXPANSION_EXECUTION_PROMPT.md).
+
+**Foundation/contracts (2026-10-21):** [MEX-00](docs-backend-evidence-mobile-expansion-MEX-00.md),
+[MEX-01](docs-backend-evidence-mobile-expansion-MEX-01.md) and
+[MEX-02](docs-backend-evidence-mobile-expansion-MEX-02.md) are LOCAL_DONE /
+INTEGRATION_PENDING. [Continuation](docs-planning-MOBILE_EXPANSION_CONTINUATION.md)
+also records [MEX-03 baselines](docs-backend-evidence-mobile-expansion-MEX-03.md)
+and [EE-00/01/02 inventory/qualification/contracts](docs-backend-evidence-ev-support-EE-02.md)
+as LOCAL_DONE / INTEGRATION_PENDING. Next EE-03 or independent MEX-04; product runtime
+quota/query/UI behavior remains pending its owning units.
+
+**Full EV extension (2026-10-20):** [EE-00–31](docs-planning-EV_FULL_SUPPORT_EXECUTION_PLAN.md)
+adds BEV/PHEV/non-plug-in hybrid data support to MEX without renumbering existing
+owners. [Source research](docs-planning-EV_SOURCE_RESEARCH.md),
+[EV rules](docs-product-EV_SUPPORT_CONTRACT.md),
+[combined dependencies](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/6a04d1ac2f00c4be4a7ef18bd493b35a16a3232f/docs/planning/EV_MEX_DEPENDENCIES.json) and
+[agent prompt](docs-planning-EV_SUPPORT_EXECUTION_PROMPT.md) govern initial source
+qualification, Rust batches, Go contracts, community prices, Room/offline and
+private EV ledger/report/sync. Planning only; 77 combined execution units include
+one conditional operator-access unit. No all-chargers/live-coverage claim, provider
+purchase, charging control/payment, D override or release/activation is implied.
 
 ## P00 — Project identity documentation and visual preview
 
@@ -3479,7 +3508,7 @@ Current authority: local planning only (specification revision 2, including the 
 
 ### P25-T01 — Landing content, visual and decision contract
 
-- **ID / priority / status:** P25-T01 / MUST / LOCAL_DONE (2026-10-05, issue #106) — APPROVED. Output: [content contract](docs-product-LANDING_CONTENT_CONTRACT.md), [375 px](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/2480d2cc2b4de4f181da666cc3f169fd812a88f1/docs/assets/landing/wireframe-375.svg) and [1280 px](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/2480d2cc2b4de4f181da666cc3f169fd812a88f1/docs/assets/landing/wireframe-1280.svg) wireframes.
+- **ID / priority / status:** P25-T01 / MUST / LOCAL_DONE (2026-10-05, issue #106) — APPROVED. Output: [content contract](docs-product-LANDING_CONTENT_CONTRACT.md), [375 px](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/6a04d1ac2f00c4be4a7ef18bd493b35a16a3232f/docs/assets/landing/wireframe-375.svg) and [1280 px](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/6a04d1ac2f00c4be4a7ef18bd493b35a16a3232f/docs/assets/landing/wireframe-1280.svg) wireframes.
 - **Goal:** Freeze a clear Portuguese product explanation, calm section layout, approved visual contract, legal-destination requirements, owner-decision status and truthful prelaunch/published-store states.
 - **Inputs / rules:** [Landing specification](docs-planning-STATIC_LANDING_PLAN.md), B-BR-L01–L07, BUC-L01–L05; approved brand, [security/privacy plan](docs-security-SECURITY_PRIVACY.md) and current owning product/release evidence. Zaflas is a read-only design/SEO reference.
 - **Dependencies:** Existing G09-LOCAL integration and approved identity; no public Play Store listing needed to plan the prelaunch state.

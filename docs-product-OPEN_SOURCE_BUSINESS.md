@@ -1,6 +1,6 @@
 # Open source and business boundaries
 
-The [Premium plan](docs-planning-PREMIUM_BACKEND_APP_PLAN.md) covers optional cloud services and private individual vehicle-work tools. Three local vehicles/history/basic alerts, free recovery/export/deletion and community trust stay independent of payment. The first ten backend tasks are authorized; real payments remain OFF pending the future payment module.
+The [Premium plan](docs-planning-PREMIUM_BACKEND_APP_PLAN.md) covers optional cloud services and private individual vehicle-work tools. [Registration v2](docs-product-VEHICLE_REGISTRATION_POLICY.md) freezes one free new vehicle and Premium extras, preserving held vehicles/history/basic alerts, free recovery/export/deletion and community trust. Runtime admission remains pending MEX-07/08; real payments remain OFF pending the future payment module.
 
 Status: planning. Preserve the existing MIT license and attribution. The project name is **abastevo**, selected on 2026-10-01; the maintainer supplied its logo. The README composition is pending visual approval. This documentation task does not rename packages, publish a new mobile app identity or register marks/domains.
 
@@ -12,7 +12,7 @@ A future API/fleet/merchant offering needs validation of demand, data licensing,
 
 ## License and contributions
 
-The actual [MIT license](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/2480d2cc2b4de4f181da666cc3f169fd812a88f1/LICENSE) is authoritative; preserve its copyright and permission notices. A repository hyperlink alone does not replace those notices. The [OSI MIT text](https://opensource.org/license/mit) supports commercial reuse under its terms. Past MIT distributions retain those granted rights; a new licensing decision cannot erase them.
+The actual [MIT license](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/6a04d1ac2f00c4be4a7ef18bd493b35a16a3232f/LICENSE) is authoritative; preserve its copyright and permission notices. A repository hyperlink alone does not replace those notices. The [OSI MIT text](https://opensource.org/license/mit) supports commercial reuse under its terms. Past MIT distributions retain those granted rights; a new licensing decision cannot erase them.
 
 Current recommendation: keep MIT during backend MVP development to avoid an accidental mixed-license boundary. Decision pending before accepting contributions under any changed terms: MIT throughout versus Apache-2.0 client/new code versus AGPL-3.0 backend. Evaluate network-copyleft obligations, dependency compatibility, copyright ownership and contributor consent with qualified review before any change. No relicensing is performed here.
 

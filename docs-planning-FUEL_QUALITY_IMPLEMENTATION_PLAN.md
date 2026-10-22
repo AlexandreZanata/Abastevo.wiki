@@ -1,5 +1,14 @@
 # Fuel quality evidence and station reliability implementation plan
 
+**2026-10-20 official-record exploration extension:**
+[MEX plan](docs-planning-MOBILE_EXPANSION_EXECUTION_PLAN.md) coordinates remaining real FQ-06
+source/runtime acceptance, scoped FQ-07/08 attribution and FQ-14/16/17 consumers
+for national records plus station occurrence filters. [MEX rules](docs-product-MOBILE_EXPANSION_CONTRACT.md)
+separate assays/actions/source-reported infractions/fine records, current-company
+association and proven site history, with honest dates/census/unknown coverage.
+Existing FQ ownership remains canonical; no duplicate ledger, numeric score,
+national completeness, activation or D override is established by this plan.
+
 **2026-10-14 D deferral — adopted maintainer restriction:** [Future D](docs-planning-FUTURE_EVIDENCE_BUSINESS_PLAN.md) supersedes earlier timing for FQ-10 and document attachment in FQ-15. They are DEFERRED_FUTURE until the app is extremely consolidated and has thousands of real clients, unless the maintainer explicitly requests earlier named D scope. FQ-00–08 source evidence remains intact; official history/non-document reporting need not wait. The dependency slices below prevent deferred proof work from blocking selected document-free delivery or being implemented under another label.
 
 Status: PLANNING_LOCAL_DONE / IMPLEMENTATION_PLANNED.
@@ -61,12 +70,12 @@ Evidence Store edit. Planning is isolated in the attached fuel-quality-plan
 worktree; no primary checkout file or occupied dev branch was changed.
 
 - [Rust station preparation](docs-planning-RUST_STATION_INGESTION_PLAN.md) and
-  [PMQC parser](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/2480d2cc2b4de4f181da666cc3f169fd812a88f1/tools/station-prep/src/pmqc.rs) already exist. The current
+  [PMQC parser](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/6a04d1ac2f00c4be4a7ef18bd493b35a16a3232f/tools/station-prep/src/pmqc.rs) already exist. The current
   five-column PMQC extract creates coordinate candidates; it does not preserve
   assays, measured results, units or conformity. Its sample-level deduplication
   must not be reused to discard separate assays. Preserve its output contract
   and add a distinct versioned quality stream.
-- [Go prepared loader](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/2480d2cc2b4de4f181da666cc3f169fd812a88f1/backend/internal/modules/directory/adapters/registry/prepared.go)
+- [Go prepared loader](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/6a04d1ac2f00c4be4a7ef18bd493b35a16a3232f/backend/internal/modules/directory/adapters/registry/prepared.go)
   and Directory own catalog writes and canonical identity. Rust prepares bounded
   artifacts; Go validates and publishes through explicitly owned modules.
   There is no Rust write access to canonical/shared tables.
@@ -591,7 +600,7 @@ cross-references, states/dependencies, whitespace and scoped secret/PII review.
 No runtime aggregate suite is needed for these documentation changes.
 
 For implementation, choose only affected commands from the existing
-[backend workspace](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/2480d2cc2b4de4f181da666cc3f169fd812a88f1/backend/README.md) and
+[backend workspace](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/6a04d1ac2f00c4be4a7ef18bd493b35a16a3232f/backend/README.md) and
 [test strategy](docs-backend-TEST_STRATEGY.md). Existing building blocks:
 
 ```sh
