@@ -4,11 +4,11 @@ Synthetic UI captured on 2026-10-11 using Compose PixelCopy from the actual
 API 26 emulator, not mockups. Wi-Fi and mobile data disabled. Games test storage
 is isolated from account data. Images are original PNG captures, without editing.
 
-- [Portuguese dark selector](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/08a54dc49c2e43a85aba56a7b56ae96d692cec61/docs/mobile/evidence/games-v1/selector-dark-pt.png): scrollable illustrated cards.
-- [Fuel Flight](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/08a54dc49c2e43a85aba56a7b56ae96d692cec61/docs/mobile/evidence/games-v1/flight-dark-pt.png): pumps, fuel, impulse feedback and controls.
-- [Fuel Run](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/08a54dc49c2e43a85aba56a7b56ae96d692cec61/docs/mobile/evidence/games-v1/run-dark-pt.png): lane obstacles and directional/action controls.
-- [Landscape Run](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/08a54dc49c2e43a85aba56a7b56ae96d692cec61/docs/mobile/evidence/games-v1/landscape-run.png): stable native stage and readable sidebar.
-- [Landscape 2x text](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/08a54dc49c2e43a85aba56a7b56ae96d692cec61/docs/mobile/evidence/games-v1/landscape-font2.png): tutorial scrolled to its start action.
+- [Portuguese dark selector](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/2480d2cc2b4de4f181da666cc3f169fd812a88f1/docs/mobile/evidence/games-v1/selector-dark-pt.png): scrollable illustrated cards.
+- [Fuel Flight](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/2480d2cc2b4de4f181da666cc3f169fd812a88f1/docs/mobile/evidence/games-v1/flight-dark-pt.png): pumps, fuel, impulse feedback and controls.
+- [Fuel Run](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/2480d2cc2b4de4f181da666cc3f169fd812a88f1/docs/mobile/evidence/games-v1/run-dark-pt.png): lane obstacles and directional/action controls.
+- [Landscape Run](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/2480d2cc2b4de4f181da666cc3f169fd812a88f1/docs/mobile/evidence/games-v1/landscape-run.png): stable native stage and readable sidebar.
+- [Landscape 2x text](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/2480d2cc2b4de4f181da666cc3f169fd812a88f1/docs/mobile/evidence/games-v1/landscape-font2.png): tutorial scrolled to its start action.
 
 Portrait captures are 1080×1731; landscape captures are 1794×1017, excluding
 system bars. The selector and 2x-font tutorial are scrollable; each image shows

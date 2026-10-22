@@ -30,7 +30,7 @@ Validation: PASS
 Behavior/evaluation fingerprint (sorted twelve changed code/test/manifest/report
 paths, NUL separators and bytes): `a54106d83784dca4c460576e4cd1a032695fcd9be01ce84c091cc4832e5ebf35`. Source parent: `82aaa22`.
 
-[Anonymous ground truth](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/08a54dc49c2e43a85aba56a7b56ae96d692cec61/docs/mobile/ocr-scenarios.json) and [sanitized exact-value results](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/08a54dc49c2e43a85aba56a7b56ae96d692cec61/docs/mobile/ocr-evaluation-20261008.json)
+[Anonymous ground truth](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/2480d2cc2b4de4f181da666cc3f169fd812a88f1/docs/mobile/ocr-scenarios.json) and [sanitized exact-value results](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/2480d2cc2b4de4f181da666cc3f169fd812a88f1/docs/mobile/ocr-evaluation-20261008.json)
 cover twenty unique, hash-identified real photos. Initial same-corpus reading:
 51/76 exact product-and-value pairs, 25 misses and three incorrect associations.
 Final: 60/76 exact (78.95% recall), sixteen misses and zero incorrect associated

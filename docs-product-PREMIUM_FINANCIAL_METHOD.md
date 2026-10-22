@@ -1,6 +1,6 @@
 # Premium financial method v1
 
-State: frozen source examples for PRM00-T03; the professional engine is not implemented in this batch. [Golden vectors](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/08a54dc49c2e43a85aba56a7b56ae96d692cec61/contracts/testdata/premium/financial-v1.json) are synthetic and shared by later Go/Kotlin consumers.
+State: frozen source examples for PRM00-T03; the professional engine is not implemented in this batch. [Golden vectors](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/2480d2cc2b4de4f181da666cc3f169fd812a88f1/contracts/testdata/premium/financial-v1.json) are synthetic and shared by later Go/Kotlin consumers.
 
 Actual BRL total is authoritative integer centavos. Quantity is integer milli-litres or milli-cubic-metres; odometer is integer metres. Optional advertised unit price uses existing milli-BRL vocabulary. Discounts/rounding may make the advertised product differ from actual paid total; preserve and flag, never rewrite actual amount. Parse Brazilian decimal text exactly; checked intermediates/rational arithmetic, half-up only at display boundary. Input ceilings: total 1e12 centavos, quantity 1e9 milli-units, odometer 1e12 metres, unit price 1e6 milli-BRL (existing wire bound); reject negative/overflow/noncanonical precision.
 

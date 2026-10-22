@@ -25,7 +25,7 @@ Next construction: [Android/VPS P34–P38](docs-planning-ANDROID_VPS_PLAN.md) an
 - [INFRASTRUCTURE_PLAN](docs-backend-INFRASTRUCTURE_PLAN.md) — environments, deployment, recovery, observability and cost assumptions.
 - [DELIVERY_WORKFLOW](docs-planning-DELIVERY_WORKFLOW.md), [FAST_EXECUTION](docs-planning-FAST_EXECUTION.md) and [CI_PLAN](docs-planning-CI_PLAN.md) — isolated phase branches/checkpoints, task issues/commits, immediate targeted tests, final project batch CI/PR merge/wiki and separate full release.
 - [Phase record](docs-planning-templates-PHASE_RECORD.md), [task issue](docs-planning-templates-TASK_ISSUE.md) and [phase PR](docs-planning-templates-PHASE_PR.md) — templates for G01-FLOW helpers; no remote records are implied.
-- [AI_ENGINEERING_CONTRACT](docs-AI_ENGINEERING_CONTRACT.md) and [AGENTS](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/08a54dc49c2e43a85aba56a7b56ae96d692cec61/AGENTS.md) — bounded task workflow and DOD-1.
+- [AI_ENGINEERING_CONTRACT](docs-AI_ENGINEERING_CONTRACT.md) and [AGENTS](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/2480d2cc2b4de4f181da666cc3f169fd812a88f1/AGENTS.md) — bounded task workflow and DOD-1.
 - [MIGRATION_PLAN](docs-MIGRATION_PLAN.md) — each existing feature, offline/conflict behavior and P10 integration.
 - [Backend BUC-001…008](docs-use-cases-backend-use-cases.md) — actor/preconditions/flows/rules/events/acceptance.
 - [ADR_INDEX](docs-ADR_INDEX.md) — existing decisions plus backend and delivery policy decisions.
@@ -37,7 +37,7 @@ Next construction: [Android/VPS P34–P38](docs-planning-ANDROID_VPS_PLAN.md) an
 
 Every task: AGENTS → PROGRESS → selected roadmap task → relevant product/rule/BUC → ADR → specific API/schema → relevant tests/code. Import work adds ANP_INGESTION; security/media adds SECURITY_PRIVACY; deployment adds INFRASTRUCTURE_PLAN. No need to reload every plan per task.
 
-Legacy Android references: [user-business-logic](docs-user-business-logic.md), [architecture](docs-architecture.md), [tech-stack](docs-tech-stack.md), [glossary/BR-001…028](docs-glossary.md), [data-sources](docs-data-sources.md), [local build](docs-local-build.md), [privacy policy](docs-privacy-policy.md), [use cases](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/08a54dc49c2e43a85aba56a7b56ae96d692cec61/docs/use-cases). These remain historical/current-app context; audit conflicts are explicitly tracked.
+Legacy Android references: [user-business-logic](docs-user-business-logic.md), [architecture](docs-architecture.md), [tech-stack](docs-tech-stack.md), [glossary/BR-001…028](docs-glossary.md), [data-sources](docs-data-sources.md), [local build](docs-local-build.md), [privacy policy](docs-privacy-policy.md), [use cases](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/2480d2cc2b4de4f181da666cc3f169fd812a88f1/docs/use-cases). These remain historical/current-app context; audit conflicts are explicitly tracked.
 
 ## References checked for this plan
 

@@ -286,9 +286,9 @@ file sizes into game performance guarantees.
 ## Current deliverables and next action
 
 See [asset pack](docs-assets-games-fuel-v1-README.md),
-[manifest](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/08a54dc49c2e43a85aba56a7b56ae96d692cec61/docs/assets/games/fuel-v1/manifest.json),
-[interactive 3D review](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/08a54dc49c2e43a85aba56a7b56ae96d692cec61/docs/assets/games/fuel-v1/preview.html) and
-[rendered contact sheet](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/08a54dc49c2e43a85aba56a7b56ae96d692cec61/docs/assets/games/fuel-v1/contact-sheet.png).
+[manifest](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/2480d2cc2b4de4f181da666cc3f169fd812a88f1/docs/assets/games/fuel-v1/manifest.json),
+[interactive 3D review](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/2480d2cc2b4de4f181da666cc3f169fd812a88f1/docs/assets/games/fuel-v1/preview.html) and
+[rendered contact sheet](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/2480d2cc2b4de4f181da666cc3f169fd812a88f1/docs/assets/games/fuel-v1/contact-sheet.png).
 GME-00 verification is recorded in the asset README/current PROGRESS.
 Next: review the V1 art and select GME-01; choose 2.5D as the default unless
 real-time 3D is a product requirement. No later GME implementation is implied.

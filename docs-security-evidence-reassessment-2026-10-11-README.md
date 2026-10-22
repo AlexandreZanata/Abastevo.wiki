@@ -5,7 +5,7 @@ Source snapshot: `/tmp/abastevo-review-final-20261011-kk55rep3`, created with
 `git archive HEAD`. Existing dirty/untracked planning documents were read
 separately; they are not part of this tested commit. No runtime fix was applied.
 
-See [summary.json](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/08a54dc49c2e43a85aba56a7b56ae96d692cec61/docs/security/evidence/reassessment-2026-10-11/summary.json) for counts and probe SHA-256 values, the
+See [summary.json](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/2480d2cc2b4de4f181da666cc3f169fd812a88f1/docs/security/evidence/reassessment-2026-10-11/summary.json) for counts and probe SHA-256 values, the
 [assessment](docs-security-SECURITY_OFFLINE_REASSESSMENT_2026-10-11.md) for interpretation,
 and the [correction plan](docs-planning-SECURITY_OFFLINE_CORRECTION_PLAN_2026-10-11.md).
 
@@ -13,30 +13,30 @@ and the [correction plan](docs-planning-SECURITY_OFFLINE_CORRECTION_PLAN_2026-10
 
 - Backend: `GOMAXPROCS=2 go test -race -p 2 -count=1 ./...` from the snapshot's
   `backend/`, using `/tmp/abastevo-audit-go-cache`. All 71 tested packages passed
-  in [backend-unit.txt](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/08a54dc49c2e43a85aba56a7b56ae96d692cec61/docs/security/evidence/reassessment-2026-10-11/backend-unit.txt). An initial restricted run could not
+  in [backend-unit.txt](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/2480d2cc2b4de4f181da666cc3f169fd812a88f1/docs/security/evidence/reassessment-2026-10-11/backend-unit.txt). An initial restricted run could not
   bind `httptest` sockets; the authorized rerun is the reported result.
 - Real PostgreSQL/PostGIS: eight adapter/HTTP packages passed with `-race`,
   `-tags=integration`, `-p 2`, `-count=1`, `-timeout 8m`; see
-  [postgis-integration.txt](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/08a54dc49c2e43a85aba56a7b56ae96d692cec61/docs/security/evidence/reassessment-2026-10-11/postgis-integration.txt). Packages: account/adapters,
+  [postgis-integration.txt](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/2480d2cc2b4de4f181da666cc3f169fd812a88f1/docs/security/evidence/reassessment-2026-10-11/postgis-integration.txt). Packages: account/adapters,
   privacy/adapters, community/adapters, evidence/adapters, feedback/adapters,
   identity/adapters, privacy/adapters/http, community/adapters/http.
-- Ten added Go unit characterizations: [go-characterization.txt](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/08a54dc49c2e43a85aba56a7b56ae96d692cec61/docs/security/evidence/reassessment-2026-10-11/go-characterization.txt)
-  and [oidc-characterization.txt](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/08a54dc49c2e43a85aba56a7b56ae96d692cec61/docs/security/evidence/reassessment-2026-10-11/oidc-characterization.txt). Three additional
-  real-SQL characterizations: [sql-characterization.txt](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/08a54dc49c2e43a85aba56a7b56ae96d692cec61/docs/security/evidence/reassessment-2026-10-11/sql-characterization.txt).
-  Source is retained under [probes](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/08a54dc49c2e43a85aba56a7b56ae96d692cec61/docs/security/evidence/reassessment-2026-10-11/probes) as `.go.txt`, not installed into the
+- Ten added Go unit characterizations: [go-characterization.txt](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/2480d2cc2b4de4f181da666cc3f169fd812a88f1/docs/security/evidence/reassessment-2026-10-11/go-characterization.txt)
+  and [oidc-characterization.txt](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/2480d2cc2b4de4f181da666cc3f169fd812a88f1/docs/security/evidence/reassessment-2026-10-11/oidc-characterization.txt). Three additional
+  real-SQL characterizations: [sql-characterization.txt](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/2480d2cc2b4de4f181da666cc3f169fd812a88f1/docs/security/evidence/reassessment-2026-10-11/sql-characterization.txt).
+  Source is retained under [probes](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/2480d2cc2b4de4f181da666cc3f169fd812a88f1/docs/security/evidence/reassessment-2026-10-11/probes) as `.go.txt`, not installed into the
   application. Counts overlap aggregate package execution; do not add them as
   independent aggregate suites.
-- Android/JVM: 43 tests in [android-selected.txt](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/08a54dc49c2e43a85aba56a7b56ae96d692cec61/docs/security/evidence/reassessment-2026-10-11/android-selected.txt), then 51
-  disjoint affected tests in [android-ui-auth.txt](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/08a54dc49c2e43a85aba56a7b56ae96d692cec61/docs/security/evidence/reassessment-2026-10-11/android-ui-auth.txt), all
+- Android/JVM: 43 tests in [android-selected.txt](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/2480d2cc2b4de4f181da666cc3f169fd812a88f1/docs/security/evidence/reassessment-2026-10-11/android-selected.txt), then 51
+  disjoint affected tests in [android-ui-auth.txt](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/2480d2cc2b4de4f181da666cc3f169fd812a88f1/docs/security/evidence/reassessment-2026-10-11/android-ui-auth.txt), all
   passed. The first group includes five added characterization cases retained
-  in [android-characterization.patch.txt](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/08a54dc49c2e43a85aba56a7b56ae96d692cec61/docs/security/evidence/reassessment-2026-10-11/android-characterization.patch.txt).
+  in [android-characterization.patch.txt](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/2480d2cc2b4de4f181da666cc3f169fd812a88f1/docs/security/evidence/reassessment-2026-10-11/android-characterization.patch.txt).
   Tests used cached JDK 17, existing Android SDK, offline Gradle, two workers,
   no dependency installation. These are JVM tests, not phone/UI acceptance.
 - Parser: a child JVM with `-Xmx32m -XX:MaxMetaspaceSize=64m` ran unchanged
   compiled production parser classes and the synthetic harness in
-  [ReviewParser.java.txt](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/08a54dc49c2e43a85aba56a7b56ae96d692cec61/docs/security/evidence/reassessment-2026-10-11/ReviewParser.java.txt). A 172,161-byte compressed XLSX
+  [ReviewParser.java.txt](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/2480d2cc2b4de4f181da666cc3f169fd812a88f1/docs/security/evidence/reassessment-2026-10-11/ReviewParser.java.txt). A 172,161-byte compressed XLSX
   containing 4,096 allowed-length shared strings exhausted the heap; see
-  [parser-heap.txt](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/08a54dc49c2e43a85aba56a7b56ae96d692cec61/docs/security/evidence/reassessment-2026-10-11/parser-heap.txt). The synthetic temporary XLSX was removed.
+  [parser-heap.txt](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/2480d2cc2b4de4f181da666cc3f169fd812a88f1/docs/security/evidence/reassessment-2026-10-11/parser-heap.txt). The synthetic temporary XLSX was removed.
 
 **A passing characterization means the defect was reproduced. It is not a
 passing safety requirement.** Remediation must invert the assertion and show
@@ -76,7 +76,7 @@ the unsafe behavior is refused/recovered without weakening existing tests.
 Local links, seven probe hashes, finding/task IDs and whitespace checks passed.
 `check-security.sh --static-only` and the tracked-file secret gate passed; an
 additional review covered the owned untracked documents/evidence that the tracked
-gate excludes. See [documentation-checks.txt](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/08a54dc49c2e43a85aba56a7b56ae96d692cec61/docs/security/evidence/reassessment-2026-10-11/documentation-checks.txt). These
+gate excludes. See [documentation-checks.txt](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/2480d2cc2b4de4f181da666cc3f169fd812a88f1/docs/security/evidence/reassessment-2026-10-11/documentation-checks.txt). These
 are structural checks, not a new vulnerability advisory scan.
 
 ## Limits

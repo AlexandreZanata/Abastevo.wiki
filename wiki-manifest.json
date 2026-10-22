@@ -1,19 +1,19 @@
 {
   "pages": {
     "Home.md": {
-      "sha256": "b566a60a91d03a6ccb3de785f342f085ada78b565d99f9391ecea667020fadaa",
+      "sha256": "a4a3e9f4b49981bb7cae8bac8978d7e6299b3c634a80e7c97c4c53b55c584fa8",
       "source": "README.md"
     },
     "Roadmap.md": {
-      "sha256": "a62572d60677610aaf379f3f09aac5cec9f5478b8e9062f51241bbe0aa9aedbf",
+      "sha256": "fa3c7bdb73d16807c13b843c907438c181ee827a5f02c0b50b6f8ef9a14f6983",
       "source": "ROADMAP.md"
     },
     "Trademarks.md": {
-      "sha256": "8484f2bd9f1d7a44bda4d6a34b0fa7a74cd2b753bd9ab8f22e694202f4bdad51",
+      "sha256": "04872238f18d2991b873d5913f45edcd78a338eb8b9a425a0a9a6c9018c9a505",
       "source": "TRADEMARKS.md"
     },
     "_Sidebar.md": {
-      "sha256": "1f037b7a431f1603fed4aa06b13634506e68e1d15cb123b586a7aa06fcbcb730",
+      "sha256": "d7203fcb918756bcc06c98a5533b4e1067ca36d67ab335f8357bbb4f0ef3fed7",
       "source": "generated:_Sidebar"
     },
     "docs-ADR_INDEX.md": {
@@ -33,7 +33,7 @@
       "source": "docs/MIGRATION_PLAN.md"
     },
     "docs-README.md": {
-      "sha256": "e2215c15c1a21cd0fd8712dbdc664a034a11f689df7dd3641c461962822f1cb2",
+      "sha256": "72b1719f91648ebf7eade4090344a3a4946f0c2097281d42f7d2c9859ee0e2c7",
       "source": "docs/README.md"
     },
     "docs-adr-001-kotlin-compose-stack.md": {
@@ -125,7 +125,7 @@
       "source": "docs/architecture.md"
     },
     "docs-assets-brand-README.md": {
-      "sha256": "035361deab279e71db18ac365fd23e75041a536e1a2e493b2d288c52e9eea6bf",
+      "sha256": "b09106c47a827ae58ecb2cf73678f69891d49fc884ce7a2b482210b1226a3971",
       "source": "docs/assets/brand/README.md"
     },
     "docs-assets-flags-ATTRIBUTION.md": {
@@ -133,31 +133,31 @@
       "source": "docs/assets/flags/ATTRIBUTION.md"
     },
     "docs-assets-fuel-icons-README.md": {
-      "sha256": "1af7a663f28eff7c88468eab0b9959708f55e24061ead1df46110b25a664872a",
+      "sha256": "42e3af05840a49526686a427d864f5ffdb18e8db0b9ff3a50e26fce5d75f1764",
       "source": "docs/assets/fuel-icons/README.md"
     },
     "docs-assets-games-fuel-v1-README.md": {
-      "sha256": "503b932a2b74ad00b96ac1acbb164981abaa317cf44d44635126a4796b7c30f7",
+      "sha256": "0b909d4d11242d314266caff58aed59d6a3cf19b45c1153d97074c09fc63a5c6",
       "source": "docs/assets/games/fuel-v1/README.md"
     },
     "docs-assets-home-art-README.md": {
-      "sha256": "a58ed06b57981ffa867b9c94fb3d11032140a4f7a25445992159ee754594e018",
+      "sha256": "1bd015edf221051541b133612079bb592d4138aaa6ce9b827dcabe8cb03620c0",
       "source": "docs/assets/home-art/README.md"
     },
     "docs-assets-home-icons-README.md": {
-      "sha256": "ef36cb33fa48315b8d7572955ac7f093173f4e122885aa1772f44b275efdd72b",
+      "sha256": "08e83cd24d5dff96f989b100973c882f3287f3384fc72017a2189847dd7f6d28",
       "source": "docs/assets/home-icons/README.md"
     },
     "docs-assets-landing-fleet-android-20261012-BRIEF.md": {
-      "sha256": "17d0562a6ad181f30507a21205b5b622e68431221d9cb1806844de15687a9adc",
+      "sha256": "2af3846d1664e06007a50ab87230ffc74d9e016ea17aa7494e57ef94692b72dc",
       "source": "docs/assets/landing/fleet-android-20261012/BRIEF.md"
     },
     "docs-assets-landing-hero-20261011-BRIEF.md": {
-      "sha256": "426114058ca3cc3ff0e4ce7c9463fb12ef3395a42303d64da3a5bb85bbdf9bab",
+      "sha256": "b4667907633c358a5fbebd19b40c5583e01183700d348771aadb1ee609755e7c",
       "source": "docs/assets/landing/hero-20261011/BRIEF.md"
     },
     "docs-assets-landing-illustrated-20261012-BRIEF.md": {
-      "sha256": "f3cd73b56e99d7820fb2c5b2a5132ab87d86817e096ca368d84c9de0903cab62",
+      "sha256": "76f8416f3add0badbb6869426cb805b412a5830f0d52c064b00478018f9bcf01",
       "source": "docs/assets/landing/illustrated-20261012/BRIEF.md"
     },
     "docs-assets-landing-illustrated-20261012-README.md": {
@@ -165,7 +165,7 @@
       "source": "docs/assets/landing/illustrated-20261012/README.md"
     },
     "docs-assets-landing-minimal-20261012-BRIEF.md": {
-      "sha256": "1cf238feecc7034bb36adc0be01f081219e2919d46853365cf946e3ed59c7183",
+      "sha256": "5e6d21e455340ac15e1387fcf12648989a81a34b6cee4d12deb2303552732be2",
       "source": "docs/assets/landing/minimal-20261012/BRIEF.md"
     },
     "docs-assets-landing-redesign-20261011-PREPARATION_EVIDENCE.md": {
@@ -173,7 +173,7 @@
       "source": "docs/assets/landing/redesign-20261011/PREPARATION_EVIDENCE.md"
     },
     "docs-assets-landing-redesign-20261011-README.md": {
-      "sha256": "651b9b05ac0d3d61fa53615668fbf8769430f0dc29f911356ceea69fb2a6a542",
+      "sha256": "6df9d88e985701e443a696bde13303e2603ac1e9668502107716b858dbd0afe2",
       "source": "docs/assets/landing/redesign-20261011/README.md"
     },
     "docs-assets-landing-redesign-20261011-REFERENCE_BRIEF.md": {
@@ -181,7 +181,7 @@
       "source": "docs/assets/landing/redesign-20261011/REFERENCE_BRIEF.md"
     },
     "docs-assets-landing-sync-20261012-BRIEF.md": {
-      "sha256": "785ef825f3fe77f7445456b0110cf5347570b755f2e538f9444297c0f44af315",
+      "sha256": "ad8ce5a211f07baa5d8c268553da14fa8afa0be9e6ab37952cc506e8d6d76eef",
       "source": "docs/assets/landing/sync-20261012/BRIEF.md"
     },
     "docs-attribution.md": {
@@ -217,12 +217,16 @@
       "source": "docs/backend/COMMUNITY_PRICING_SPEC.md"
     },
     "docs-backend-DATA_MODEL.md": {
-      "sha256": "2e0f924201746a21724738f6e1e41413831966159a6861ab9c727c1f8ca2d661",
+      "sha256": "2f10abda73c006ea96546f77e39cbd66b91ab3155a3bac4296318247049a46f0",
       "source": "docs/backend/DATA_MODEL.md"
     },
     "docs-backend-DOMAIN_MODEL.md": {
       "sha256": "f3a6de523c502389354aa5841b627c9d5f40765e4084fac53f18bf71964bcf64",
       "source": "docs/backend/DOMAIN_MODEL.md"
+    },
+    "docs-backend-GO1273_SECURITY_REVALIDATION.md": {
+      "sha256": "571caca56e55e1d800a3c33b9254c266248fb9b12ccf32675ac28941f3a4f6d8",
+      "source": "docs/backend/GO1273_SECURITY_REVALIDATION.md"
     },
     "docs-backend-INFRASTRUCTURE_PLAN.md": {
       "sha256": "86106869b22c3f2cfec3c93c14170d1283a048e4f52cd6de6ad67e30bd214151",
@@ -253,15 +257,15 @@
       "source": "docs/backend/PRIVACY_NOTICE.md"
     },
     "docs-backend-REGISTRY_DAILY_SYNC.md": {
-      "sha256": "86f3bb458696cb5b5f22f448dc3b3dae76ba4d1a6f751d7ffb56b6ff62c5c489",
+      "sha256": "59a75fcae8e63417c1cc815dffa0b53e4502cf604563a7d16992183eca918de1",
       "source": "docs/backend/REGISTRY_DAILY_SYNC.md"
     },
     "docs-backend-RST_VPS_HARDENING.md": {
-      "sha256": "04627da6a88e24ba12a44db574e076c75ae19824ac77ef9ff25bb6899040ecab",
+      "sha256": "1d26b1a38c83275e6dd72edc60148ade9b6dda2474ca802bf77bc441858e1053",
       "source": "docs/backend/RST_VPS_HARDENING.md"
     },
     "docs-backend-STATION_RELIABILITY_AUDIT_20261013.md": {
-      "sha256": "e37100c755150e2bc023dd6db5f4a08046b5eda74c8e7a5d1746aaefd82bf578",
+      "sha256": "3433a9609581609378c3f29c10f53d6c00faf6d1496baaae32a954065c1e126e",
       "source": "docs/backend/STATION_RELIABILITY_AUDIT_20261013.md"
     },
     "docs-backend-TARGET_ARCHITECTURE.md": {
@@ -269,7 +273,7 @@
       "source": "docs/backend/TARGET_ARCHITECTURE.md"
     },
     "docs-backend-TEST_STRATEGY.md": {
-      "sha256": "7e8e82bd7d2e2bf8873c37a986f0c07e0e74e8c9695a942a4bf1aed16283c5ad",
+      "sha256": "13e041290920ab823c8420a071e3ba24941e791dcdce067438c06e28a18fe35a",
       "source": "docs/backend/TEST_STRATEGY.md"
     },
     "docs-backend-TOOLCHAIN.md": {
@@ -584,6 +588,214 @@
       "sha256": "2f079396f41347b21d923996eb2b6525b9824aeb4ada6accceb1158543a50c8f",
       "source": "docs/backend/evidence/community-safety/rva08-staging-20261012/README.md"
     },
+    "docs-backend-evidence-fuel-quality-FQ00_SOURCE_INVENTORY.md": {
+      "sha256": "d506cc0879f02d22d9a271b6ba2d796b7b15c575e823d95fb15c68d9a49517ec",
+      "source": "docs/backend/evidence/fuel-quality/FQ00_SOURCE_INVENTORY.md"
+    },
+    "docs-backend-evidence-fuel-quality-FQ01_CONTRACTS.md": {
+      "sha256": "6481decb5e963b4baa387a968153953297990f16b7443bc7c43463216939935c",
+      "source": "docs/backend/evidence/fuel-quality/FQ01_CONTRACTS.md"
+    },
+    "docs-backend-evidence-fuel-quality-FQ02B_NATIVE_PMQC.md": {
+      "sha256": "ee4524039f9698f80ac4e8bb8a2cebcff29da0e2442c5e8061152df15b4dcbdd",
+      "source": "docs/backend/evidence/fuel-quality/FQ02B_NATIVE_PMQC.md"
+    },
+    "docs-backend-evidence-fuel-quality-FQ02C_SOURCE_CLOCKS.md": {
+      "sha256": "c665b8c857f57bf7b8477699c5dcf3a5ba4e494da68597dba70dc94d46b7c6fa",
+      "source": "docs/backend/evidence/fuel-quality/FQ02C_SOURCE_CLOCKS.md"
+    },
+    "docs-backend-evidence-fuel-quality-FQ02_QUALITY_PREP.md": {
+      "sha256": "027ae4b5c40223d3fead5630b2fa18f1fb15ced15cca4c89694578eb5ba6d2a8",
+      "source": "docs/backend/evidence/fuel-quality/FQ02_QUALITY_PREP.md"
+    },
+    "docs-backend-evidence-fuel-quality-FQ03_IDENTITY_RESOLUTION.md": {
+      "sha256": "09014a5ab920ae33cbef9d854b9a1c8b346f4ab8cdad8ba11af136bbe980f1ab",
+      "source": "docs/backend/evidence/fuel-quality/FQ03_IDENTITY_RESOLUTION.md"
+    },
+    "docs-backend-evidence-fuel-quality-FQ04A_ASSAY_LEDGER.md": {
+      "sha256": "1e04b5acc7443c5c4b9f9af2143231158d13ccc1438e6cb1db4d19c4329f759d",
+      "source": "docs/backend/evidence/fuel-quality/FQ04A_ASSAY_LEDGER.md"
+    },
+    "docs-backend-evidence-fuel-quality-FQ04B_EVENT_LEDGERS.md": {
+      "sha256": "08c6f201200a72aaf3a178be93329ae6913e9a3def9db3f8cfbf87192f833d88",
+      "source": "docs/backend/evidence/fuel-quality/FQ04B_EVENT_LEDGERS.md"
+    },
+    "docs-backend-evidence-fuel-quality-FQ04C_REVISION_PROVENANCE.md": {
+      "sha256": "d5049264ff499574fcc95d41c3698fba20894c3d73689066a2242df858ee09df",
+      "source": "docs/backend/evidence/fuel-quality/FQ04C_REVISION_PROVENANCE.md"
+    },
+    "docs-backend-evidence-fuel-quality-FQ05C_PREPARED_BRIDGE.md": {
+      "sha256": "2ac9047b987f232979a4dce50732b2fc01730cffbd89c75254ed4e33d0b9b83b",
+      "source": "docs/backend/evidence/fuel-quality/FQ05C_PREPARED_BRIDGE.md"
+    },
+    "docs-backend-evidence-fuel-quality-FQ05W1_MEMBER_PROVENANCE.md": {
+      "sha256": "0097ac4bc08dc70efd7c0811f491d4ec6156275575488107ff208d3014957071",
+      "source": "docs/backend/evidence/fuel-quality/FQ05W1_MEMBER_PROVENANCE.md"
+    },
+    "docs-backend-evidence-fuel-quality-FQ05W2_ARCHIVE_PROCESS.md": {
+      "sha256": "2acf70393d9ed7e5fa60abcaaffe860c1589b6debad8c6fefb5f6618b9dac693",
+      "source": "docs/backend/evidence/fuel-quality/FQ05W2_ARCHIVE_PROCESS.md"
+    },
+    "docs-backend-evidence-fuel-quality-FQ05W3_DIRECTORY_FENCE.md": {
+      "sha256": "4693e77f84fe3845e15da19fa2f2e7ec48eb100d232da75e5985b733a01ff2c9",
+      "source": "docs/backend/evidence/fuel-quality/FQ05W3_DIRECTORY_FENCE.md"
+    },
+    "docs-backend-evidence-fuel-quality-FQ05W4_FILE_IMPORT.md": {
+      "sha256": "4c3e32ebe21bcd2db8b43d41ed24fff0807b053bb4eb765872f68d93274c9d44",
+      "source": "docs/backend/evidence/fuel-quality/FQ05W4_FILE_IMPORT.md"
+    },
+    "docs-backend-evidence-fuel-quality-FQ05W5_WORKER_COMPOSITION.md": {
+      "sha256": "84f5f09ef97d24b50ed6c2eb56bec2adaae9ae515397032a89515dea64b85628",
+      "source": "docs/backend/evidence/fuel-quality/FQ05W5_WORKER_COMPOSITION.md"
+    },
+    "docs-backend-evidence-fuel-quality-FQ05W6_DIRECTORY_REVALIDATION.md": {
+      "sha256": "0bf953015000bf7cdf78454397cc54d7b90372b23231eb3709afbcfd1c41a9d8",
+      "source": "docs/backend/evidence/fuel-quality/FQ05W6_DIRECTORY_REVALIDATION.md"
+    },
+    "docs-backend-evidence-fuel-quality-FQ05W7_LIVE_DISCOVERY.md": {
+      "sha256": "e60ba8dea7c30e4f8895606ef1088a2bd13ddee698c9e8c2b4361e528d1c7d82",
+      "source": "docs/backend/evidence/fuel-quality/FQ05W7_LIVE_DISCOVERY.md"
+    },
+    "docs-backend-evidence-fuel-quality-FQ05W8_IMAGE_SCHEDULING.md": {
+      "sha256": "e0986fb09140eafe3cb7ec7925dd786191c6865f37ba6200c18eca588d8bff48",
+      "source": "docs/backend/evidence/fuel-quality/FQ05W8_IMAGE_SCHEDULING.md"
+    },
+    "docs-backend-evidence-fuel-quality-FQ05W_NATIVE_RUNTIME.md": {
+      "sha256": "3681354cb47a92c28d82fb84a9ac6ee9b9c4dabc6717d1876eaa06257de4e48a",
+      "source": "docs/backend/evidence/fuel-quality/FQ05W_NATIVE_RUNTIME.md"
+    },
+    "docs-backend-evidence-fuel-quality-FQ05_BACKFILL_DISCOVERY.md": {
+      "sha256": "e583d07ce8b368cfe8c97a9171350580776e79e0e7722449329f26626c864807",
+      "source": "docs/backend/evidence/fuel-quality/FQ05_BACKFILL_DISCOVERY.md"
+    },
+    "docs-backend-evidence-fuel-quality-FQ06_ENFORCEMENT_ADAPTER.md": {
+      "sha256": "3d9a4bb37e81e6727a066faeb590d7ca8a712e9d747fb7d3bd9878f88e391fe0",
+      "source": "docs/backend/evidence/fuel-quality/FQ06_ENFORCEMENT_ADAPTER.md"
+    },
+    "docs-backend-evidence-fuel-quality-FQ07R1_OFFICIAL_FINE_PREPARER.md": {
+      "sha256": "00a0113adf109986ffb3e68c619c0107cc0f4a2e48bba802a9fcba49d74fc9b8",
+      "source": "docs/backend/evidence/fuel-quality/FQ07R1_OFFICIAL_FINE_PREPARER.md"
+    },
+    "docs-backend-evidence-fuel-quality-FQ07R2_VERIFIED_FINE_BRIDGE.md": {
+      "sha256": "f07b73cda72df2ee446ce75e826c283213d3db0159d581f89fdac6080bfd2e0f",
+      "source": "docs/backend/evidence/fuel-quality/FQ07R2_VERIFIED_FINE_BRIDGE.md"
+    },
+    "docs-backend-evidence-fuel-quality-FQ07R3A_NATIVE_FINE_STORAGE.md": {
+      "sha256": "893b2952aeeab6d59bc1eb927599fe327678117c510ee72e33cdd94299a99fbc",
+      "source": "docs/backend/evidence/fuel-quality/FQ07R3A_NATIVE_FINE_STORAGE.md"
+    },
+    "docs-backend-evidence-fuel-quality-FQ07R3B_NATIVE_FINE_PUBLICATION.md": {
+      "sha256": "03f8e73770172fbafa9c9df419a3e2ea8aedb3fd3771bf30ec50d8847dcc8cdf",
+      "source": "docs/backend/evidence/fuel-quality/FQ07R3B_NATIVE_FINE_PUBLICATION.md"
+    },
+    "docs-backend-evidence-fuel-quality-FQ07R4A_NATIVE_FINE_FILE_IMPORT.md": {
+      "sha256": "9099d31122a5a8f01fd5bf04d48c08f700981accfed740aa93d3eb883e43498b",
+      "source": "docs/backend/evidence/fuel-quality/FQ07R4A_NATIVE_FINE_FILE_IMPORT.md"
+    },
+    "docs-backend-evidence-fuel-quality-FQ07R4B_NATIVE_FINE_WORKER.md": {
+      "sha256": "9bfc3a37dc144540a6d0e28918fe809bf979354ad6c908784dfe7554e8d9af13",
+      "source": "docs/backend/evidence/fuel-quality/FQ07R4B_NATIVE_FINE_WORKER.md"
+    },
+    "docs-backend-evidence-fuel-quality-FQ07R5A_HISTORICAL_FINE_PREPARER.md": {
+      "sha256": "3f14e19bf31d5085a1b998e9ee006bd21852cb29253a7067df7937a9e273a4ea",
+      "source": "docs/backend/evidence/fuel-quality/FQ07R5A_HISTORICAL_FINE_PREPARER.md"
+    },
+    "docs-backend-evidence-fuel-quality-FQ07R5B_HISTORICAL_FINE_BRIDGE.md": {
+      "sha256": "bf9732db3903c09ea4f26ead1930df2fc670bcbb96cf1a84667fd959c2eadc68",
+      "source": "docs/backend/evidence/fuel-quality/FQ07R5B_HISTORICAL_FINE_BRIDGE.md"
+    },
+    "docs-backend-evidence-fuel-quality-FQ07R5C_HISTORICAL_FINE_STORAGE.md": {
+      "sha256": "8c39c75de5a0d5291e85b01d00f35d7fe023f1535ed5ac276941cd20780e3137",
+      "source": "docs/backend/evidence/fuel-quality/FQ07R5C_HISTORICAL_FINE_STORAGE.md"
+    },
+    "docs-backend-evidence-fuel-quality-FQ07R5D_HISTORICAL_FINE_PUBLICATION.md": {
+      "sha256": "9ffa2b1bd7005ea5f8c78e0324878061fa324261ece47b380522616710850413",
+      "source": "docs/backend/evidence/fuel-quality/FQ07R5D_HISTORICAL_FINE_PUBLICATION.md"
+    },
+    "docs-backend-evidence-fuel-quality-FQ07R5E_HISTORICAL_FINE_WORKER.md": {
+      "sha256": "d7374d03f3d976090689fd08cb6fa871d18df8e1754cce22b572e0069e1bfc04",
+      "source": "docs/backend/evidence/fuel-quality/FQ07R5E_HISTORICAL_FINE_WORKER.md"
+    },
+    "docs-backend-evidence-fuel-quality-FQ07R6A_COMPANY_ASSOCIATION_POLICY.md": {
+      "sha256": "77da32d533cb597018e11999c1c197beca88671477a44a43ce6b58bb2070cb73",
+      "source": "docs/backend/evidence/fuel-quality/FQ07R6A_COMPANY_ASSOCIATION_POLICY.md"
+    },
+    "docs-backend-evidence-fuel-quality-FQ07R6B_COMPANY_ASSOCIATION_STORAGE.md": {
+      "sha256": "ee2b35f708f22621900af7e6f4ac60142a4e0097f1d3b18093381148c83ebda8",
+      "source": "docs/backend/evidence/fuel-quality/FQ07R6B_COMPANY_ASSOCIATION_STORAGE.md"
+    },
+    "docs-backend-evidence-fuel-quality-FQ07R6C_COMPANY_ASSOCIATION_PUBLICATION.md": {
+      "sha256": "7b52aa0a90f140399ab6e53a6fe6e8b1c13b8d137d502386556603bdb9e0859e",
+      "source": "docs/backend/evidence/fuel-quality/FQ07R6C_COMPANY_ASSOCIATION_PUBLICATION.md"
+    },
+    "docs-backend-evidence-fuel-quality-FQ07R6D_COMPANY_WORKER_COMPOSITION.md": {
+      "sha256": "e7555108db28bc9bc13f8e950f5f7fed0d37f0782ea85538e22854d2ee795657",
+      "source": "docs/backend/evidence/fuel-quality/FQ07R6D_COMPANY_WORKER_COMPOSITION.md"
+    },
+    "docs-backend-evidence-fuel-quality-FQ07R6E1_SCOPED_COMPANY_READS.md": {
+      "sha256": "96c72c34c92a6c721c4d6518ed8f1024e8bfd45b425f7cd10d204f528a7516cb",
+      "source": "docs/backend/evidence/fuel-quality/FQ07R6E1_SCOPED_COMPANY_READS.md"
+    },
+    "docs-backend-evidence-fuel-quality-FQ07_SANCTION_SNAPSHOTS.md": {
+      "sha256": "056d6ecea3e49adf43ebca8f19c6ea7f358466a843ad9af46268510b666de3c4",
+      "source": "docs/backend/evidence/fuel-quality/FQ07_SANCTION_SNAPSHOTS.md"
+    },
+    "docs-backend-evidence-fuel-quality-FQ08H_HISTORICAL_READS.md": {
+      "sha256": "1de583023bd008f54b95035c4de024e84e677c58af1a1370b298562a82e5470b",
+      "source": "docs/backend/evidence/fuel-quality/FQ08H_HISTORICAL_READS.md"
+    },
+    "docs-backend-evidence-fuel-quality-FQ08_READ_API.md": {
+      "sha256": "45333aea4ba9ba2c7664d2e4536101f85be06d561f4f1fa90f5075bfa9585bf3",
+      "source": "docs/backend/evidence/fuel-quality/FQ08_READ_API.md"
+    },
+    "docs-backend-evidence-fuel-quality-FQ09_SIGNED_REPORTS.md": {
+      "sha256": "9871e2558e01d73d1716c8d43cc3310fba2fc844143ef06ac24f36c3b3827daa",
+      "source": "docs/backend/evidence/fuel-quality/FQ09_SIGNED_REPORTS.md"
+    },
+    "docs-backend-evidence-fuel-quality-FQ11_DOCUMENT_FREE_REVIEW.md": {
+      "sha256": "039a0e8ca949e314a7a0d3a9f52a58204753c31793da25cb4a6855b8def8f41c",
+      "source": "docs/backend/evidence/fuel-quality/FQ11_DOCUMENT_FREE_REVIEW.md"
+    },
+    "docs-backend-evidence-fuel-quality-FQ12_METHODOLOGY.md": {
+      "sha256": "ac5eb8c708156a7425b03bfb74a4bd666f14a7d8a6af50cad1bb5fa1a1d290c0",
+      "source": "docs/backend/evidence/fuel-quality/FQ12_METHODOLOGY.md"
+    },
+    "docs-backend-evidence-fuel-quality-FQ13_PROJECTIONS.md": {
+      "sha256": "b7743aced976c640bbb1debc1111870758ed08db55f2311cc68f7cc936cd40a1",
+      "source": "docs/backend/evidence/fuel-quality/FQ13_PROJECTIONS.md"
+    },
+    "docs-backend-evidence-fuel-quality-FQ14A_PUBLIC_DIMENSIONS.md": {
+      "sha256": "8a11ab06dbf3fb7e1150a0bebbdb9e20f8c5b558b9ff113525383528ed0fcdeb",
+      "source": "docs/backend/evidence/fuel-quality/FQ14A_PUBLIC_DIMENSIONS.md"
+    },
+    "docs-backend-evidence-fuel-quality-FQ14B_ANDROID_PMQC.md": {
+      "sha256": "18802aaea6ce149f062e801b8d2076bc71de4d0182784bee8dd8c5e54d5265dc",
+      "source": "docs/backend/evidence/fuel-quality/FQ14B_ANDROID_PMQC.md"
+    },
+    "docs-backend-evidence-fuel-quality-FQ15A_SIGNED_OWNER_CLIENT.md": {
+      "sha256": "04662abdf96a41f2748cd7dfce3881ed11fd0f5c3569098923482ce1463c9857",
+      "source": "docs/backend/evidence/fuel-quality/FQ15A_SIGNED_OWNER_CLIENT.md"
+    },
+    "docs-backend-evidence-fuel-quality-FQ15B_ANDROID_OWNER_REPORTS.md": {
+      "sha256": "6f5fdad03ac63f4562d5d0b1c6b71c0106cf4f32481eaa7f330305c464e93b05",
+      "source": "docs/backend/evidence/fuel-quality/FQ15B_ANDROID_OWNER_REPORTS.md"
+    },
+    "docs-backend-evidence-fuel-quality-FQ16A_PUBLIC_OFFLINE_CACHE.md": {
+      "sha256": "d524c06a20615a9e2870797ae6859161ecc191219af85a3334b68f9a4555f989",
+      "source": "docs/backend/evidence/fuel-quality/FQ16A_PUBLIC_OFFLINE_CACHE.md"
+    },
+    "docs-backend-evidence-fuel-quality-FQ16B1_ENCRYPTED_JOURNAL.md": {
+      "sha256": "0ca980deb58125b071703fc66726b52f552372a2ecacb81aa79927e3bad7a287",
+      "source": "docs/backend/evidence/fuel-quality/FQ16B1_ENCRYPTED_JOURNAL.md"
+    },
+    "docs-backend-evidence-fuel-quality-FQ16B2_DURABLE_DISPATCH.md": {
+      "sha256": "c0bb8c8c3a4621839bf86178dde7860efe9131d8289d76aa62ad91c63d5ffc73",
+      "source": "docs/backend/evidence/fuel-quality/FQ16B2_DURABLE_DISPATCH.md"
+    },
+    "docs-backend-evidence-fuel-quality-FQ_REVIEW_20261018.md": {
+      "sha256": "17e0399a7cbcd1fe3899f6c697267446fa74139b6159315e332c816ab6755412",
+      "source": "docs/backend/evidence/fuel-quality/FQ_REVIEW_20261018.md"
+    },
     "docs-backend-evidence-premium-PRM08_T05_GATE_MATRIX.md": {
       "sha256": "bd3555f6b80a80e3d801d96e76ecfe5d54d1fd6dd14e1b2e6b76452ed3c984cd",
       "source": "docs/backend/evidence/premium/PRM08_T05_GATE_MATRIX.md"
@@ -597,11 +809,11 @@
       "source": "docs/backend/evidence/premium/PRM_NEXT_TEN.md"
     },
     "docs-brand-APP_ICONS.md": {
-      "sha256": "a2f746d4cd94510074b730846fddc5879749fa7f8ecf5d468334c996be9202d7",
+      "sha256": "13d2d8fb7fe94bc9a768a91b7f234cbe5b45ef78ca75108fe19447ab127e60d6",
       "source": "docs/brand/APP_ICONS.md"
     },
     "docs-brand-IDENTITY.md": {
-      "sha256": "17a1ae0b2a4e6c5023d87ea5e7a1ed2c81b50ad2ea4e651fa1f068c9324e87e3",
+      "sha256": "91d34a68edce1ba60217ad0660d566ad6f813fc5cbd3a99e154bcf781749ff65",
       "source": "docs/brand/IDENTITY.md"
     },
     "docs-commit-conventions.md": {
@@ -617,11 +829,11 @@
       "source": "docs/glossary.md"
     },
     "docs-license.md": {
-      "sha256": "42c9af018f58b12ed2b6fce80f16cb72b72d45fe3d88eb03d68af0666d08ef44",
+      "sha256": "29599c3a6e6de242c904fe77e2f70a3a4e57071362ba62277a9aa92b70399944",
       "source": "docs/license.md"
     },
     "docs-local-build.md": {
-      "sha256": "b85d9809f0a1712ac34badcae062f6225ea82a43b3c12c5ee6089275d9dd58a2",
+      "sha256": "0b2a566d5b77ab272b398ba5338fa8c6153b9e235268bd0d67ddd575329bb940",
       "source": "docs/local-build.md"
     },
     "docs-mobile-KOTLIN_MULTIPLATFORM_AUDIT.md": {
@@ -637,7 +849,7 @@
       "source": "docs/mobile/bottom-tab-base-navigation.md"
     },
     "docs-mobile-evidence-games-v1-README.md": {
-      "sha256": "0671f16a6e9b1a7daefd805e4645c764f26cb974c544a0d56adcf29fd201493a",
+      "sha256": "7afa5a66db6e84c34ecbd7ad34154b95ea13ca6a052262291679b847de98d0ce",
       "source": "docs/mobile/evidence/games-v1/README.md"
     },
     "docs-mobile-games-mvp.md": {
@@ -647,6 +859,30 @@
     "docs-mobile-games-polish-emulator.md": {
       "sha256": "9a0f288b896c43856f2f96b390dba877d5444156fdbcdd78dcbdbea4f3b5fdef",
       "source": "docs/mobile/games-polish-emulator.md"
+    },
+    "docs-mobile-opt-home-community-feed-phase1.md": {
+      "sha256": "8e289af1c4bff4fcbb78ade19fc125882113f43deef3450e163b2ec8c6e7b05f",
+      "source": "docs/mobile/opt-home-community-feed-phase1.md"
+    },
+    "docs-mobile-opt-home-community-feed-phase2.md": {
+      "sha256": "5c31bdd2698163d682e0565a29c5d4c21212ff1ac15b58afb1e6c139c5ae59ea",
+      "source": "docs/mobile/opt-home-community-feed-phase2.md"
+    },
+    "docs-mobile-opt-home-community-feed-phase3.md": {
+      "sha256": "87e56dfba67f6e8084fdcacf244ef9e0385ee3ffc25d613a335b1d2535ae7208",
+      "source": "docs/mobile/opt-home-community-feed-phase3.md"
+    },
+    "docs-mobile-opt-home-community-feed-phase4.md": {
+      "sha256": "4a8918f5cf0b3cfb4c6f161877407e9d6c7e91df2ac238997faeba075fc4398b",
+      "source": "docs/mobile/opt-home-community-feed-phase4.md"
+    },
+    "docs-mobile-opt-home-community-feed-phase5.md": {
+      "sha256": "54e0d9e40160e0ee2416ebec9ea7fc8d3d0b58fd6851056ac0e8b47040fdcea7",
+      "source": "docs/mobile/opt-home-community-feed-phase5.md"
+    },
+    "docs-mobile-opt-home-community-feed-review-20261021.md": {
+      "sha256": "8b1ca3a27534ee4a89e13fdb8d2edcd1edd6e28fc4bfa8ca45cf879d166358a9",
+      "source": "docs/mobile/opt-home-community-feed-review-20261021.md"
     },
     "docs-mobile-p12-t01-toolchain-baseline.md": {
       "sha256": "b33908fa605f2c04abcf506a4c59607fc16e62671ee8d85558f1352de68f8655",
@@ -745,7 +981,7 @@
       "source": "docs/mobile/p22-t04-abuse-acceptance.md"
     },
     "docs-mobile-p23-city-community-feed.md": {
-      "sha256": "1b5cfb73f308db0ddfe4e0ae667296609c41755a110670efb5ec400527a7910b",
+      "sha256": "0f724d3d2ff50cb2ff52fc9648a6d4458ea324b45f16c796468b818cb0e4fa23",
       "source": "docs/mobile/p23-city-community-feed.md"
     },
     "docs-mobile-p23-t01-return-flows.md": {
@@ -781,7 +1017,7 @@
       "source": "docs/mobile/p24-t04-security-signoff.md"
     },
     "docs-mobile-p32-home-commercial.md": {
-      "sha256": "5f1aebed64ac73db48d5c44e0c324fbfdd6ff4d0785ba2f088679088769c016a",
+      "sha256": "9a4adce22fe26061fdd3a1344cd19a6584a0e42cbed4aff8c64072c827bc2ad6",
       "source": "docs/mobile/p32-home-commercial.md"
     },
     "docs-mobile-p32-home-minimal.md": {
@@ -873,7 +1109,7 @@
       "source": "docs/mobile/p37-image-ocr.md"
     },
     "docs-mobile-p37-ocr-expanded-validation.md": {
-      "sha256": "b084e34d139594d9d1bcc8b77668a90f9b369fdfac0729b0cb3c6b40096431c9",
+      "sha256": "c5368dc3989877b901feef802ff01aa3a2a35b44c5e41fdcedbbf7aac2cb9038",
       "source": "docs/mobile/p37-ocr-expanded-validation.md"
     },
     "docs-mobile-p37-owner-scope-expiry.md": {
@@ -924,16 +1160,24 @@
       "sha256": "1ad7ef4337db65b0804f7217cafc36cf949169c0b0b9f957f3333fb425f967c8",
       "source": "docs/mobile/p38-t03-candidate-handoff.md"
     },
+    "docs-mobile-pagination-sync-device-20261020.md": {
+      "sha256": "ed816a5f7c23231f90e16bd5a3b1dfb10cb711eaf35d033f9e7fb5643c9eafbe",
+      "source": "docs/mobile/pagination-sync-device-20261020.md"
+    },
+    "docs-mobile-pagination-sync-review-20261019.md": {
+      "sha256": "d5863225977e4b13cd96b9960a8b4ba1562fb868583704ec9276d026ad5fabc6",
+      "source": "docs/mobile/pagination-sync-review-20261019.md"
+    },
     "docs-mobile-premium-fuel-category.md": {
       "sha256": "cc4311e4b47acea4a93ad8bb3f1df79044fb6ca724f48f9376e5e8a3280becae",
       "source": "docs/mobile/premium-fuel-category.md"
     },
     "docs-mobile-stations-auto-sync-20261013.md": {
-      "sha256": "09aedc482b462a211e2376d6ad06f4313ae78ab1f5f9d163afc0720298b9b5fa",
+      "sha256": "35c51615f3e7a116a30e5e7db5cd1d0444b5a41329f02d23adc734467abddfed",
       "source": "docs/mobile/stations-auto-sync-20261013.md"
     },
     "docs-operator-access.md": {
-      "sha256": "ecbfe4fc9683c9c0fee2fe46681d6f0290efef49359d96756d3760f5959ea382",
+      "sha256": "2309528c2173f27efba43002d29d52d525c4c26103c86d7f48c2ab8db33bc226",
       "source": "docs/operator/access.md"
     },
     "docs-operator-backup.md": {
@@ -981,12 +1225,20 @@
       "source": "docs/operator/retention.md"
     },
     "docs-planning-ANDROID_VPS_PLAN.md": {
-      "sha256": "26dbf5ffd0ac0b6ebf05aa8ecdf7184915957e47cfe7f07c80fec87f61d8a210",
+      "sha256": "adea1e43bb0a83336dcac19b81b0ff6dae5bc1f950499b4c3b1eb349508ddf33",
       "source": "docs/planning/ANDROID_VPS_PLAN.md"
     },
     "docs-planning-ANDROID_VPS_PLAN_VALIDATION.md": {
       "sha256": "ebda45140410d0f5f9e46d45216b02f16ef03c5a4532cec099e7ea07f0af884e",
       "source": "docs/planning/ANDROID_VPS_PLAN_VALIDATION.md"
+    },
+    "docs-planning-APP_CONSOLIDATION_EXECUTION_PROMPT.md": {
+      "sha256": "0a7d77f0f9d4f8d319e6be5df2914d84e73bae71bf7d2a8b4d2e521949153480",
+      "source": "docs/planning/APP_CONSOLIDATION_EXECUTION_PROMPT.md"
+    },
+    "docs-planning-APP_CONSOLIDATION_PLAN.md": {
+      "sha256": "ece3cee4f8522865fc02d04cd2ab03719e74718c6b32a9adc182432ed8fb421a",
+      "source": "docs/planning/APP_CONSOLIDATION_PLAN.md"
     },
     "docs-planning-BASELINE_VALIDATION.md": {
       "sha256": "d8f4fb49be444f1c677f8782beb7e1ad10e4b41a5c389cc72d4430abb11fc6aa",
@@ -997,11 +1249,15 @@
       "source": "docs/planning/CI_PLAN.md"
     },
     "docs-planning-COMMERCIAL_COMMUNITY_PLAN.md": {
-      "sha256": "0c3ab9c5aec071313202a7f08d7dc9931b10951b0efdfeb3ca071e0d977fef61",
+      "sha256": "0470b9db5d0502806e8ff57d248a95efa8756883d44b00fee66a2fbe9c486a49",
       "source": "docs/planning/COMMERCIAL_COMMUNITY_PLAN.md"
     },
+    "docs-planning-COMMUNITY_RELIABILITY_PLAN.md": {
+      "sha256": "c4344c5b810598b1635c470b576d4af3e2fd2c019770a319016729681e6d1549",
+      "source": "docs/planning/COMMUNITY_RELIABILITY_PLAN.md"
+    },
     "docs-planning-COMMUNITY_SAFETY_EXECUTION_PLAN.md": {
-      "sha256": "e79b935d2c6f04da166227f7b1b37a95ddae0b1209f29bb7d67a03fee2b802f5",
+      "sha256": "3f4915839a0f76ff52cd3b291aac0595a403e7fecd720556db9603d3830c7f6b",
       "source": "docs/planning/COMMUNITY_SAFETY_EXECUTION_PLAN.md"
     },
     "docs-planning-COMMUNITY_SAFETY_EXECUTION_PROMPT.md": {
@@ -1024,16 +1280,40 @@
       "sha256": "41107347cd72127878c3bd3770bc44e3203904d1f4d5de709fe41817f3b9a179",
       "source": "docs/planning/DOCUMENT_VALIDATION.md"
     },
+    "docs-planning-ECONOMY_RETENTION_PLAN.md": {
+      "sha256": "bcc0b107c75bbea1c832a0b56d4c8ddf51c9225109dda9da15edc2f7014bc985",
+      "source": "docs/planning/ECONOMY_RETENTION_PLAN.md"
+    },
     "docs-planning-FAST_EXECUTION.md": {
       "sha256": "4c760ec7448c4348f72460fedaf6431b8de67e720ef1e10e30c82bf0ce887dd0",
       "source": "docs/planning/FAST_EXECUTION.md"
     },
+    "docs-planning-FUEL_QUALITY_EXECUTION_PROMPT.md": {
+      "sha256": "588b34ff20c496e368335efac2225dbb186c2b17e4bffdc8366d2b68beda20c8",
+      "source": "docs/planning/FUEL_QUALITY_EXECUTION_PROMPT.md"
+    },
+    "docs-planning-FUEL_QUALITY_IMPLEMENTATION_PLAN.md": {
+      "sha256": "9f2ce97f2e841ba0d2da8f3b09ad023ae1b800038f59314da5cb88420b5ed01a",
+      "source": "docs/planning/FUEL_QUALITY_IMPLEMENTATION_PLAN.md"
+    },
+    "docs-planning-FUEL_QUALITY_REMAINING_HANDOFF.md": {
+      "sha256": "a4929fb86b9f95219f73551c0676351c20fc726b3ed51bb96de4bc463c4b60e9",
+      "source": "docs/planning/FUEL_QUALITY_REMAINING_HANDOFF.md"
+    },
+    "docs-planning-FUTURE_EVIDENCE_BUSINESS_PLAN.md": {
+      "sha256": "0704e542bb7e8df27e8cb6c31279a2025b4b90c8d822b73b073561a389886149",
+      "source": "docs/planning/FUTURE_EVIDENCE_BUSINESS_PLAN.md"
+    },
     "docs-planning-GAMES_OFFLINE_PLAN.md": {
-      "sha256": "73fa1e2ad62a7b3148023f03252f0c2317ff6bc2f2b937d820c26cbe85ecd14b",
+      "sha256": "c62c37771645ce7f800079019b3c788b26fe57a5ee3e1bc7e95038936ec13e7e",
       "source": "docs/planning/GAMES_OFFLINE_PLAN.md"
     },
+    "docs-planning-HOME_OFFLINE_EFFICIENCY_PLAN.md": {
+      "sha256": "cf3f8632d9f7f1dda898cac48085f85c8c8562ea7658d7bdc764b11c38157f74",
+      "source": "docs/planning/HOME_OFFLINE_EFFICIENCY_PLAN.md"
+    },
     "docs-planning-LANDING_REDESIGN_EXECUTION_PLAN.md": {
-      "sha256": "45d6c54f33eb54fef21d0e8c9fa58efce24576ecf1aa5b74e92d80c5946d373b",
+      "sha256": "01de879bbb962be691536f914c171f5fdc1e019293b02f87bb4804d1fa8d7d7d",
       "source": "docs/planning/LANDING_REDESIGN_EXECUTION_PLAN.md"
     },
     "docs-planning-LANDING_REDESIGN_EXECUTION_PROMPT.md": {
@@ -1053,11 +1333,11 @@
       "source": "docs/planning/OFFLINE_DECISION_FREEZE_CS15B1.md"
     },
     "docs-planning-PHOTO_PRICE_CONTRIBUTION_PLAN.md": {
-      "sha256": "22fd0c19bca42b1f4788d42301e54a862174045fa17063bfd3e2c0c4fa8c79cd",
+      "sha256": "6fa7137170619a9e6e66e0218bbd4d125185d68e24de5f563f1da6484c713ebc",
       "source": "docs/planning/PHOTO_PRICE_CONTRIBUTION_PLAN.md"
     },
     "docs-planning-PREMIUM_BACKEND_APP_PLAN.md": {
-      "sha256": "1f37c3d841ab2d927ff6c0eba0b26032a69dc1facb5a527b69d3b1e9991df97f",
+      "sha256": "03e4305f3af6f165bd3e4d9242f64a9991356c1ad4117a96e3b31107ebfb3207",
       "source": "docs/planning/PREMIUM_BACKEND_APP_PLAN.md"
     },
     "docs-planning-PREMIUM_PLAN_VALIDATION.md": {
@@ -1073,7 +1353,7 @@
       "source": "docs/planning/PRM_COMMUNITY_FIRST_VALIDATION.md"
     },
     "docs-planning-PROGRESS.md": {
-      "sha256": "cb7a3153738e03c8eb0c27acb00fd8ea2c6070e3161460dd61afce18bb986030",
+      "sha256": "59a0735e0ad511466fb5380909efb03211d256c12f97d487938dc57f301b8fb3",
       "source": "docs/planning/PROGRESS.md"
     },
     "docs-planning-PROJECT_BATCH_FLOW_VALIDATION.md": {
@@ -1089,7 +1369,7 @@
       "source": "docs/planning/RISKS.md"
     },
     "docs-planning-RST21_BUNDLE.md": {
-      "sha256": "597fe463a6a40618cb8d9da77e22b4e3d1871e6960153626e6633e4a9f2f0505",
+      "sha256": "96f88f1cb4c5ac28428e3a14a747289324bc92132cab78d3fdf3eb7df13dc058",
       "source": "docs/planning/RST21_BUNDLE.md"
     },
     "docs-planning-RUST_STATION_BENCHMARK_PLAN.md": {
@@ -1097,7 +1377,7 @@
       "source": "docs/planning/RUST_STATION_BENCHMARK_PLAN.md"
     },
     "docs-planning-RUST_STATION_INGESTION_PLAN.md": {
-      "sha256": "99afa624092e74e25ac1d24308a80307ea3698f496dd5272b3e1710d0cd7f063",
+      "sha256": "ac3870e45915950b182f63df0688210af01965b320c9e862fd9d3ccf48d7dd3c",
       "source": "docs/planning/RUST_STATION_INGESTION_PLAN.md"
     },
     "docs-planning-RUST_STATION_INGESTION_PROMPT.md": {
@@ -1213,15 +1493,15 @@
       "source": "docs/planning/SKELETON_LOADING_PLAN.md"
     },
     "docs-planning-STATIC_LANDING_PLAN.md": {
-      "sha256": "ca7ba82107c816894f9d048fd2fd4a4c7155cab5945bb9408d457a900365d2be",
+      "sha256": "f982f09244e654bf2459a005e9030ec326a476ffa2ee9a52a23efdb45d661a26",
       "source": "docs/planning/STATIC_LANDING_PLAN.md"
     },
     "docs-planning-STATION_CATALOG_PLAN.md": {
-      "sha256": "ebe8173aec7b508edd51095cde1f00a0dcb39e00d13e308f60d7bef34632a4cf",
+      "sha256": "5fbebf0bcb20f6c0c139c01fb08f37a61d7ee6cbccce7935b264dfce3b36e998",
       "source": "docs/planning/STATION_CATALOG_PLAN.md"
     },
     "docs-planning-STATION_PROFILE_PLAN.md": {
-      "sha256": "73b67b4bafaf164ad42995de54cf394dd0162d14d365d1ef3661e39ff7430bca",
+      "sha256": "d5a4ead545356a9f4b6229f53f7ca79707419d23f17c51887d801ff094837e00",
       "source": "docs/planning/STATION_PROFILE_PLAN.md"
     },
     "docs-planning-WIKI_HOME_ADOPTION.md": {
@@ -1237,7 +1517,7 @@
       "source": "docs/planning/archive/IOS_DEFERRED.md"
     },
     "docs-planning-history-CONSOLIDATION_OPENING_20261006.md": {
-      "sha256": "958c65c983c3f119615c79567674fa04434900225eb23269d8ba8bcf315ad3a9",
+      "sha256": "5affeefab9807c99148a3979a14cf0b6fe30513870c26686c86dd49dc6974aa2",
       "source": "docs/planning/history/CONSOLIDATION_OPENING_20261006.md"
     },
     "docs-planning-history-P01_FOUNDATION_EVIDENCE.md": {
@@ -1245,31 +1525,31 @@
       "source": "docs/planning/history/P01_FOUNDATION_EVIDENCE.md"
     },
     "docs-planning-history-P01_P09_PROGRESS_20260930.md": {
-      "sha256": "da111e870cc8f295f9a65524ee5f91c9ae7bc721eef215e9f36d58cc2452ec6b",
+      "sha256": "fcff9c86aa9c58556c53c0277779a0b5955ad2b7be1ab8d9d423e8c9f89537fc",
       "source": "docs/planning/history/P01_P09_PROGRESS_20260930.md"
     },
     "docs-planning-history-P09_LOCAL_PROGRESS_20260930.md": {
-      "sha256": "7290773acd1e1e7e40bd801ecf9be23bacf55333e614f54790360e9f5884c490",
+      "sha256": "e4eddcf424e90ab903f456ed249c56205cca1d0734d3c0164278f766330de482",
       "source": "docs/planning/history/P09_LOCAL_PROGRESS_20260930.md"
     },
     "docs-planning-history-P14_PROGRESS_20260930.md": {
-      "sha256": "9ada3cc62ecfa6ebb1cc6ee77a94a9f304ed03b56eb9c16c2957a8d1790e9835",
+      "sha256": "a728b84c7c0d4b265b7e1ac9183578da1538971b16700435d76ed8dcb81652fd",
       "source": "docs/planning/history/P14_PROGRESS_20260930.md"
     },
     "docs-planning-history-P15_PROGRESS_20260930.md": {
-      "sha256": "5153cbdec98420c501370aad34f4b33227bacee9fbb89979907e03713827f764",
+      "sha256": "a026ab06693ca697d66491e3b9833d725c5e6733cce01965a14a1ba3fe28cc58",
       "source": "docs/planning/history/P15_PROGRESS_20260930.md"
     },
     "docs-planning-history-P18_AND_BRAND_PROGRESS_20261001.md": {
-      "sha256": "f0a91b13c5e331894c7a0bca5220621280d621e4fdee8024df7fecf2a8ef8f4b",
+      "sha256": "0c8debef2aa2718a1e802091a7a9cb6924766ebb953a13eb084bca12d00acc6e",
       "source": "docs/planning/history/P18_AND_BRAND_PROGRESS_20261001.md"
     },
     "docs-planning-history-P32_UI_OPENING_20261005.md": {
-      "sha256": "99c0d6956e19cf163a0805c5c502a1a2482e4f625728e24bb4e85c60dcf2b5b1",
+      "sha256": "faa772a6e018a333ab7a96960438e45a1403297581f459b3f0d61b58c3195bdd",
       "source": "docs/planning/history/P32_UI_OPENING_20261005.md"
     },
     "docs-planning-history-ROADMAP_BEFORE_MULTIPLATFORM_20260930.md": {
-      "sha256": "d4d3e5ceaf8cd64cd1cff5116a926300ad086a25c4cb3b06a2127c00bd1f4f2d",
+      "sha256": "fcc46855c1fffb71d099659570405b9655e6bdef446639aeb36613c77689b950",
       "source": "docs/planning/history/ROADMAP_BEFORE_MULTIPLATFORM_20260930.md"
     },
     "docs-planning-history-WIKI_HOME_BEFORE_20261001.md": {
@@ -1279,6 +1559,10 @@
     "docs-planning-history-reconciliation-20261013-README.md": {
       "sha256": "fd08bfc78d7d4ae5fa0ba7bf94d9de1d2132f2e068c31ae89daed4ecf0cdbfea",
       "source": "docs/planning/history/reconciliation-20261013/README.md"
+    },
+    "docs-planning-mobile-pagination-main-delivery-20261020.md": {
+      "sha256": "c6348e8fcc5a0867f6148ee0678f9d25d9105a83945d09f6e2a921d2fcb49abc",
+      "source": "docs/planning/mobile-pagination-main-delivery-20261020.md"
     },
     "docs-planning-repository-consolidation-20261006.md": {
       "sha256": "2fb39bf39bd8d5cda2cd955b637848b31f9715f28abdf2a7d39dbfa4c040ebda",
@@ -1305,8 +1589,12 @@
       "source": "docs/play-store-listing.md"
     },
     "docs-privacy-policy.md": {
-      "sha256": "303514888fd2b6b7ac4d9a5ef1404a42f2d2978433d4f6a14ae246e49898bccc",
+      "sha256": "a577fb714707b7e3e2ae7b9ff5d3036189e5027ff664e7a956edcd0237bb4eea",
       "source": "docs/privacy-policy.md"
+    },
+    "docs-product-APP_CONSOLIDATION_TARGET_CONTRACT.md": {
+      "sha256": "520dde7e14d983e5c12f7ef29d81dff93373879bb4ada56e1b76c9998f7494a7",
+      "source": "docs/product/APP_CONSOLIDATION_TARGET_CONTRACT.md"
     },
     "docs-product-COMMUNITY_EXPERIENCE.md": {
       "sha256": "3e17001f859e597f2d19307d63b2ef7d494b6e881b45f83e74a22592615296a0",
@@ -1321,11 +1609,15 @@
       "source": "docs/product/COMMUNITY_MODERATION.md"
     },
     "docs-product-COMMUNITY_PRIVACY_TERMS_PT_BR.md": {
-      "sha256": "ed95e41813c50ec2d7a23361c3e0e469fddfa52062fe23daf8e4443c02ca2b60",
+      "sha256": "7a7073ef961f69b0fe6c50546f0d8fd14866b7dae2cb36ac621af5db3ef647c3",
       "source": "docs/product/COMMUNITY_PRIVACY_TERMS_PT_BR.md"
     },
+    "docs-product-FUEL_QUALITY_TARGET_CONTRACT.md": {
+      "sha256": "6e59c5dd4931c967a9d28f3e6486bd120e184288df55208722cd5d09e42f4bc7",
+      "source": "docs/product/FUEL_QUALITY_TARGET_CONTRACT.md"
+    },
     "docs-product-LANDING_CONTENT_CONTRACT.md": {
-      "sha256": "4be6adad43bc9d262f6cb9d7263d0853772ad612e8b0e2433f4fd5b390f43ea0",
+      "sha256": "19c5bdd8557a28fda0500ae0435ff28489f83bc7e0d17629f2c0fea146bcae8f",
       "source": "docs/product/LANDING_CONTENT_CONTRACT.md"
     },
     "docs-product-LANDING_GUIDES_CONTRACT.md": {
@@ -1341,19 +1633,19 @@
       "source": "docs/product/NOTIFICATION_CONTENT_CONTRACT.md"
     },
     "docs-product-OPEN_SOURCE_BUSINESS.md": {
-      "sha256": "e012ac985c02b77d6998d7383e178ddc88c8c73b56fe84c12884f19221a869bb",
+      "sha256": "51ce5debb3db2d9fef84a7cc32c02af10d9b06adf0b195903b1d74800ada95e2",
       "source": "docs/product/OPEN_SOURCE_BUSINESS.md"
     },
     "docs-product-PREMIUM_FINANCIAL_METHOD.md": {
-      "sha256": "82ab70e7d6b1c6ac5a3373b0be753068c3af6c48331da0d87729896172b18205",
+      "sha256": "484075b77baa97395a85689590a88fb451c27deb3ccc19b32be7cec77bb674a5",
       "source": "docs/product/PREMIUM_FINANCIAL_METHOD.md"
     },
     "docs-product-PREMIUM_PRODUCT_CONTRACT.md": {
-      "sha256": "8e2350767a9bad482d90a092523c12f4715c32e21ab63a195f61b2f8c4fbcd13",
+      "sha256": "0fc570ea23ead25b26afbec2afdc0910e263b7a67b7ce17d5a76afb4cb292515",
       "source": "docs/product/PREMIUM_PRODUCT_CONTRACT.md"
     },
     "docs-product-PREMIUM_SOURCE_POLICY.md": {
-      "sha256": "dd439faa24bf8669b47d6ac5cd03d6039703792e248ac6b5bdb8ceefb4852fbd",
+      "sha256": "5027982acc4a9010caa119d12e721c3d557a3af46c1073399b0ff7781b1d51ee",
       "source": "docs/product/PREMIUM_SOURCE_POLICY.md"
     },
     "docs-product-PRODUCT_CONTRACT.md": {
@@ -1377,7 +1669,7 @@
       "source": "docs/product/STATION_PROFILE_CONTRACT_FREEZE.md"
     },
     "docs-product-STATION_PROFILE_REPRESENTATION.md": {
-      "sha256": "5307b293190e73a94c9d35ce659c431feda1c7ee61b5fbfc76fc5d401c30ebc5",
+      "sha256": "1c75499f18d7efe652fd45c48d76513141bcbf2462700619a25467ffcd60aa69",
       "source": "docs/product/STATION_PROFILE_REPRESENTATION.md"
     },
     "docs-product-pilot-plan.md": {
@@ -1385,7 +1677,7 @@
       "source": "docs/product/pilot-plan.md"
     },
     "docs-release-build.md": {
-      "sha256": "ee8049688268325343ac048c192ae1ac2de8523955186b30cfb62e4261c0b8d8",
+      "sha256": "787671d7517a0ea90ec85f3bc4c73e5324ad641c0873ee5f01c842c32cbad661",
       "source": "docs/release-build.md"
     },
     "docs-release-evidence-G09.md": {
@@ -1801,7 +2093,7 @@
       "source": "docs/releases/v3.0.0.md"
     },
     "docs-releases-v3.1.0.md": {
-      "sha256": "00464662a836b0bc039fcab1e63a04acf87edc1c4720cdf81a2da3ad1c5351db",
+      "sha256": "503b337223f20103f89cf81f0a3583a28571352bc5b6e4616bd98dd8d0aa4df7",
       "source": "docs/releases/v3.1.0.md"
     },
     "docs-screenshots-v2-README.md": {
@@ -1825,11 +2117,11 @@
       "source": "docs/security/LOCAL_MEDIA_LOCATION_POLICY.md"
     },
     "docs-security-SECURITY_AUDIT_2026-10-11.md": {
-      "sha256": "ff09d25b2edfe8bc47769e46030bb46faa2d7e0bff0501f47d3a0377d7fe40ab",
+      "sha256": "f9282134fbad62f453ae265bad87b5d3b9f98ba8a3250cdbec523dcd9f56ad92",
       "source": "docs/security/SECURITY_AUDIT_2026-10-11.md"
     },
     "docs-security-SECURITY_OFFLINE_REASSESSMENT_2026-10-11.md": {
-      "sha256": "6721d3bc906ced7e67c2e9acd94cfc2f6dd12d0015c9947af885399c7d2d595e",
+      "sha256": "fcd01fd6542bfebfbd4c147081d20a64a03cd5ff0a70c5d517d312555a9fe2f5",
       "source": "docs/security/SECURITY_OFFLINE_REASSESSMENT_2026-10-11.md"
     },
     "docs-security-SECURITY_PRIVACY.md": {
@@ -1837,11 +2129,11 @@
       "source": "docs/security/SECURITY_PRIVACY.md"
     },
     "docs-security-evidence-audit-2026-10-11-README.md": {
-      "sha256": "0acd47c06c17ed9ebe056463c896403bad695dd0589143f97826e6167bacf030",
+      "sha256": "df4113f06c57bc4950842700c57fd9bebb6c92bd016becbfea8cdb4986ad35ce",
       "source": "docs/security/evidence/audit-2026-10-11/README.md"
     },
     "docs-security-evidence-reassessment-2026-10-11-README.md": {
-      "sha256": "c4051b942dd6128962c27160941826fe0c0a1683f68781e114100a450792df8c",
+      "sha256": "9c6765718078f18cb05660155372a7d6124d564454b1a0fb5e7157c5498e5cbc",
       "source": "docs/security/evidence/reassessment-2026-10-11/README.md"
     },
     "docs-security-identity-profile.md": {
@@ -1921,5 +2213,5 @@
       "source": "docs/user-business-logic.md"
     }
   },
-  "source_sha": "08a54dc49c2e43a85aba56a7b56ae96d692cec61"
+  "source_sha": "2480d2cc2b4de4f181da666cc3f169fd812a88f1"
 }

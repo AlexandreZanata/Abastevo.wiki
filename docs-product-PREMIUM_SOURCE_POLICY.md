@@ -1,6 +1,6 @@
 # Premium source policy v1
 
-State: source contract frozen for PRM00-T02, 2026-10-13. [Machine-readable limits](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/08a54dc49c2e43a85aba56a7b56ae96d692cec61/contracts/premium/policy-v1.json) own exact source bounds; [Premium contract](docs-product-PREMIUM_PRODUCT_CONTRACT.md) owns behavior. These are conservative implementation ceilings, not measured VPS capacity, product prices or an enabled paid service. User explicitly deferred payment-module/catalog setup and real provider evidence; deployment admission remains zero. Measure workload/cost/headroom before any later activation.
+State: source contract frozen for PRM00-T02, 2026-10-13. [Machine-readable limits](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/2480d2cc2b4de4f181da666cc3f169fd812a88f1/contracts/premium/policy-v1.json) own exact source bounds; [Premium contract](docs-product-PREMIUM_PRODUCT_CONTRACT.md) owns behavior. These are conservative implementation ceilings, not measured VPS capacity, product prices or an enabled paid service. User explicitly deferred payment-module/catalog setup and real provider evidence; deployment admission remains zero. Measure workload/cost/headroom before any later activation.
 
 ## Capability and cancellation matrix
 
