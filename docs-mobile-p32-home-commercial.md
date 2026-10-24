@@ -30,7 +30,7 @@ No remote issue/push/PR/merge/wiki or release certification in this request.
 ## Assets
 
 - Built-in ImageGen [artwork/provenance](docs-assets-home-art-README.md) and
-  [exact prompt](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/c3de5c03bce626300da3f10c1b64820d6451f1fc/docs/assets/home-art/prompt.txt). WebP: 1672 × 941, 58,758 bytes,
+  [exact prompt](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/c82823cb3010d26965923b319d636047620f48d1/docs/assets/home-art/prompt.txt). WebP: 1672 × 941, 58,758 bytes,
   encoded without crop/rescale; loaded locally for offline Home rendering.
 - Six [native SVG masters](docs-assets-home-icons-README.md): piggy bank,
   community, shield, map/stations, history and location. Android path/color

@@ -22,7 +22,7 @@ sample and retain prior source; no product data touched.
 
 ## Qualification result (not source activation)
 
-[Sanitized sample register](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/c3de5c03bce626300da3f10c1b64820d6451f1fc/docs/backend/evidence/ev-support/EE-01-samples.json) records actual raw SHA256/bytes,
+[Sanitized sample register](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/c82823cb3010d26965923b319d636047620f48d1/docs/backend/evidence/ev-support/EE-01-samples.json) records actual raw SHA256/bytes,
 clock field values, source field names/connection counts and immutable URLs.
 Pinned OCM commit8e3bedca48ca94807d96b2f5e7ee02cffe63ae54; BR directory listing
 has1,298 entries and is not truncated. This is a file-list count, not a census of
