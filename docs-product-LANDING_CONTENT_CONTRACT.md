@@ -140,7 +140,7 @@ Evaluate the chosen host against these before publication (document the verifica
 
 ## Visual contract
 
-Maintainer-reviewable static artifacts: [375 px wireframe](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/c82823cb3010d26965923b319d636047620f48d1/docs/assets/landing/wireframe-375.svg) and [1280 px wireframe](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/c82823cb3010d26965923b319d636047620f48d1/docs/assets/landing/wireframe-1280.svg). They are low-fidelity (structure, hierarchy, copy), generated as plain SVG with no script, font file, image or external reference, and are **not** the final visual style. Layout decisions captured there:
+Maintainer-reviewable static artifacts: [375 px wireframe](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bbd96568180563ced975b96f8f89f7a3c242522e/docs/assets/landing/wireframe-375.svg) and [1280 px wireframe](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bbd96568180563ced975b96f8f89f7a3c242522e/docs/assets/landing/wireframe-1280.svg). They are low-fidelity (structure, hierarchy, copy), generated as plain SVG with no script, font file, image or external reference, and are **not** the final visual style. Layout decisions captured there:
 
 - Mobile: one column; header logo plus three anchor links in a row (no JS); hero, comparison cards stacked, three step cards stacked, optional profiles as a list, project block with privacy summary card, app card, FAQ as full-width disclosures, quiet footer.
 - Desktop: content width about 60 rem (960 px); hero with the illustrative comparison beside the introduction; three columns for “Como funciona” and “Para quem é”; project block as two columns; app and FAQ side by side.
@@ -220,7 +220,7 @@ the approved low-fi structure; this revision changes style tokens, not layout.
 
 ## Identity assets
 
-Use only approved sources under `docs/assets/brand/`: [logo SVG](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/c82823cb3010d26965923b319d636047620f48d1/docs/assets/brand/abastevo-logo.svg), [wordmark SVG](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/c82823cb3010d26965923b319d636047620f48d1/docs/assets/brand/abastevo-wordmark.svg), [app icon SVG](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/c82823cb3010d26965923b319d636047620f48d1/docs/assets/brand/abastevo-app-icon.svg) and [1024 px icon PNG](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/c82823cb3010d26965923b319d636047620f48d1/docs/assets/brand/abastevo-app-icon-1024.png). T04 derives the favicon set (SVG, ICO, 180, 192, 512), `site.webmanifest` icons and the 1200×630 social image from them with recorded provenance; no new logo, lettering or illustration is created.
+Use only approved sources under `docs/assets/brand/`: [logo SVG](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bbd96568180563ced975b96f8f89f7a3c242522e/docs/assets/brand/abastevo-logo.svg), [wordmark SVG](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bbd96568180563ced975b96f8f89f7a3c242522e/docs/assets/brand/abastevo-wordmark.svg), [app icon SVG](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bbd96568180563ced975b96f8f89f7a3c242522e/docs/assets/brand/abastevo-app-icon.svg) and [1024 px icon PNG](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bbd96568180563ced975b96f8f89f7a3c242522e/docs/assets/brand/abastevo-app-icon-1024.png). T04 derives the favicon set (SVG, ICO, 180, 192, 512), `site.webmanifest` icons and the 1200×630 social image from them with recorded provenance; no new logo, lettering or illustration is created.
 
 ## Approvals and open inputs
 
@@ -312,3 +312,32 @@ typography/spacing and the existing authentic Android mockup. Header/foreground
 keep the standard container. Preserve six card artworks, current buttons/copy,
 source/date disclosures, prelaunch status and black/grayscale dark mode. The
 latest instruction supersedes the LH05/LH06 landscape presentation requirements.
+
+## LH08 minimal monochrome and light-only amendment — 2026-10-26
+
+The owner requested a minimal, professional black/white presentation with one
+green accent, borderless tiles, pill controls and a single quiet primary action,
+applied to the landing and to the generated static portal pages. The owner then
+removed dark mode: the site ships a single light theme with no theme toggle,
+no dark palette and no theme script. This supersedes the LH01/LH07 dark-mode
+requirements. Existing copy contracts, six card artworks, the authentic Android
+mockup, source/date disclosures and prelaunch status are preserved.
+
+## LH09 Uber-style home amendment — 2026-10-26
+
+The owner selected the Uber-style alternative as the main home: black top bar
+and footer, an illustrated road/car/city hero with a working search hand-off
+to `/consultar/?uf=..&q=..`, suggestion cards, a persona feature, a black
+open-data band and the authentic app gallery followed by Android/GitHub
+channels. The "O projeto" panel and the open-data map image were removed at the
+owner's request; independence, MIT and no-tracking statements moved to the
+footer. The real Android captures remain in the gallery instead of the hero.
+This supersedes the LH06/LH07 hero device requirement.
+
+LH09 follow-up (same day): the open-data band became a mirrored feature with the
+owner-supplied open-data scene ([brief](docs-assets-landing-open-data-20261026-BRIEF.md))
+and a three-item list. On desktop each feature's copy column, from title to
+buttons, matches the height of its art tile.
+The "Explore o que dá para fazer" cards then moved into a black band directly
+under the hero, with larger art, one short line each and an arrow; on phones
+they scroll horizontally with snap points.

@@ -79,4 +79,4 @@ https://github.com/AlexandreZanata/TABELA-ANP-COMBUSTIVEIS/issues
 
 ## Open source
 
-Source code is available under the [MIT License](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/c82823cb3010d26965923b319d636047620f48d1/LICENSE).
+Source code is available under the [MIT License](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bbd96568180563ced975b96f8f89f7a3c242522e/LICENSE).

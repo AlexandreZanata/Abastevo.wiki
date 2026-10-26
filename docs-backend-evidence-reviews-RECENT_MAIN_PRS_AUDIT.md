@@ -8,8 +8,8 @@ Started: 2026-10-22. Completed: 2026-10-23. Pinned main: `c3de5c03bce626300da3f1
 Range: PR140–146, base `2b9cf1e48944839f7c5252068da4f732de0b9bd1`;
 383 changed paths including evidence, generated code and tests.
 
-[Machine-readable local acceptance](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/c82823cb3010d26965923b319d636047620f48d1/docs/backend/evidence/reviews/RECENT_MAIN_PRS_ACCEPTANCE.json).
-[Independently fetched merged heads/checks](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/c82823cb3010d26965923b319d636047620f48d1/docs/backend/evidence/reviews/RECENT_MAIN_PRS_REMOTE_CHECKS.json).
+[Machine-readable local acceptance](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bbd96568180563ced975b96f8f89f7a3c242522e/docs/backend/evidence/reviews/RECENT_MAIN_PRS_ACCEPTANCE.json).
+[Independently fetched merged heads/checks](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bbd96568180563ced975b96f8f89f7a3c242522e/docs/backend/evidence/reviews/RECENT_MAIN_PRS_REMOTE_CHECKS.json).
 
 ## Scope and authorization
 

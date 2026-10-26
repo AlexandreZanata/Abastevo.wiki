@@ -2,8 +2,8 @@
 
 Date: 2026-10-21. State: HOSTED_SOURCE_IMPLEMENTED / LOCAL_RUNTIME_PENDING.
 Rules: B-BR-MEX-01/02/06; BUC-MEX-01/04; amends B-BR-PR01/02/04/05/06.
-[Machine limits](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/c82823cb3010d26965923b319d636047620f48d1/contracts/premium/policy-v1.json) contain an additive v2
-amendment; [worked examples](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/c82823cb3010d26965923b319d636047620f48d1/contracts/testdata/premium/vehicle-registration-v2.json)
+[Machine limits](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bbd96568180563ced975b96f8f89f7a3c242522e/contracts/premium/policy-v1.json) contain an additive v2
+amendment; [worked examples](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bbd96568180563ced975b96f8f89f7a3c242522e/contracts/testdata/premium/vehicle-registration-v2.json)
 are synthetic contract acceptance, not persistence or billing acceptance.
 
 ## Registration and authority

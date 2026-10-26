@@ -25,8 +25,8 @@ Dark theme tokens are all neutral grayscale and meet AA contrast.
 
 ## Selected assets
 
-Built-in image_gen generated [Brazil master](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/c82823cb3010d26965923b319d636047620f48d1/docs/assets/landing/hero-20261011/brazil-map-master.png) and the
-six [raw pictograms](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/c82823cb3010d26965923b319d636047620f48d1/docs/assets/landing/hero-20261011/icons/sources). The final [prompt set](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/c82823cb3010d26965923b319d636047620f48d1/docs/assets/landing/hero-20261011/prompts) contains
+Built-in image_gen generated [Brazil master](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bbd96568180563ced975b96f8f89f7a3c242522e/docs/assets/landing/hero-20261011/brazil-map-master.png) and the
+six [raw pictograms](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bbd96568180563ced975b96f8f89f7a3c242522e/docs/assets/landing/hero-20261011/icons/sources). The final [prompt set](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bbd96568180563ced975b96f8f89f7a3c242522e/docs/assets/landing/hero-20261011/prompts) contains
 all seven selected prompts; check/camera were regenerated on 2026-10-12.
 No new dependency or CLI image-generation fallback was used.
 
@@ -35,15 +35,15 @@ device frame; HTML provides source badges and the illustrative caption.
 Desktop copy/stage share a grid row and identical height. Mobile stacks them.
 Two hash-named Brazil WebPs ship (26,180 and 56,136 bytes).
 
-[scripts/assets/trace-landing-icons.py](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/c82823cb3010d26965923b319d636047620f48d1/scripts/assets/trace-landing-icons.py)
+[scripts/assets/trace-landing-icons.py](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bbd96568180563ced975b96f8f89f7a3c242522e/scripts/assets/trace-landing-icons.py)
 normalizes generated PNGs to category ink/white, repairs enclosed alpha dropouts,
 and traces genuine SVG paths. Raw generator files remain unmodified inputs;
 normalized PNGs document the cleanup, including removal of the clipboard hole.
 Every vector passes rendered silhouette/ink/white IoU above 99% against its
 normalized input. Maximum compressed SVG is 75,286 bytes. The build verifies
 hashes/budgets and refuses embedded raster/script/external SVG content.
-Exact hashes and metrics: [icon provenance](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/c82823cb3010d26965923b319d636047620f48d1/docs/assets/landing/hero-20261011/icons/provenance.json),
-[shipping manifest](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/c82823cb3010d26965923b319d636047620f48d1/landing/static/assets/art/provenance.json).
+Exact hashes and metrics: [icon provenance](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bbd96568180563ced975b96f8f89f7a3c242522e/docs/assets/landing/hero-20261011/icons/provenance.json),
+[shipping manifest](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bbd96568180563ced975b96f8f89f7a3c242522e/landing/static/assets/art/provenance.json).
 
 ## Validation
 
@@ -60,10 +60,10 @@ Exact hashes and metrics: [icon provenance](https://github.com/AlexandreZanata/b
   overflow, exactly one theme icon, complete phone containment and no badge
   overlap. At 1024 and 1440 the art/copy heights match exactly (386.0625 and
   323.34375px). Sun-only dark and moon-only light inspected; console warnings/
-  errors empty. [Measured proof](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/c82823cb3010d26965923b319d636047620f48d1/docs/assets/landing/hero-20261011/responsive-proof.json).
-- [Desktop dark](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/c82823cb3010d26965923b319d636047620f48d1/docs/assets/landing/hero-20261011/desktop-dark.jpg), [desktop light](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/c82823cb3010d26965923b319d636047620f48d1/docs/assets/landing/hero-20261011/desktop-light.jpg),
-  [six dark cards](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/c82823cb3010d26965923b319d636047620f48d1/docs/assets/landing/hero-20261011/cards-dark.jpg),
-  [mobile dark](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/c82823cb3010d26965923b319d636047620f48d1/docs/assets/landing/hero-20261011/mobile-dark.jpg). These are browser previews, not app masters.
+  errors empty. [Measured proof](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bbd96568180563ced975b96f8f89f7a3c242522e/docs/assets/landing/hero-20261011/responsive-proof.json).
+- [Desktop dark](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bbd96568180563ced975b96f8f89f7a3c242522e/docs/assets/landing/hero-20261011/desktop-dark.jpg), [desktop light](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bbd96568180563ced975b96f8f89f7a3c242522e/docs/assets/landing/hero-20261011/desktop-light.jpg),
+  [six dark cards](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bbd96568180563ced975b96f8f89f7a3c242522e/docs/assets/landing/hero-20261011/cards-dark.jpg),
+  [mobile dark](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bbd96568180563ced975b96f8f89f7a3c242522e/docs/assets/landing/hero-20261011/mobile-dark.jpg). These are browser previews, not app masters.
 - `git diff --check` and `bash scripts/scan-secrets.sh`: PASS.
 - Browser capture first hit a transient automatic-review 429; later ordinary
   retry succeeded. Full-page sticky-header capture had a renderer artifact;

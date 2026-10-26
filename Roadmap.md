@@ -8,13 +8,26 @@ Planning revision: 2026-10-05; [commercial community plan](docs-planning-COMMERC
 
 ## How to execute
 
-Read [AGENTS](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/c82823cb3010d26965923b319d636047620f48d1/AGENTS.md), [FAST_EXECUTION](docs-planning-FAST_EXECUTION.md), current [PROGRESS](docs-planning-PROGRESS.md) and the selected task. [DELIVERY_WORKFLOW](docs-planning-DELIVERY_WORKFLOW.md) and [CI_PLAN](docs-planning-CI_PLAN.md) govern one issue/atomic commit per task and one milestone/isolated branch per phase, local checkpoints and one cumulative final project batch PR under ADR-018. Helpers and required Quick verification are active; protection was reverified on 2026-09-30. Historical task labels remain as original estimates where not individually reconciled; Git and linked evidence determine actual state.
+Read [AGENTS](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bbd96568180563ced975b96f8f89f7a3c242522e/AGENTS.md), [FAST_EXECUTION](docs-planning-FAST_EXECUTION.md), current [PROGRESS](docs-planning-PROGRESS.md) and the selected task. [DELIVERY_WORKFLOW](docs-planning-DELIVERY_WORKFLOW.md) and [CI_PLAN](docs-planning-CI_PLAN.md) govern one issue/atomic commit per task and one milestone/isolated branch per phase, local checkpoints and one cumulative final project batch PR under ADR-018. Helpers and required Quick verification are active; protection was reverified on 2026-09-30. Historical task labels remain as original estimates where not individually reconciled; Git and linked evidence determine actual state.
 
 [Functional multiplatform delivery](docs-planning-MOBILE_DELIVERY_PLAN.md) is the new plan. **G09 is a deferred real-production RELEASE after G24-ANDROID-COMMERCIAL for Android/backend scope, not an app-entry blocker (ADR-016).** Historical full G18 remains unaccepted; iOS is archived until a new explicit user request. App work requires **G09-LOCAL**: the locally validated corrections integrated with current-head required CI. Free email-code/Google/Apple accounts and 280-character comments are user-confirmed; future functionality is NOT IMPLEMENTED merely by this plan. Existing Android regression remains allowed at any time.
 
 Tests have three levels: immediate targeted task/risk checks; specialized phase exit plus one quick local/current-head remote gate; full immutable-candidate production certification only at actual G09. Critical auth/money/privacy/SQL/migration/job negative/concurrency/PostGIS checks never wait. DOD-1 is task acceptance, not release certification. No agent delegation is implied.
 
 ## Phase order
+
+**Stripe/Asaas payment overlay (2026-10-24):** [PAY-00–PAY-23](#stripe-and-asaas-payments)
+plans Stripe cards and conventional/automatic Asaas Pix with independent switches,
+existing subscription/access reuse and parallel MAP/ESP isolation. Premium and
+defined single-payer Enterprise billing are scoped; Google is LATER. Planning
+does not enable provider/live charging, Android purchase UI or a tenant model.
+PAY-00 baseline/ownership and the versioned threat matrix are LOCAL_DONE; PAY-01
+is the next authorized phase.
+**Enterprise data/static portal overlay (2026-10-24):** [ESP-00–ESP-18](#enterprise-data-and-static-public-portal)
+plans shared ANP data/analytics and a public static consultation portal. This is
+local planning only; existing Directory/Official/FQ ownership, app-first/safety
+priorities and Stage D implementation holds remain. No source activation,
+enterprise access model, VPS publication or capacity acceptance is implied.
 
 **2026-10-14 selected planning amendment:** [A → B → C consolidation](docs-planning-APP_CONSOLIDATION_PLAN.md) defines future offline efficiency, reliability without mandatory GPS and user economy work after actual app-first/current-head prerequisites. [D](docs-planning-FUTURE_EVIDENCE_BUSINESS_PLAN.md) is DEFERRED_FUTURE: no receipt/NFC-e/private-document or business claim/management/portal expansion until extreme consolidation AND thousands of real clients, unless the maintainer explicitly requests earlier named scope. New D work is outside the core A–C/launch prerequisite set. Earlier sequences containing new P30–P33 expansion are superseded for that scope; preserve implemented evidence and all existing safety/release obligations.
 
@@ -44,11 +57,41 @@ and [EE-00/01/02 inventory/qualification/contracts](docs-backend-evidence-ev-sup
 as LOCAL_DONE / INTEGRATION_PENDING. Next EE-03 or independent MEX-04; product runtime
 quota/query/UI behavior remains pending its owning units.
 
+**Fuel/electric map extension (2026-10-24):** [MAP-00–33](docs-planning-MAP_EV_EXECUTION_PLAN.md)
+and [source register](docs-planning-MAP_EV_SOURCE_REGISTER.md). MAP-00–13 are
+LOCAL_DONE / INTEGRATION_PENDING. MAP-14 is **LOCAL_DONE / ENGINE_GATE_PASS**
+for the [accepted local extraction matrix](docs-backend-evidence-maps-MAP-14_ENGINE_GATE.md):
+reproducible admitted ARM64/ARM32 AARs, real offline map/search/route/UUID
+selection, ARM64 16 KB execution and ARM32 Vulkan lifecycle, 74.19 MiB APK
+under the existing 80 MiB ceiling. Failed ARM32 OpenGL-emulator profiles remain
+unaccepted. The [2026-10-25 remediation checkpoint](docs-backend-evidence-maps-MAP-15_20_REMEDIATION_20261025.md)
+now proves the real app download/activation/native-registration/offline-search
+flow and host lifecycle on the phone. The inherited [minimum local proof](docs-backend-evidence-maps-MAP-20_MINIMUM_LOCAL_20261025.md)
+sets MAP-20 to LOCAL_PASS, with staging/production still PENDING. MAP-18 combined
+native artwork retains its named obligation. [MAP-21](docs-backend-evidence-maps-MAP-21.md)
+is LOCAL_DONE / INTEGRATION_PENDING; [MAP-22](docs-backend-evidence-maps-MAP-22.md)
+adds locally proven offline route planning; [MAP-23](docs-backend-evidence-maps-MAP-23.md)
+is LOCAL_DONE / INTEGRATION_PENDING with explicit foreground guidance/local voice on the owned phone;
+[MAP-24](docs-backend-evidence-maps-MAP-24.md), [MAP-25](docs-backend-evidence-maps-MAP-25.md),
+[MAP-26](docs-backend-evidence-maps-MAP-26.md), [MAP-27](docs-backend-evidence-maps-MAP-27.md)
+and [MAP-28](docs-backend-evidence-maps-MAP-28.md) are LOCAL_DONE / INTEGRATION_PENDING;
+[MAP-29](docs-backend-evidence-maps-MAP-29.md) has the declared local proxy budgets PASS
+but **PERFORMANCE_GATE PARTIAL** because frame pacing/content time, current-head network,
+PostGIS load/EXPLAIN, API 26, clean ARMv7 runtime, physical battery and national capacity
+remain OWED. [MAP-30](docs-backend-evidence-maps-MAP-30.md) is EXTERNAL_PENDING with no car
+adapter. [MAP-31](docs-backend-evidence-maps-MAP-31.md) passes the local source union but
+leaves external/live Kotlin wire, two-device restore, TalkBack and runtime gaps OWED.
+[MAP-32](docs-backend-evidence-maps-MAP-32.md) delivers the local runbook/restore rehearsal
+and is STAGING_PENDING; synthetic charging/UI fixtures are not live coverage and no arrival
+guarantee is made.
+[prepared pictograms](docs-assets-map-icons-README.md) remain admitted assets.
+No deployment or remote delivery is inferred from these local checks.
+
 **Full EV extension (2026-10-20):** [EE-00–31](docs-planning-EV_FULL_SUPPORT_EXECUTION_PLAN.md)
 adds BEV/PHEV/non-plug-in hybrid data support to MEX without renumbering existing
 owners. [Source research](docs-planning-EV_SOURCE_RESEARCH.md),
 [EV rules](docs-product-EV_SUPPORT_CONTRACT.md),
-[combined dependencies](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/c82823cb3010d26965923b319d636047620f48d1/docs/planning/EV_MEX_DEPENDENCIES.json) and
+[combined dependencies](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bbd96568180563ced975b96f8f89f7a3c242522e/docs/planning/EV_MEX_DEPENDENCIES.json) and
 [agent prompt](docs-planning-EV_SUPPORT_EXECUTION_PROMPT.md) govern initial source
 qualification, Rust batches, Go contracts, community prices, Room/offline and
 private EV ledger/report/sync. Planning only; 77 combined execution units include
@@ -3508,7 +3551,7 @@ Current authority: local planning only (specification revision 2, including the 
 
 ### P25-T01 — Landing content, visual and decision contract
 
-- **ID / priority / status:** P25-T01 / MUST / LOCAL_DONE (2026-10-05, issue #106) — APPROVED. Output: [content contract](docs-product-LANDING_CONTENT_CONTRACT.md), [375 px](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/c82823cb3010d26965923b319d636047620f48d1/docs/assets/landing/wireframe-375.svg) and [1280 px](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/c82823cb3010d26965923b319d636047620f48d1/docs/assets/landing/wireframe-1280.svg) wireframes.
+- **ID / priority / status:** P25-T01 / MUST / LOCAL_DONE (2026-10-05, issue #106) — APPROVED. Output: [content contract](docs-product-LANDING_CONTENT_CONTRACT.md), [375 px](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bbd96568180563ced975b96f8f89f7a3c242522e/docs/assets/landing/wireframe-375.svg) and [1280 px](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bbd96568180563ced975b96f8f89f7a3c242522e/docs/assets/landing/wireframe-1280.svg) wireframes.
 - **Goal:** Freeze a clear Portuguese product explanation, calm section layout, approved visual contract, legal-destination requirements, owner-decision status and truthful prelaunch/published-store states.
 - **Inputs / rules:** [Landing specification](docs-planning-STATIC_LANDING_PLAN.md), B-BR-L01–L07, BUC-L01–L05; approved brand, [security/privacy plan](docs-security-SECURITY_PRIVACY.md) and current owning product/release evidence. Zaflas is a read-only design/SEO reference.
 - **Dependencies:** Existing G09-LOCAL integration and approved identity; no public Play Store listing needed to plan the prelaunch state.
@@ -3698,3 +3741,167 @@ Document-free FQ-11 review is LOCAL_DONE / INTEGRATION_PENDING ([evidence](docs-
 - **Validation:** changed/new Markdown paths/anchors, rule/task/dependency consistency, D timing precedence, git diff --check and scoped secret/PII review; no runtime suite for docs.
 - **Recovery/limits:** documentation-only isolated commit; no product implementation, remote issue/PR/wiki publication, provider enrollment, live collection/VPS/device/deployment or release claim.
 - **Next:** explicit implementation selection, current dev/main reconciliation and OPT-A00. Generic continuation of current work does not override future D.
+
+## Stripe and Asaas payments
+
+Status: **IMPLEMENTATION_IN_PROGRESS / LOCAL_ONLY**, 2026-10-25. PAY-00–20 are
+LOCAL_DONE / INTEGRATION_PENDING; PAY-21–23 remain planned.
+Selected methods: Stripe cards, Asaas conventional Pix and Pix Automático,
+independently activated.
+Google Play is LATER. Reuse PRM subscription/account/jobs; no Stage D team/tenant
+expansion.
+
+Canonical [plan](docs-planning-STRIPE_ASAAS_PAYMENT_PLAN.md),
+[phase checklist](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bbd96568180563ced975b96f8f89f7a3c242522e/docs/planning/STRIPE_ASAAS_PAYMENT_PHASES.json),
+[provider register](docs-planning-STRIPE_ASAAS_PROVIDER_REGISTER.md),
+[provider admission v1](docs-planning-STRIPE_ASAAS_PROVIDER_ADMISSION.md),
+[rules/use cases](docs-product-STRIPE_ASAAS_PAYMENT_CONTRACT.md) and
+[agent prompt](docs-planning-STRIPE_ASAAS_PAYMENT_PROMPT.md).
+PAY-00 [baseline/ownership evidence](docs-backend-evidence-payments-PAY-00.md) and
+[versioned threat matrix](docs-backend-evidence-payments-PAY_THREAT_MATRIX.md),
+PAY-01 [offer/lifecycle policy](docs-product-STRIPE_ASAAS_OFFER_POLICY.md) with
+its [golden fixture](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bbd96568180563ced975b96f8f89f7a3c242522e/contracts/testdata/payments/offer-policy-v1.json), and PAY-03
+[pure billing/access domain](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bbd96568180563ced975b96f8f89f7a3c242522e/backend/internal/modules/payments/domain) with
+[evidence](docs-backend-evidence-payments-PAY-03.md), and PAY-04
+[persistence/store](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bbd96568180563ced975b96f8f89f7a3c242522e/backend/internal/modules/payments/adapters) with
+[evidence](docs-backend-evidence-payments-PAY-04.md), and PAY-05
+[provider configuration](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bbd96568180563ced975b96f8f89f7a3c242522e/backend/internal/platform/config/payments.go) with
+[evidence](docs-backend-evidence-payments-PAY-05.md), and PAY-06
+[Stripe checkout use case](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bbd96568180563ced975b96f8f89f7a3c242522e/backend/internal/modules/payments/application) with
+[evidence](docs-backend-evidence-payments-PAY-06.md), and PAY-07
+[conventional Pix use case/adapter](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bbd96568180563ced975b96f8f89f7a3c242522e/backend/internal/modules/payments/application/pix.go)
+with [evidence](docs-backend-evidence-payments-PAY-07.md), and PAY-08
+[Stripe webhook inbox](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bbd96568180563ced975b96f8f89f7a3c242522e/backend/internal/modules/payments/adapters/http/stripe_webhook.go)
+with [evidence](docs-backend-evidence-payments-PAY-08.md), and PAY-09
+[Asaas webhook inbox](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bbd96568180563ced975b96f8f89f7a3c242522e/backend/internal/modules/payments/adapters/http/asaas_webhook.go)
+with [evidence](docs-backend-evidence-payments-PAY-09.md), and PAY-10
+[settlement/access projection](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bbd96568180563ced975b96f8f89f7a3c242522e/backend/internal/modules/payments/application/settlement.go)
+with [evidence](docs-backend-evidence-payments-PAY-10.md), and PAY-11
+[Stripe lifecycle/portal](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bbd96568180563ced975b96f8f89f7a3c242522e/backend/internal/modules/payments/application/lifecycle.go)
+with [evidence](docs-backend-evidence-payments-PAY-11.md), and PAY-12
+[Pix Automático](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bbd96568180563ced975b96f8f89f7a3c242522e/backend/internal/modules/payments/application/pix_auto.go)
+with [evidence](docs-backend-evidence-payments-PAY-12.md), and PAY-13
+[provider-owned cycles](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bbd96568180563ced975b96f8f89f7a3c242522e/backend/internal/modules/payments/application/pix_auto_cycles.go)
+with [evidence](docs-backend-evidence-payments-PAY-13.md), and PAY-14
+[cross-provider switch fence](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bbd96568180563ced975b96f8f89f7a3c242522e/backend/internal/modules/payments/application/switch.go)
+with [evidence](docs-backend-evidence-payments-PAY-14.md), and PAY-15
+[billing exits](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bbd96568180563ced975b96f8f89f7a3c242522e/backend/internal/modules/payments/application/billing_exit.go)
+with [evidence](docs-backend-evidence-payments-PAY-15.md), and PAY-16
+[refunds/disputes](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bbd96568180563ced975b96f8f89f7a3c242522e/backend/internal/modules/payments/application/refund.go)
+with [evidence](docs-backend-evidence-payments-PAY-16.md), are local only. The
+checklist owns dependencies, steps, risk checks, shared-path coordination,
+evidence and commit topic.
+
+- **PAY-00:** Reconcile baseline and parallel ownership. LOCAL_DONE.
+- **PAY-01:** Freeze offers and lifecycle policy. LOCAL_DONE; production prices unresolved and all sales disabled.
+- **PAY-02:** Admit providers and maintained SDKs. LOCAL_DONE; Stripe Go v87/API 2026-09-30.endive and Asaas v3 admitted; account proof owed.
+- **PAY-03:** Build pure financial and access policy. LOCAL_DONE; pure domain
+  covers state machines, periods, refunds/disputes and source allocation;
+  Play/free exits preserved.
+- **PAY-04:** Persist financial intents and concurrency guards. LOCAL_DONE;
+  migration 000123, sqlc/store, lease fences, settlement/grant persistence and
+  inbox/outbox integration tests pass.
+- **PAY-05:** Validate credentials and channel configuration. LOCAL_DONE;
+  independent sales/maintenance switches, redacted preflight, rotation tests and
+  staging template validated; all sales remain off.
+- **PAY-06:** Create Stripe hosted card checkout. LOCAL_DONE; server catalog,
+  owner customer mapping, card-only hosted session, idempotency and ambiguous
+  recovery tested; runtime/webhooks remain later.
+- **PAY-07:** Create conventional Asaas Pix orders. LOCAL_DONE; owner customer,
+  exact amount/due/correlation, bounded QR/status and lost-response recovery are
+  tested; no auto-debit/settlement.
+- **PAY-08:** Receive Stripe events durably. LOCAL_DONE; exact-body SDK signature,
+  mode/version/account binding, bounded durable inbox and adversarial tests pass.
+- **PAY-09:** Receive Asaas events durably. LOCAL_DONE; separate rotating token,
+  TLS/bounds/account binding, durable inbox and backlog/duplicate tests pass.
+- **PAY-10:** Verify settlements and project existing access. LOCAL_DONE;
+  canonical settlement, atomic grant/cycle/outbox, revocation/replay and web-
+  capability projection pass real PostGIS and Play-regression tests.
+- **PAY-11:** Complete Stripe recurring lifecycle. LOCAL_DONE; provider contracts
+  separate from grants, SCA/past-due/cancel/reconcile and constrained portal pass.
+- **PAY-12:** Integrate Pix Automatic consent and authorization. LOCAL_DONE;
+  explicit consent, mandate/refusal/expiry/cancel, independent first period and
+  lost-reply recovery pass; merchant eligibility remains external.
+- **PAY-13:** Complete Pix Automatic recurring cycles. LOCAL_DONE; provider-owned
+  instructions/retry state, per-payment cycle settlement, durable cancellation and
+  eligibility blocks pass concurrency/PostGIS tests; provider proof remains PAY-21.
+- **PAY-14:** Fence plan changes and cross-provider switching. LOCAL_DONE;
+  next-term target validation, confirmed old-source cancellation, stale-quote
+  and concurrent switch/excess tests pass; provider proof remains PAY-21.
+- **PAY-15:** Complete cancellation and account exits. LOCAL_DONE; owner
+  cancel/status/history/export, durable delete-before-mutation billing intent,
+  account-hook ordering and retained financial tombstone pass; worker/provider
+  proof remains PAY-19/PAY-21.
+- **PAY-16:** Complete refunds disputes and financial recovery. LOCAL_DONE;
+  bounded original-route refunds, confirmed dispute/hold lifecycle, operator
+  proof/audit/approval and stale-replay fences pass; provider proof and runtime
+  wiring remain PAY-21/PAY-19.
+- **PAY-17:** Complete single-payer Enterprise billing. LOCAL_DONE;
+  enterprise binding policy, cross-channel refusal, approved self-purchase,
+  product-confusion and capability-isolation tests pass; fiscal engine
+  explicitly frozen, provider proof remains PAY-21.
+- **PAY-18:** Close adversarial privacy and performance acceptance. LOCAL_DONE;
+  refusal/intake redaction, proof rotation, restore convergence, outage
+  recovery and frozen intake ceilings with indexed plans pass; provider
+  proof remains PAY-21, runtime wiring remains PAY-19.
+- **PAY-19:** Wire actual API and worker runtime. LOCAL_DONE;
+  gated providers, webhook intake, isolated inbox drain, settlement/
+  revocation/exit journeys and fail-closed defaults pass with no Play
+  surface; sandbox proof remains PAY-21, packaging remains PAY-20.
+- **PAY-20:** Package deployment and configuration handoff. LOCAL_DONE;
+  owner proofs, per-source switch merchants, portal admission, kill-switch
+  and staging example/runbook pass with no migration or live activation;
+  operator proofs and sandbox proof remain gated.
+- **PAY-21:** Prove actual provider sandbox journeys. PENDING:
+  gated harness, no-leak guard and fault fixtures pass; real journeys
+  await supplied test credentials, no sandbox row closed.
+- **PAY-22:** Integrate batch and validate protected CI.
+- **PAY-23:** Validate scoped VPS test deployment and activation handoff.
+
+One bounded phase/commit with immediate meaningful tests; no construction PR/CI
+waits. Local readiness, actual sandbox proof, protected integration, VPS test
+acceptance and live-money activation are separate. Missing keys/catalog/account
+eligibility or actual required proof cannot become PASS.
+## Enterprise data and static public portal
+
+Status: **PLANNED / LOCAL_ONLY**, 2026-10-24. Namespace ESP is separate from
+existing P25 landing/catalog, RST, FQ, MEX, PRM, MAP and OPT tasks. No existing
+task is renumbered or reaccepted. The request authorizes the two-front plan;
+source activation, private business implementation and website/VPS publication
+remain separately scoped. Existing app-first/safety and future-D boundaries apply.
+
+Canonical detail: [execution plan](docs-planning-ENTERPRISE_DATA_STATIC_PORTAL_PLAN.md#sequential-task-backlog),
+[B-BR-ESP-01–16 / BUC-ESP-01–07](docs-product-ENTERPRISE_DATA_STATIC_PORTAL_CONTRACT.md),
+[continuation prompt](docs-planning-ENTERPRISE_DATA_STATIC_PORTAL_PROMPT.md).
+Every task below is PLANNED; its linked entry owns dependencies, changed areas,
+meaningful risk checks, acceptance and recovery. Reconcile actual code/evidence
+before execution; reuse accepted existing modules instead of rebuilding them.
+
+Front A — shared source foundation and enterprise-ready analytics:
+
+- [ESP-00 — Reconcile baseline and selected scope](docs-planning-ENTERPRISE_DATA_STATIC_PORTAL_PLAN.md#esp-00--reconcile-baseline-and-freeze-selected-scope).
+- [ESP-01 — Source profiles, rights and public fields](docs-planning-ENTERPRISE_DATA_STATIC_PORTAL_PLAN.md#esp-01--admit-source-profiles-rights-and-public-fields).
+- [ESP-02 — Bounded discovery and corrections](docs-planning-ENTERPRISE_DATA_STATIC_PORTAL_PLAN.md#esp-02--close-bounded-discovery-and-correction-gaps).
+- [ESP-03 — Module-owned export snapshots](docs-planning-ENTERPRISE_DATA_STATIC_PORTAL_PLAN.md#esp-03--freeze-module-owned-normalized-export-snapshots).
+- [ESP-04 — Deterministic analytics](docs-planning-ENTERPRISE_DATA_STATIC_PORTAL_PLAN.md#esp-04--implement-deterministic-analytics).
+- [ESP-05 — One enterprise data offering contract](docs-planning-ENTERPRISE_DATA_STATIC_PORTAL_PLAN.md#esp-05--freeze-one-enterprise-data-offering-boundary).
+- [ESP-06 — Durable data-to-export orchestration](docs-planning-ENTERPRISE_DATA_STATIC_PORTAL_PLAN.md#esp-06--orchestrate-bounded-data-to-export-intents).
+- [ESP-07 — Local data acceptance](docs-planning-ENTERPRISE_DATA_STATIC_PORTAL_PLAN.md#esp-07--accept-the-data-foundation-locally).
+
+Front B — public static consultation and operational handoff:
+
+- [ESP-08 — Portal routes and editorial contracts](docs-planning-ENTERPRISE_DATA_STATIC_PORTAL_PLAN.md#esp-08--freeze-portal-routes-fields-and-editorial-templates).
+- [ESP-09 — Catalog, price and history pages](docs-planning-ENTERPRISE_DATA_STATIC_PORTAL_PLAN.md#esp-09--generate-catalog-prices-and-bounded-history-pages).
+- [ESP-10 — Static search and filters](docs-planning-ENTERPRISE_DATA_STATIC_PORTAL_PLAN.md#esp-10--add-bounded-static-search-and-filters).
+- [ESP-11 — Safely associated official records](docs-planning-ENTERPRISE_DATA_STATIC_PORTAL_PLAN.md#esp-11--publish-safely-associated-official-record-pages).
+- [ESP-12 — Insights and public downloads](docs-planning-ENTERPRISE_DATA_STATIC_PORTAL_PLAN.md#esp-12--add-deterministic-insights-and-downloadable-public-data).
+- [ESP-13 — Reproducible publication artifacts](docs-planning-ENTERPRISE_DATA_STATIC_PORTAL_PLAN.md#esp-13--verify-reproducible-versioned-publication-artifacts).
+- [ESP-14 — Hosting and safe promotion](docs-planning-ENTERPRISE_DATA_STATIC_PORTAL_PLAN.md#esp-14--implement-scoped-static-hosting-and-safe-promotion).
+- [ESP-15 — Automatic refresh and corrections](docs-planning-ENTERPRISE_DATA_STATIC_PORTAL_PLAN.md#esp-15--wire-automatic-refresh-and-correction-recovery).
+- [ESP-16 — Capacity and browser measurements](docs-planning-ENTERPRISE_DATA_STATIC_PORTAL_PLAN.md#esp-16--measure-capacity-and-browser-performance).
+- [ESP-17 — Preview and operations acceptance](docs-planning-ENTERPRISE_DATA_STATIC_PORTAL_PLAN.md#esp-17--rehearse-preview-accessibility-and-operations-handoff).
+- [ESP-18 — Scoped public publication](docs-planning-ENTERPRISE_DATA_STATIC_PORTAL_PLAN.md#esp-18--publish-the-selected-public-portal).
+
+Local data, static-artifact and real-preview gates are distinct. A completed
+plan/build or a 16 GB host does not prove thousands of concurrent users, current
+legal status, national coverage, enabled ingestion, public deployment or G09.

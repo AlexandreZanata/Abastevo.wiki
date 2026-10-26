@@ -1,5 +1,16 @@
 # Premium delivery plan — complete backend, minimal Android UI
 
+**2026-10-24 web payment selection:** [PAY-00–23](docs-planning-STRIPE_ASAAS_PAYMENT_PLAN.md)
+plans Stripe card and Asaas conventional/automatic Pix, independently activated,
+reusing existing PRM source and provider-neutral access boundaries. Google Play
+is a later alternative for this web-payment batch; existing Play code/evidence
+is preserved, not reaccepted. Web grants must not require Play credentials or
+impersonate Play tokens. This request is local planning/agent handoff only;
+provider proof, distribution rules and commercial activation remain gates.
+Enterprise billing targets defined single-payer services only; no Stage D team/
+representation/tenant implementation or Android purchase UI is enabled here.
+PAY-00 baseline/ownership is LOCAL_DONE; PAY-01 is next.
+
 **2026-10-20 EV data extension:** [EE](docs-planning-EV_FULL_SUPPORT_EXECUTION_PLAN.md) extends
 existing PRM vehicle/ledger/metrics/sync consumers for energy-capable vehicles
 before their dependent schema/UI, with [exact EV method](docs-product-EV_FINANCIAL_METHOD.md).
@@ -90,7 +101,7 @@ Each numbered task is one bounded outcome and one meaningful atomic implementati
 
 - **DOC:** local Markdown path/anchor/task/dependency and free-feature consistency checks, changed/untracked-document secret review and `git diff --check`. No backend/Android runtime tests for this planning-only change.
 - **BE:** pure domain RED → GREEN → REFACTOR; targeted application/HTTP unit/race tests, affected `go vet`/staticcheck, compilation, gofmt fail-on-output and contract/golden checks; `sqlc vet`/generation-drift checks when SQL changes and vulnerability checks when dependencies change. At task opening record actual package/test selectors; future module names here are planned areas, not existing passing commands.
-- **DB:** BE plus immediate disposable real PostgreSQL/PostGIS production-SQL tests for ownership, negative inputs, replay/idempotency, concurrent writes/fencing, query plans, rollback, empty/upgrade migrations and failure recovery. Append-only migrations. Follow the actual harness/environment in [backend/README](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/c82823cb3010d26965923b319d636047620f48d1/backend/README.md); never run destructive fixtures against staging/production or the shared development DB.
+- **DB:** BE plus immediate disposable real PostgreSQL/PostGIS production-SQL tests for ownership, negative inputs, replay/idempotency, concurrent writes/fencing, query plans, rollback, empty/upgrade migrations and failure recovery. Append-only migrations. Follow the actual harness/environment in [backend/README](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bbd96568180563ced975b96f8f89f7a3c242522e/backend/README.md); never run destructive fixtures against staging/production or the shared development DB.
 - **OBJ:** DB plus actual private S3-compatible PUT/HEAD/GET/DELETE and inventory/receipt/lost-response/crash/purge/restore races; prove provider-specific behavior in the selected private staging bucket before claiming it. Object emulation alone is not provider acceptance.
 - **PROVIDER:** authenticated fake-provider fault matrix immediately, then real configured Play sandbox test purchases/lifecycle and selected push-provider acceptance. Missing credentials/merchant configuration is named PROOF_OWED, not PASS; synthetic test entitlements are isolated from deployable release configs. Secrets/tokens stay outside fixtures/logs.
 - **ANDROID:** affected `:domain:test`, `:application:test`, `:data:testDebugUnitTest`, `:app:testDebugUnitTest`, `:app:lintDebug`, `:app:assembleDebug`; targeted Room/WorkManager/Compose instrumentation and genuine device evidence at the authorized end batch. Use Kotlin↔Go golden vectors for money/formulas. No iOS commands.
