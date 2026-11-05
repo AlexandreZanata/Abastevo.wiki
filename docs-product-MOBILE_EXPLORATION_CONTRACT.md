@@ -2,9 +2,9 @@
 
 Date: 2026-10-21. State: CONTRACT_FROZEN / RUNTIME_PENDING (MEX-02).
 Rules: B-BR-MEX-08–18; journeys BUC-MEX-06–10.
-[Planned shapes](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bbd96568180563ced975b96f8f89f7a3c242522e/contracts/openapi/mobile-exploration-planned.json),
-[compatibility examples](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bbd96568180563ced975b96f8f89f7a3c242522e/contracts/testdata/mobile-expansion/exploration-v1.json)
-and [counting examples](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bbd96568180563ced975b96f8f89f7a3c242522e/contracts/testdata/mobile-expansion/counting-v1.json)
+[Planned shapes](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/contracts/openapi/mobile-exploration-planned.json),
+[compatibility examples](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/contracts/testdata/mobile-expansion/exploration-v1.json)
+and [counting examples](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/contracts/testdata/mobile-expansion/counting-v1.json)
 freeze future contracts. The schema fragment has no paths and changes no live
 OpenAPI/API. Existing FQ/PRM/OPT owners and actual runtime gates remain required.
 

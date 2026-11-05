@@ -1,5 +1,1059 @@
 # Current execution state
 
+- NAT national continuity and static fiscal discovery, 2026-11-05,
+  LOCAL_DONE / INTEGRATION_PENDING. [Current evidence](docs-backend-evidence-sna-NATIONAL_REFRESH_AND_PORTAL.md)
+  records static state/city filters, canonical trade/secondary legal names,
+  automatic full-CNPJ enrichment and a verified monthly VPS-local source.
+  The real 45,807-row ANP edition passed bounded container preparation and
+  complete disposable PostGIS publication/verification/replay: 45,695 admitted,
+  112 quarantined, 31,634 usable trade names. Race/failure/SQL checks, 78 landing
+  tests, builds and scoped static checks pass. Tested source is in this commit.
+  Maintained dev is occupied by the forum effort; isolated
+  `codex/national-refresh-portal` preserves its work. The verified snapshot is
+  prepared privately on VPS; schedule/database/portal activation is pending
+  protected delivery coordination. No unrelated forum publication or release
+  certification is authorized by this task.
+
+- SNA/OpenCNPJ station identity and MAP-20 expanded controls, 2026-11-05,
+  LOCAL_DONE / INTEGRATED through PR #191 as `3fc77acc`, from
+  `b8e93a41` (merged PR #190). [Source, privacy and replay evidence](docs-backend-evidence-sna-OPENCNPJ_STATION_NAMES.md)
+  records the full-CNPJ minimized export, pinned daily inputs, public feed
+  metadata, canonical Android names and grouped map controls. All 45,816
+  current ANP CNPJs matched the pinned RFB snapshot; 45,696 assertions passed
+  preparation with 31,636 usable trade names. Immediate PostGIS failure/race/
+  privacy tests, migration recovery/query-plan checks, 71 JVM tests, 23 emulator
+  tests, builds, lint and scoped static checks pass. Tested revision: source in
+  this commit. The signed staging receipt reports `3fc77acc` on 2026-11-05. Actual
+  named-edition publication/readback remains pending. No release certification implied.
+
+- MAP-20 compact map actions, 2026-11-05, LOCAL_DONE / INTEGRATED
+  on maintained `dev`, synchronized with main at `efe915c4` (merged PR #189).
+  [Presentation and refresh evidence](docs-backend-evidence-maps-MAP-20.md#compact-map-actions--2026-11-05)
+  records the stable two-action panel, explicit result pickers, 44 JVM tests,
+  13 emulator tests and physical Android installation. Debug/instrumentation
+  builds, lint, mobile static guards, whitespace and secret checks passed.
+  Tested revision: `cf994b55`. Integrated through PR #190 as `b8e93a41` and deployed to
+  staging (actual receipt read 2026-11-05).
+
+- P25-T03 legal page presentation, 2026-11-05, LOCAL_DONE /
+  INTEGRATED through PR #189 as `efe915c4`, from merged PR #188
+  (`c7f9bd3b`). [Presentation evidence](docs-release-evidence-legal-page-chrome.md)
+  records canonical home headers/footers, preserved policy copy, 76 passing
+  landing tests and browser checks at 320, 390 and 1440 px. The tested
+  revision is `ed9876b9`. Staging now reports descendant `b8e93a41`; the
+  signed deployment receipt was read on 2026-11-05.
+
+- DRV-18/19 work screen form layout, 2026-11-04, LOCAL_DONE /
+  INTEGRATION_PENDING on maintained `dev` from `877240d8`.
+  [Form and Room evidence](docs-backend-evidence-driver-suite-DRV-18-22.md#work-screen-form-layout)
+  records the grouped shift and earning forms, accessible fields and seven
+  emulator tests. Protected PR #188 carries integration.
+
+- DRV-16 driver hub layout, 2026-11-04, LOCAL_DONE / INTEGRATION_PENDING
+  on maintained `dev` from `a16de53c`. [Layout and Android evidence](docs-backend-evidence-driver-suite-DRV-16.md#driver-hub-action-layout)
+  records the grouped actions, 200% text verification and device install.
+  Protected PR #188 carries integration.
+
+- CS08B Home community confirmation counts, 2026-11-04, LOCAL_DONE /
+  INTEGRATION_PENDING on maintained `dev` from `30333e3c`.
+  [Summary and Android evidence](docs-backend-evidence-community-safety-CS08B_HELPFULNESS_VIEW.md#home-community-confirmation-counts)
+  records average and extreme-price counts, legacy payload handling, PostGIS
+  checks and emulator filter verification. Protected PR #188 carries
+  integration. Staging still serves the older summary contract.
+
+- CS08B ownership during backend rollout, 2026-11-04, LOCAL_DONE /
+  INTEGRATION_PENDING on maintained `dev` from `97643604`. The Android
+  client uses private observation status when the signed tally omits
+  ownership. [Device and test evidence](docs-backend-evidence-community-safety-CS08B_HELPFULNESS_VIEW.md#ownership-during-backend-rollout).
+  The device APK was updated and verified against staging. Protected
+  PR #188 carries integration.
+
+- CS08B contribution ownership and report action, 2026-11-04,
+  LOCAL_DONE / INTEGRATION_PENDING on maintained `dev` from `dc332b80`.
+  [Signed read and Android evidence](docs-backend-evidence-community-safety-CS08B_HELPFULNESS_VIEW.md#contribution-ownership-and-reporting)
+  records owner-only disclosure, the passive label and the full-width report
+  action. Builds, lint, 53 JVM tests, two emulator tests and PostGIS ownership,
+  proof and concurrency tests passed. Protected PR #188 carries integration.
+
+- MAP-22 route-origin CI regression, 2026-11-04, LOCAL_DONE / INTEGRATION_PENDING
+  on maintained `dev` from `c7158ef7`. [Location policy and replay](docs-backend-evidence-maps-MAP-22_23_DIRECT_NAVIGATION.md#map-22-route-origin-location-policy-regression)
+  record the fix for Quick verification, cancellation tests and the fused-only
+  emulator route. Debug build, lint, 19 focused JVM tests, 25 gate-selection
+  checks and local `make quick-verify` passed. The tested source is in this
+  commit for integration through PR #188.
+
+- MAP-23 active navigation controls, 2026-11-04, LOCAL_DONE / INTEGRATION_PENDING
+  on maintained `dev` from `5c7b2b6c`. [Device and camera evidence](docs-backend-evidence-maps-MAP-23.md#active-navigation-controls-verification--2026-11-04)
+  records the accessible stop action, the physical guidance fix, route
+  overview and recenter, and the 200% text test. Debug and instrumentation
+  APK builds, lint and 64 focused JVM tests passed. This commit carries the
+  tested source for integration in protected PR #188.
+
+- MAP-23 responsive guidance startup, 2026-11-04, LOCAL_DONE / INTEGRATION_PENDING
+  on maintained `dev` from `0e2134ed`. [ANR and navigation evidence](docs-backend-evidence-maps-MAP-23.md#voice-startup-verification--2026-11-04)
+  records the blocked speech initialization, corrected physical start/stop,
+  and maneuver progress with emulator GPS. Debug and instrumentation APK
+  builds, lint, seven JVM tests and two Android tests passed. Protected PR
+  #188 carries the tested source in this commit.
+
+- MAP-19 station sheet presentation, 2026-11-04, LOCAL_DONE / INTEGRATION_PENDING
+  on maintained `dev` from `2fd71bc0`. [Station sheet evidence](docs-backend-evidence-maps-MAP-19.md#station-sheet-verification--2026-11-04)
+  records the live station card in light and dark themes, 200% font scale,
+  charging source switching and route entry. Debug and instrumentation APK
+  builds, lint, 19 focused tests and the emulator test passed. Protected
+  PR #188 carries the tested source in this commit.
+
+- MAP-20 station search focus, 2026-11-04, LOCAL_DONE / INTEGRATION_PENDING
+  on maintained `dev` from `abf7f865`. [Search and device evidence](docs-backend-evidence-maps-MAP-20.md#station-search-focus-verification--2026-11-04)
+  records the Smile route preview, the independent native pin layer, clear
+  action and empty-result case on physical Android. Debug and instrumentation
+  APK builds, lint and 94 focused tests passed. Protected PR #188 carries the
+  tested source in this commit.
+
+- MAP-22 automatic station origin, 2026-11-04, LOCAL_DONE / INTEGRATION_PENDING
+  on maintained `dev` from `abb2f461`. [Origin regression evidence](docs-backend-evidence-maps-MAP-22_23_DIRECT_NAVIGATION.md#map-22-station-origin-regression--2026-11-04)
+  records automatic station routing on physical Android and fused-only replay
+  in the emulator. Debug build, lint and 62 focused tests passed. The tested
+  revision is the source in this commit. Protected PR #188 carries integration.
+
+- MAP-22/MAP-23 direct navigation, 2026-11-04, LOCAL_DONE / INTEGRATION_PENDING
+  on maintained `dev` from `3dd9c97e`. [Navigation and test evidence](docs-backend-evidence-maps-MAP-22_23_DIRECT_NAVIGATION.md)
+  records the physical map route preview from a synthetic origin, the search
+  and charging-card entries, and GPS guidance in the emulator. Debug build,
+  instrumentation APK build, lint and 102 focused tests passed. The tested
+  revision is the source in this commit. Protected PR #188 carries integration.
+
+- Mato Grosso charging ranks 11–20, 2026-11-04, LOCAL_DONE / INTEGRATION_PENDING
+  on maintained `dev` from `6f82d3ae`. [Sources, counts and replay](docs-backend-evidence-evc-MT_NEXT10_CHARGING_PILOT.md)
+  record 13 additional places in six municipalities. Staging details match
+  the 13 new places and retain all 60 earlier records. PostGIS concurrency
+  and refusal checks, Go race/vet, 47 focused Android tests, debug build
+  and lint passed. Opened three charging cards on physical Android.
+  Tested revision is the source in this commit. Paginated staging API
+  integration is pending in protected PR #188.
+
+- Cuiabá charging supplement 2026-11-04, LOCAL_DONE / INTEGRATION_PENDING
+  on maintained `dev` from `c3edcb3b`. [Source and replay evidence](docs-backend-evidence-evc-CUIABA_CHARGING_SUPPLEMENT.md)
+  records 30 additional facilities, for 39 in Cuiabá and 60 across the ten
+  staging municipalities. API details match the 30 added and nine retained
+  sites. PostGIS replay and refusal tests, Go race/vet, 46 focused Android
+  tests, debug build/lint and three physical charging-card checks passed.
+  Tested revision is the source in this commit. API list integration is
+  pending in protected PR #188.
+
+- Sorriso charging supplement 2026-11-04, LOCAL_DONE / INTEGRATION_PENDING
+  on maintained `dev` from `a89e4e94`. The [review and replay evidence](docs-backend-evidence-evc-SORRISO_CHARGING_SUPPLEMENT.md)
+  records four additional charging facilities, for six in Sorriso and 30
+  across the ten staging municipalities. Public staging details match the
+  reviewed locations. Real PostGIS replay and rejection tests, Go race/vet,
+  45 focused Android tests, debug build and lint passed. All four new cards
+  opened on a physical Android device. Tested revision is the source in
+  this commit. The API list change is included in protected PR #188.
+
+- Mato Grosso charging expansion 2026-11-04, LOCAL_DONE / INTEGRATION_PENDING
+  on maintained `dev` from `b99329be`. [Regional census and evidence](docs-backend-evidence-evc-MT_TOP10_CHARGING_PILOT.md)
+  record 26 facilities in the ten largest municipalities by the 2026 IBGE
+  estimate. Public staging details match the 24 added and two retained sites.
+  Real PostGIS replay and negative cases, Go race/vet, 44 Android tests, debug
+  lint/build and a physical Cuiabá map smoke passed. PR #188 carries the API
+  list change. Staging Android can read the published records today.
+
+- Sorriso charging pilot 2026-11-04, LOCAL_DONE / INTEGRATION_PENDING
+  on maintained `dev` from `39f4e57f`. [Source, seed and staging evidence](docs-backend-evidence-evc-SORRISO_CHARGING_PILOT.md)
+  record two reviewed facilities, SAU 17 and BYD Disbrava. Staging serves
+  both detail records and the updated Android debug map reads them. The
+  integrated API will also serve a paginated pilot profile. Disposable
+  PostGIS, charging Go checks, 48 focused Android tests and debug lint pass.
+  The scope is appended to the existing protected dev → main PR #188.
+
+- Mato Grosso station catalog 2026-11-04: LOCAL_DONE / INTEGRATION_PENDING
+  on maintained `dev` from `29bef268`. The [pilot and replay procedure](docs-backend-MT_STATION_CATALOG_PILOT.md)
+  record 1,179 official CNPJs across 142 municipalities, 1,077 pins and 102
+  list-only entries in staging after the bounded registry and location load.
+  Tested the source in this commit with PostGIS, Go race/vet, audit replay,
+  Android unit tests/lint and a physical-device smoke. The app reads all city
+  pages within its budget and submits private corrections for review.
+  Next: protected dev → main PR and deployment of the corrected sync artifact.
+
+- Admin web visual alignment 2026-11-04: LOCAL_DONE / INTEGRATION_PENDING
+  on maintained `dev` from `51638a80`. Login, accounts, contributors, stations,
+  audit and the standalone fallback reuse the staging landing CSS, brand and
+  typography. [Presentation contract](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/admin-web/README.md#presentation-contract).
+  Admin and landing typecheck/build/dist gates pass (50 and 76 tests). Chromium
+  with synthetic API data passes at 1440, 390 and 320 px, including wrong-key
+  feedback, account search and grant validation, station lookup, navigation and
+  sign-out. Tested revision is the source in this commit. Delivery is through
+  the protected dev → main PR. Staging browser acceptance follows deployment.
+
+- PR #185 INTEGRATED as `00a6f648`; all main checks passed. The
+  automatic release stopped before signing at the worker Docker build.
+  EVC-10C LOCAL_DONE / INTEGRATION_PENDING: six embedded policy inputs
+  restored in the worker build context; full local worker image and
+  static security checks pass. [Recovery evidence](docs-backend-evidence-evc-EVC-10.md).
+  SNA-07 and EVC-10 staging acceptance remain pending.
+
+- Station/EV ingestor 2026-11-03: IN_PROGRESS, isolated
+  `codex/station-ev-ingestor` from main d0eb9c79; first plan commit 415c5af0.
+  SNA-01..03 LOCAL_DONE / INTEGRATION_PENDING: source names/full CSV/API addresses,
+  immutable facts/curated projection, queued reprojection (migrations 146..148),
+  additive API/privacy. Real PostGIS/race/concurrency/recovery and affected
+  static/contracts pass. [SNA evidence](docs-backend-evidence-sna-SNA-03.md).
+  EVC-00/01 LOCAL_DONE: baseline has no EV catalog/overlay; owner-approved local
+  Brazil PBF/IBGE and dated OCM (22 Apr 2026) pins/licenses verified. No API key.
+  [Pins](docs-backend-evidence-evc-EVC-01.md). EVC-02 normalization/source-role audit
+  preserves ten dual-marked sites/44 closed contours, exact separate socket
+  groups, rights and clocks; all 1,775 input decisions reconcile.
+  EVC-02C1 LOCAL_DONE: immutable v2 IBGE country-extent guard supersedes v1.
+  Two byte-identical real v2 runs: OCM 1,258 source sites; OSM 399 charging + six combined;
+  64 equipment, 48 exclusions (including two outside country extent). These are
+  pre-conflation source assertions. Full Rust gate/16 offline Python groups
+  pass on tested parent 886e8eae plus child; accepted replay 118.780 s / 370.4 MB
+  RSS within frozen budgets.
+  [Normalization evidence](docs-backend-evidence-evc-EVC-02.md).
+  EVC-03A1 LOCAL_DONE: footprint-grid hierarchy, explicit derivation sidecar;
+  six pure geometry/chain/boundary negatives and clippy pass. EVC-03A2 LOCAL_DONE:
+  one-to-one matching/field lineage, reviewed family gate and goldens; 13 affected
+  matching/hierarchy groups and all-target clippy pass (parent 7ec04382 plus child).
+  EVC-03B LOCAL_DONE: private CLI/reproducible catalog, 1,658 sites (five
+  two-source, 400 OSM-only, 1,253 OCM-only); three probable/38 conflict pairs,
+  two attached/62 unresolved equipment. Eight byte-identical files; independent
+  509,490-pair distance audit and IBGE per-UF census agree. 25 UFs, 11 UNASSIGNED.
+  Full Rust gate/18 offline Python groups pass (parent 1981531d plus child).
+  Thirty source-linked owner imagery candidates generated; manual review OWED.
+  SNA-04A LOCAL_DONE: pure whole-address precedence, proof/rights gates and
+  deterministic review; six test groups/fmt/all-target clippy pass (parent
+  f08a4df6 plus child). RFB primary catalog declares unversioned CC Attribution;
+  CNEFE dataset licence still PENDING (no inferred malha licence). SNA-04B
+  LOCAL_DONE: v4 hash-bound preparation, immutable JSONB provenance (migration
+  149), before/after distinct-current-CNPJ census; v1..v3 preserved. Full Rust
+  gate and directory race/real PostGIS, replay, rollback and upgrade tests pass
+  on parent c4a5b1d6 plus child. SNA-04C LOCAL_DONE: owner-approved read-only
+  cache copy, 45,688 current CNPJs in 27 UFs; before/after both 45,687 ANP
+  addresses and one municipality fallback (TO). All 17 exact OSM candidates
+  retain ANP precedence; RFB status absent and CNEFE rights pending. Independent
+  paired census and real file-only Go admission pass (parent 8bb0d1df plus
+  child). SNA-05A LOCAL_DONE: Android domain/codec optional legal name and
+  address source, textual formatter and name matching; 883 domain/eight codec
+  tests pass (parent 404a560a plus child). SNA-05B1 LOCAL_DONE: Room 32→33
+  cache persistence, 15 unit tests and real emulator migration pass.
+  SNA-05B2 LOCAL_DONE: private-token-safe search of both names, real PostGIS
+  directory read/HTTP race checks and 26 offline map ViewModel tests pass
+  (parent bfa7f1a9 plus child). SNA-05C LOCAL_DONE: textual map/list/detail
+  address, eight locales, 27 map ViewModel tests and two real emulator
+  Compose tests with light/dark evidence (parent 6d0c4fe5 plus child).
+  SNA-06A LOCAL_DONE: generated portal station address with named municipality
+  fallback and coordinate rejection; portal/export race suites and vet pass.
+  Main reconciled at cd78249e. SNA-06B LOCAL_DONE: admin station lookup
+  exposes both public names and address source, with 50 tests, typecheck,
+  build and dist checks passing (parent 02cbf7b5 plus child). SNA-06C
+  LOCAL_DONE: sourced address in landing search, legacy shard fallback, new
+  immutable search path with existing CSV URLs preserved. Portal/export race
+  suites, vet and 76 landing tests pass. EVC-04A LOCAL_DONE: real PostGIS
+  candidate rules for exact OSM or 75 m with sourced name/reviewed brand,
+  including ambiguity and revocation. EVC-04B LOCAL_DONE: migration 000150,
+  source/manual precedence, concurrent idempotent replay and rollback on
+  real PostGIS. Charging unit/race and vet pass. EVC-05A LOCAL_DONE: pinned
+  generation rights validate every retained assertion and refuse missing or
+  mismatched provider terms. EVC-05B LOCAL_DONE: local ODbL offer and exact
+  candidate gate reject missing or changed rights/data/notice. Full Rust
+  tests and Clippy pass. EVC-05C LOCAL_DONE: optional charging API source
+  terms and cache tags; charging race, real legacy HTTP and OpenAPI pass.
+  EVC-05D1 LOCAL_DONE: Android page/detail attribution decode, with
+  legacy compatibility and strict nested validation. EVC-05D2 LOCAL_DONE:
+  Room 33→34 preserves per-place attribution and renders it offline; 17
+  unit tests and real emulator migration and detail tests pass. EVC-06A
+  LOCAL_DONE: exact per-UF drop guard, including disappeared UFs and invalid
+  census rejection. EVC-06B LOCAL_DONE: migration 000151, transactional
+  pointer/hold/audit, and last-good protection on real PostGIS. EVC-06C
+  LOCAL_DONE: Go verifies pinned rights and exact ODbL offer bytes before
+  parsing. EVC-06D LOCAL_DONE: deterministic identity resolver retains prior
+  public aliases and rejects ambiguous splits. EVC-06E LOCAL_DONE: verified
+  rows project with nullable names and source-owned connectors and lineage.
+  EVC-06F LOCAL_DONE: pinned per-site IBGE sidecar and Go census binder,
+  with missing/duplicate/invalid geography negatives. EVC-06G1 LOCAL_DONE:
+  migration 000152 adds national details, source-owned groups and same-batch
+  public aliases, validated on PostGIS. EVC-06G2 LOCAL_DONE: verified staging
+  and activation in one transaction, synthetic rollback/replay and legacy
+  public ID tests pass. EVC-06G3 LOCAL_DONE: human decisions carry forward
+  by public alias, preserving rejections and refusing conflicts in PostGIS.
+  EVC-06H1 LOCAL_DONE: active national API, stable aliases, generation-bound
+  cursors and legacy/PostGIS regressions pass. EVC-06H2 LOCAL_DONE: migration
+  000154 gates activation on complete offer chunks and serves exact revision
+  bytes with cache tests. EVC-06I LOCAL_DONE: owner command verifies the
+  national files without a DB and gates activation on the exact candidate
+  and allowed target. Synthetic PostGIS import passes. EVC-07A LOCAL_DONE:
+  Android national wire facts preserve absent names, 16-place coordinate
+  precision, connector ownership, confidence and station links. EVC-07B
+  LOCAL_DONE: Room 35 isolates offline identities and scoped retirement;
+  legacy migration and national round-trip tests pass. EVC-07C LOCAL_DONE:
+  national pages carry per-source groups, operator and safe address from
+  the same generation; HTTP/PostGIS tests pass. EVC-07D LOCAL_DONE:
+  Android verifies revision, exact counts and same-origin offer paths before
+  atomically replacing the offline generation. EVC-07E LOCAL_DONE:
+  Explore prefers cached national rows and filters on one source-owned
+  group, with offline continuation and minimum power. EVC-07F LOCAL_DONE:
+  Room 36 and Compose show offline operator, safe address, source powers,
+  confirmed badge and reporting route. EVC-07G LOCAL_DONE: national map
+  pins show source agreement and use the saved generation and strict power
+  filters. EVC-07H LOCAL_DONE: fuel station detail reads exact national
+  cache links and opens the offline charger detail. EVC-07 LOCAL_DONE /
+  INTEGRATION_PENDING. EVC-08A LOCAL_DONE: source-root generation diff
+  covers removals, surviving sources, movement and group changes, with
+  review holds for ambiguous transitions. EVC-08B LOCAL_DONE: verified
+  inventory binds 1,775 real source decisions to the national catalog.
+  EVC-08C LOCAL_DONE: file-only review CLI and OCM weekly/OSM monthly
+  timers verified locally. EVC-08D LOCAL_DONE: activation binds the
+  reviewed baseline under the publication lock and rejects stale reviews
+  in PostGIS. EVC-08 LOCAL_DONE / INTEGRATION_PENDING. EVC-09A LOCAL_DONE:
+  1,658 sites reconcile to 567 municipality codes and 25 UFs; 11 sites
+  remain unassigned. ABVE/Tupi uses a distinct points unit. EVC-09B
+  LOCAL_DONE: open-source and gap wording in eight locales and owner
+  candidate list. EVC-09C LOCAL_DONE: authenticated private charging
+  suggestions cannot enter fuel approval. EVC-09D LOCAL_DONE: Android gap
+  action and private address-only submission, 11 JVM and four emulator tests.
+  EVC-09 LOCAL_DONE / INTEGRATION_PENDING. EVC-10A LOCAL_DONE: audited
+  hold/resume and digest-pinned predecessor rollback (migration 155);
+  PostGIS race, vet and staticcheck pass. EVC-10B LOCAL_DONE: static
+  operator executable included in the worker target; 11 security checks
+  pass. SNA-07 and EVC-10 staging
+  acceptance pending. [Recovery](docs-backend-evidence-evc-EVC-10.md).
+  [Coverage](docs-backend-evidence-evc-EVC-09.md).
+  [Refresh evidence](docs-backend-evidence-evc-EVC-08.md).
+  [App evidence](docs-backend-evidence-evc-EVC-07.md).
+  [Publication evidence](docs-backend-evidence-evc-EVC-06.md). [Rights evidence](docs-backend-evidence-evc-EVC-05.md).
+  [Link evidence](docs-backend-evidence-evc-EVC-04.md).
+  [Portal evidence](docs-backend-evidence-sna-SNA-06.md).
+  [Mobile evidence](docs-backend-evidence-sna-SNA-05.md). Exact-pin EV raw artifact
+  recovery DONE: same OSM/OCM/IBGE pins, two identical national catalog
+  replays, rights/offer and per-UF Go validation for 1,658 sites. Real replay
+  identified and fixed source key/revision differences (migration 000153).
+  [Address evidence](docs-backend-evidence-sna-SNA-04.md). [Conflation](docs-backend-evidence-evc-EVC-03.md).
+  Read-only staging baseline (12:40Z): 48,770 station rows / 40,388 points /
+  3,003 without UF; zero charging batches/links. PR #183 merged d0eb9c79,
+  all four checks green; signed images auto-deployed at 12:39:49Z, imageIDs
+  match manifest, public health 200. [CD proof](docs-backend-evidence-cd-ZD-08.md).
+  ZD live strategy/drills remain OWED. No ingestor DB import/backfill/staging
+  mutation. New downloads/keys/imports/staging mutations need specific approval.
+  Ingestor PR/CI NOT_RUN (construction); final protected dev → main PR and
+  staging acceptance owed. [Prior detailed checkpoint](docs-planning-history-STATION_EV_PROGRESS_BEFORE_COUNTRY_V2_20261103.md).
+
+- Home sync feedback + map UI polish 2026-11-03: INTEGRATED via PR #184 (cd78249e) from `codex/home-sync-responsive` (from `origin/main`
+  c19f0bde). B-BR-SYNC-FEEDBACK-01: manual sync and ANP table import run off
+  the main thread (device logcat: 3 s input lag and 36 skipped frames before,
+  none after); FAILED/refused syncs show an inline error and keep cached
+  prices. A verified stale week no longer shows any banner: the confirmation
+  is a one-shot snackbar. Map: the SDK selection circle is replaced by an
+  enlarged, ringed station pin (new `*-selected` atlas symbols, regenerated
+  with `scripts/maps/build-abastevo-symbols.sh`, one-pin highlight category
+  settled outside native callbacks after a device SIGABRT was reproduced and
+  fixed). Map header, round controls, bottom action sheet and Downloads
+  screen restyled on theme tokens (light/dark). Gates: app 628, data 655,
+  maps/engine 44 unit tests green; `check-mobile.sh --static-only` ok;
+  diff-check clean; installed and exercised on a Xiaomi 2311DRK48G. Staging
+  data: owner-requested PRO grant for the test account (no Git change).
+  Address formatter rejects coordinate literals and municipality codes in
+  source components, with named locality fallback. Seven formatter tests
+  pass after reproducing the legacy coordinate regression. Quick verification and CI test passed at the reviewed head.
+
+- Historical zero-downtime source checkpoint (before merged PR #183 above):
+  LOCAL_DONE / INTEGRATION_PENDING;
+  full live acceptance OWED. [Batch evidence/activation queue](docs-backend-evidence-cd-ZD-08.md),
+  [plan](docs-planning-CD_ZERO_DOWNTIME_PLAN.md). Isolated `codex/cd-zero-downtime`, tested
+  parent 0792eb35 plus final operations task; atomic history retained. 229
+  agent assertions, seven probe cases, capacity/manifest/status, Go race/vet,
+  real PostGIS jobs/worker overlap and S3 signatures pass; 21-case gate and
+  static/secret checks pass. Read-only staging remains c19f0bde/schema145,
+  timer/apply active, surge OFF; no live write. Remote protection verified:
+  strict required Quick verification. Issue: none; PR: pending creation from
+  remote dev to main, checks NOT_RUN at this source checkpoint. Occupied
+  local dev/three unmerged Android commits preserved. Next: publish one source
+  PR; obtain individual approval for agent install, then signed-image storage
+  migration, three measured rollouts and drills. ZD-05 untriggered, ZD-09 not
+  opted in; no merge, production certification or wiki claim.
+
+- Map regional integration 2026-10-28: LOCAL_DONE / INTEGRATION_PENDING on
+  `codex/phase-map-regional-integration` (from `origin/main` 66229695, merges
+  `origin/codex/map-completion`, `origin/codex/map-regional-download`,
+  `origin/codex/c3-claim-from-empty-list`, plus 2 atomic commits 1afff32c and
+  786c09b2). Pan/zoom snap-back fixed and verified on device; station-label
+  declutter gated by zoom; native custom-icon art proven unsupported by the
+  pinned SDK. Correction (same day, release build on device): the
+  `Brazil_Mato Grosso.mwm` artifact renders; the blank map was the camera
+  stuck at the Curitiba default. Fixed in 5b3ff0b6 (city camera survives
+  engine readiness), 91a00c21 (a nearby refresh no longer cancels the city
+  load) and c220a4bb (viewport redraw after activating a region);
+  58186a2e defaults every build, release included, to the signed staging
+  map distribution (MC-C3). Fresh release install at Sorriso: card offers
+  only Mato Grosso (116 MB), download active in ~10 s, streets render without
+  restart; staging serves all 23 signed regional manifests with matching
+  package sizes.
+  Gates: backend gofmt/vet clean, race+integration green (145 pkgs ok, 11 pkgs
+  rerun green with -p 2 after load timeouts), Android unit/lint/assemble green,
+  diff-check and secret scan clean. Next: PR #181 CI, then owner release
+  signing key and the airplane-mode leg of MC-C8.
+
+- MAP completion MC-C1 retry 2026-10-27: West regeneration recorded. Base
+  `394c1389` plus this task. The failed `Brazil_Northeast Region_West` work
+  was preserved under `old-run-20261027/` and regenerated alone with
+  `--timeout 3600 --replace`: 185,957,500 bytes, SHA-256
+  `021f0cab...539a23d420`, launch-to-package ~2,227 s. All 23 regional packages
+  are now present on local disk (1,953,691,272 bytes); signed distribution,
+  staging proof, World/WorldCoasts and device validation remain pending.
+  Evidence: [MC-C1](docs-backend-evidence-maps-map-completion-MC-C1.md). Time:
+  ~30 min supervision/evidence plus ~37 min machine time.
+
+- MAP completion MC-A3 2026-10-27: LOCAL_DONE. Base `23bc459b` plus this
+  task. B-BR-MAP-15 and the Rust `validate_anp_points` use the official IBGE
+  malha (CC BY 4.0, 5,571 features): 45,807 input -> 37,415 valid, 6,790 no
+  point and 1,602 rejected (1,318 outside municipality, 196 shared cluster, 87
+  unknown municipality, 1 outside Brazil). 1 s; byte-identical rerun; 112 Rust
+  tests and `check-rust-fast.sh` pass. Evidence:
+  [MC-A3](docs-backend-evidence-maps-map-completion-MC-A3.md). Time: ~40 min.
+
+- MAP completion MC-A2 2026-10-27: LOCAL_DONE. Base `6ade4a00` plus this
+  task. New Rust `prepare_anp_registry` parses the 2026-10-26 API pages into
+  deterministic NDJSON plus quarantine and manifest: 45,807 accepted, 0
+  quarantined, 27 UFs, 39,017 with a point; 11 s first run and 5 s rerun with
+  identical SHA-256. No new ANP request; raw pages stayed on the VPS. 110 Rust
+  tests and `check-rust-fast.sh` pass. Evidence:
+  [MC-A2](docs-backend-evidence-maps-map-completion-MC-A2.md). Time: ~35 min.
+
+- MAP completion MC-B4 2026-10-27: LOCAL_DONE. Base `d9ed4579` plus this
+  task. Abuse, idempotency, ownership, quota, concurrent decision, concurrent
+  open-field and accepted-location projection are covered by unit tests and a
+  disposable PostGIS integration suite (`ok` 15.997 s). The municipality
+  polygon/distance rule lands with MC-A3; no raw contributor GPS is stored.
+  Evidence: [MC-B4](docs-backend-evidence-maps-map-completion-MC-B4.md).
+  Time: ~30 min.
+
+- MAP completion MC-B3 2026-10-27: LOCAL_DONE. Base `96952e07` plus this
+  task. Signed correction routes (submit/mine/status/cancel), validation and
+  quota/idempotency service, transactional decision+audit, accepted-location
+  `reviewed` projection, operator CLI `-corrections-list/-corrections-decide`
+  and the OpenAPI contract are in place. `go build ./...`, `go vet ./...` and
+  `go test -count=1 ./...` exit 0 with 0 failures. Evidence:
+  [MC-B3](docs-backend-evidence-maps-map-completion-MC-B3.md). Time: ~40 min.
+
+- MAP completion MC-B2 2026-10-27: LOCAL_DONE. Base `5db9765e` plus this
+  task. Append-only migration `000144` (first numbered `000140`; renumbered
+  because `main` took `000140` for admin sessions) adds `station_corrections` and
+  `station_correction_decisions` with the eight statuses, idempotency key,
+  one-open-per-field partial index, queue indexes and append-only audit
+  fields; `sqlc` regenerated the typed queries. `sqlc diff` empty and
+  `go build ./...` exit 0. Evidence:
+  [MC-B2](docs-backend-evidence-maps-map-completion-MC-B2.md). Time: ~25 min.
+
+- MAP completion MC-B1 2026-10-27: LOCAL_DONE. Base `f6abff83` plus this
+  task. B-BR-COR-01..08 written before code: one-field corrections on an
+  existing station, official/community separation, signed free-account proof,
+  20/day quota, one open per account+station+field, idempotency, field
+  validation, reviewed/auto-verified decisions with mandatory audit and the
+  eight-status lifecycle. Docs only; no runtime change. Evidence:
+  [MC-B1](docs-backend-evidence-maps-map-completion-MC-B1.md). Time: ~15 min.
+
+- MAP completion unblock 2026-10-27: SRC-ANP per-station facts
+  MAINTAINER_ADMITTED (D11; basis Lei 9.610 art. 7º § 2º and art. 8º V,
+  Decreto 8.777 art. 2º III; verbatim, attributed, no ANP file republication).
+  Universe D12 (automotive map, GLP off-by-default layer, TRR/aviation
+  NOT_APPLICABLE), API politeness D13, self-generated Brazil packages replace
+  the private fixture D14, EV/hybrid source assessment and MC-A8 added. Next:
+  MC-A2 and MC-C1 in parallel, MC-B1 on existing directory fields. Branch
+  `codex/map-completion`; no PR yet.
+
+- MAP completion MC-A1 2026-10-27: LOCAL_DONE / Track A BLOCKED_PENDING_LEGAL.
+  Official ANP universe recorded: 45,807 automotive-fuel resellers (45,807
+  unique CNPJ) and 57,127 GLP resellers (57,124 unique; 3 duplicate rows);
+  TRR/TRR-NI/aviation/GNV/marine have no open API or CSV and the CDP export is
+  CAPTCHA/manual. OpenAPI has only `/v1/combustivel` and `/v1/glp`; fuel carries
+  SRID 4674 coordinates, GLP does not. The ANP open-data pages are CC BY-ND 3.0
+  and the API has no separate terms, so the new derived dossier/pin artifact
+  is blocked pending owner/legal admission; the existing importer is
+  unchanged. Raw CSVs stay only on the VPS private root. Evidence:
+  [MC-A1](docs-backend-evidence-maps-map-completion-MC-A1.md). Time: ~25 min.
+
+- MAP completion MC-00 baseline 2026-10-27: LOCAL_DONE. Base `4882c230` plus
+  the task tree. The two route tests now accept the persistent host/compact
+  panel and pass on the POCO (`MapRouteInstrumentedTest` OK 7.3 s,
+  `NativeRouteScreenInstrumentedTest` OK 21.3 s via direct instrumentation with
+  the admitted fixture); `MAP_EV_PHASES.json` statuses were reconciled with
+  `MAP_BATCH_INVENTORY.md`. Gradle unit/lint/assemble `BUILD SUCCESSFUL in
+  3m 31s`; no product behavior change. Evidence:
+  [MC-00](docs-backend-evidence-maps-map-completion-MC-00.md). Time: ~20 min.
+
+- Admin suite batch integration 2026-10-27: INTEGRATION_PENDING. Branch
+  `codex/phase-adm-integration` consolidates the remaining open fronts into
+  one PR to `main` so the long integration suite runs once: A5a (#171),
+  B1/B2 (#170/#172) and C1/C2/C3 (#173/#174/#175). A1 (#164), plan (#161),
+  A2 (#166), A3 (#167) and A4 (#168) are already merged. Review fixes are in
+  each phase evidence. Two pre-existing CI flakes are fixed here: the
+  official-only portal export now publishes as of its lease (content no
+  longer depends on the wall-clock second) and MEX28 ranks a revision that
+  is a fraction of the price table (deterministic index plan). Remaining
+  blocked work: A5b/B3/C4 staging (staging lacks A1–A4; key stays with the
+  user). Open contract questions are listed in the batch report.
+
+- A5a staging script + local A4 run 2026-10-27: LOCAL_DONE /
+  INTEGRATION_PENDING. Branch `codex/adm-a5a-staging-script` from A4
+  (`f5004a77`), PR stacked on #168. `scripts/tests/test-admin-staging.sh`
+  (`set +x`, secrets only in env/memory/piped stdin, PASS-only output) run
+  green (exit 0, 16 steps) against the local A4 stack on disposable PostGIS
+  with a memory-only test key. [Evidence](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/backend/evidence/admin/A5A-STAGING-LOCAL.md).
+  PR #171 with `--base codex/adm-a4-staff-roles`. Next: B2; A5b runs on real
+  staging with B3.
+
+- B2 admin web contributors/roles/audit 2026-10-27: LOCAL_DONE /
+  INTEGRATION_PENDING. Branch `codex/adm-b2-admin-web-contributors` from B1,
+  PR stacked on #170 (which merges only after #164). Contributors view
+  (snapshot, claims approve/reject with override, direct link, hide/unhide),
+  roles section on account detail, audit view with filters. Tested revision:
+  branch head; admin-web gate green (21/21); local integration proven
+  against the fixed A4 backend on disposable PostGIS
+  (approve/link/hide/assign/revoke/audit/logout, screenshots included).
+  [Evidence](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/backend/evidence/admin/B2-ADMIN-WEB.md). PR #172 with
+  `--base codex/adm-b1-admin-web`. Next: B3 after user authorization
+  (serving + staging need infra decisions).
+
+
+- B1 admin web panel 2026-10-27: LOCAL_DONE / INTEGRATION_PENDING. Branch
+  `codex/adm-b1-admin-web` from `origin/main` `d4dcf716`. New `admin-web/`
+  package (TS 7.0.2, no framework/runtime dep): login + accounts pages,
+  landing tokens copied at build, CSRF in memory, unsafe-DOM scan, CSP
+  headers. Tested revision: branch head; `npm ci && typecheck && build &&
+  check && test` green (17/17); local integration login→search→grant→
+  revoke→logout proven against A4 backend on disposable PostGIS with
+  synthetic data and screenshots. [Evidence](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/backend/evidence/admin/B1-ADMIN-WEB.md).
+  PR #170 to `main`, merges only after #164. A1 reconciliation was published;
+  remote integration remains pending.
+
+
+- A4 staff roles and audit read 2026-10-27: LOCAL_DONE / INTEGRATION_PENDING.
+  Branch `codex/adm-a4-staff-roles` stacked on A3 PR #167 (base
+  `codex/adm-a3-contributors`; planning docs still in PR #161). STF-01…STF-06
+  and BUC-ADM-10/12 implemented with migration `000143`, code-frozen catalog,
+  assign/revoke routes, owner/public labels and `GET /v1/admin/audit`. Tested
+  revision: branch head before the evidence commit; `go test -race ./...`
+  133 ok / 0 fail, PostGIS staff/contributor/admin/entitlement/subscription/
+  cmd/api integration 20 ok, `make quick-verify` ok (153s), secret scan clean.
+  [Evidence](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/backend/evidence/admin/A4-STAFF-ROLES.md). PR #168 with
+  `--base codex/adm-a3-contributors`. Next: wait for review; A5 staging is
+  deferred until the user authorizes staging access.
+
+- A3 contributors 2026-10-27: LOCAL_DONE / INTEGRATION_PENDING. Branch
+  `codex/adm-a3-contributors` stacked on A2 PR #166 (base
+  `codex/adm-a2-granted-tiers`; planning docs still in PR #161). CTB-01…CTB-14
+  and BUC-ADM-05…09/11 implemented with migration `000142`, GitHub snapshot
+  client, claims/profile/user/admin routes, public CORS list and erasure
+  trigger. Tested revision: branch head before the evidence commit;
+  `go test -race ./...` 131 ok / 0 fail, PostGIS contributor/admin/
+  entitlement/subscription/cmd/api integration 17 ok, `make quick-verify` ok
+  (41s), secret scan clean. [Evidence](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/backend/evidence/admin/A3-CONTRIBUTORS.md).
+  PR #167 with `--base codex/adm-a2-granted-tiers`. Next: wait for review; do
+  not start A4.
+
+- A2 granted tiers and capability projection 2026-10-27: LOCAL_DONE /
+  INTEGRATION_PENDING. Branch `codex/adm-a2-granted-tiers` stacked on A1 PR
+  #164 (base `codex/adm-a1-admin-auth`; planning docs still in PR #161).
+  ENT-01…ENT-12 and BUC-ADM-02/03/04 implemented with migration `000141`,
+  tier catalog/golden JSON, admin grant endpoints, erasure trigger and
+  payments-unconfigured capability proof. Tested revision: branch head
+  before the evidence commit; `go test -race ./...` 128 ok / 0 fail,
+  PostGIS admin+entitlement+subscription+cmd/api integration ok,
+  `make quick-verify` ok (43s), secret scan clean.
+  [Evidence](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/backend/evidence/admin/A2-GRANTED-TIERS.md). PR #166 with
+  `--base codex/adm-a1-admin-auth`. Next: wait for review; do not start A3.
+
+- C1 app public contributors list 2026-10-27: LOCAL_DONE /
+  INTEGRATION_PENDING. Branch `codex/adm-c1-app-contributors` from
+  `origin/main` `d4dcf716`. Anonymous cursor-paged list: domain model,
+  OkHttp client, mapper, use case, ViewModel states, ContributorsScreen,
+  Premium-accent entry as last Profile item + route. Tested revision:
+  branch head; domain 781 / data 629 / application 484 / app 561 unit
+  tests, 0 failures; lint/assemble/androidTest-compile green;
+  instrumented tests compile but need a device/CI run (attached device
+  refuses installs). [Evidence](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/backend/evidence/admin/C1-APP-CONTRIBUTORS.md).
+  PR #173 to `main`. Next: C2 landing page, then C3 self-service.
+
+
+- A1 admin key authentication, sessions and audit 2026-10-27: LOCAL_DONE /
+  INTEGRATION_PENDING. Branch `codex/adm-a1-admin-auth` from `origin/main`
+  `44b7b915`; stacked on planning PR #161 (contract/ADR/plan not yet on
+  `main`). ADM-01…ADM-12 implemented with S1–S20 tests, migration `000140`,
+  config/ops keygen and OpenAPI routes. Tested revision: branch head before
+  the evidence commit; `go test -race ./...` 127 ok / 0 fail, PostGIS
+  admin+cmd/api integration ok, `make quick-verify` ok (54s), secret scan
+  clean. [Evidence](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/backend/evidence/admin/A1-ADMIN-AUTH.md). PR #164 to
+  `main`. Next: A2 from this head (stacked because PR #164 is unmerged).
+
+- CD-04 staging k3s executor 2026-10-27: LOCAL_DONE / INTEGRATION_PENDING.
+  R2 captured the live `abastevo-temp` objects into `infra/k8s/staging/` with
+  placeholders; the rendered namespace passed `kubectl diff` with exit 0 after
+  ignoring only server-managed metadata. R7 ships the landing layer in the
+  signed OCI artifact. R8 adds namespace-scoped RBAC and a no-token-print
+  kubeconfig helper, not applied. Apply mode adds the schema gate, verified
+  backup, migration Job, one shared image rollout, smoke, landing symlink,
+  `current.json` last, undo/failure receipts and a quota-gated surge default
+  off. Review fixes add the `baseline` subcommand, require `current.json` for
+  apply (no live-annotation gate), write the `schema-floor` annotation, add
+  `migrate -check`, and pass the R5 two-dispatcher overlap integration test.
+  157 harness cases, Quick, shellcheck and actionlint PASS. Part B applied the
+  RBAC, generated the mode-600 kubeconfig, installed the agent/env under the
+  authorized host paths, staged the unit/drop-in, and ran the baseline with
+  SHA `d4dcf716` (DB/floor `000139`, running `stg-7c7d776f` images) plus a
+  plan-only receipt. No apply or timer. Persistent `/etc/systemd/system`
+  install, service-user ownership and the two-merge staging acceptance remain
+  OWED; no production action.
+  [CD-04 evidence](docs-backend-evidence-cd-CD-04.md).
+
+- CD-03 schema compatibility window 2026-10-27: LOCAL_DONE / INTEGRATION_PENDING.
+  Phase 3 prerequisite: embedded `schema_min_supported` (`000132`),
+  `migrate.Check` accepts a newer additive schema while rejecting missing,
+  modified and older-than-floor ledgers; the release manifest publishes and
+  validates the floor, and the Phase 2 agent carries it in receipts. Unit and
+  PostGIS integration tests, 36 agent tests and Quick PASS. The rollout
+  executor remains OWED because staging is Compose while Phase 3 assumes k8s,
+  and the landing archive still needs an anonymous distribution path. No VPS,
+  k8s, nginx or production action.
+  [CD-03 evidence](docs-backend-evidence-cd-CD-03.md).
+
+- DRV-00..25 driver suite 2026-10-27: PR #152 integration into `dev`, local
+  slices only and `ANPFUEL_DRIVER_ENABLED` off by default. The open work that
+  closes DRV-18..25 is listed in
+  [DRIVER_SUITE_EXECUTION_PLAN section 10](docs-planning-DRIVER_SUITE_EXECUTION_PLAN.md#10-remaining-work-after-the-pr-152-integration-2026-10-27).
+  Owner decisions D1-D3 come first. DRV-26..35 are not started.
+
+- DRV-18/21 continuation: IN_PROGRESS / partial, on `driver-suite/drv-00-02`.
+  [Evidence](docs-backend-evidence-driver-suite-DRV-18-recovery-continuation.md).
+  After shift/GPS pause/end/recovery integration, focused JVM tests, APKs,
+  app lint and mobile static guard passed; combined synthetic screen/Room and
+  GPS instrumentation passed 8/8 on owned API35 6 GiB. Earlier failed and
+  crashed attempts remain recorded. The local 60 s/1 s checkpoint values come
+  from test vectors, not an admitted operational policy. Session/logout and
+  Room commit races, GPS account/permission changes without callback, quality,
+  field/battery, lifecycle, accessibility and complete workday remain open.
+  Last recorded global domain coverage was 81.81% versus the required 90%;
+  it was not remeasured. No DRV-18/21 acceptance or batch integration claim.
+
+- DRV-22..25 2026-10-26: IN_PROGRESS / local slice, parent 3fd99ee9,
+  behavior 757eb61f. [Evidence](docs-backend-evidence-driver-suite-DRV-22-25.md).
+  Room schema 32 adds reconciliation, goals and maintenance; work screen adds
+  basis/odometer/GPS/paid km reconciliation, local result/per-km, daily/weekly
+  goals and km/day maintenance plans with service advance. JVM calculations,
+  Room 31→32 migration on API35, app/data compile and static guards PASS.
+  Break-even, cost-window coverage, reserve/vehicle reset, Compose/accessibility
+  and field GPS/battery proof remain open; no five-phase acceptance.
+
+- DRV-21 2026-10-26: IN_PROGRESS / explicit FGS slice, behavior 313e5c63.
+  [Evidence](docs-backend-evidence-driver-suite-DRV-18-22.md). Added
+  DriverGpsService (visible notification, GPS provider/2 s, explicit start/stop,
+  START_NOT_STICKY, local distance row) and updated the static location guard to
+  allow only this service. Runtime permission UX, process-death/battery/
+  coexistence and Play policy proof remain open. No field/device acceptance.
+
+- DRV-18..22 2026-10-26: IN_PROGRESS (local slice only), parent c78b0f89,
+  behavior 3517820b, merge c4266814. [Evidence](docs-backend-evidence-driver-suite-DRV-18-22.md).
+  Added Room schema 31 (shift odometers, payouts, cost settings, GPS table) and
+  a local work screen for manual shift start/pause/resume/end/recovery,
+  earnings/payout entry, cost settings and a basic summary. Room 30→31
+  instrumentation, JVM migration/parsing, app/data compile and static guards
+  PASS. DRV-21 GPS/FGS and DRV-22 reconciliation are NOT implemented; behavior
+  UI tests for 18–20 remain open. Published to PR #152 for incremental review,
+  not as five-phase acceptance.
+
+- DRV-17 2026-10-26: LOCAL_DONE / INTEGRATION_PENDING, parent a6c2837d,
+  behavior 24c85e5a. [Evidence](docs-backend-evidence-driver-suite-DRV-17.md).
+  Hub quick refuel/charge routes into the real exact ledger forms, separate
+  charge fees field, fees/energy/total/SOC/tariff persistence, pt-BR and
+  double-tap/restart coverage, full-partial-full/GNV/mixed/PHEV unknown
+  regression. JVM ledger/domain/routes and full app unit/compile PASS; owned
+  API35 10/10 instrumentation PASS; static guards PASS. No new sync/GPS/shift;
+  no push/PR/merge.
+
+- DRV-16 2026-10-26: LOCAL_DONE / INTEGRATION_PENDING, parent efdcce26,
+  behavior d1db75ab. [Evidence](docs-backend-evidence-driver-suite-DRV-16.md).
+  Real driver hub route from Perfil/Veículos, VERIFIED/OFFLINE/LAPSED/
+  UNAVAILABLE/SIGNED_OUT states, retained vehicle/ledger/export actions,
+  actionable first-use/error states and four-tab navigation regression. JVM
+  route/state tests, app unit/compile PASS; owned API35 emulator 10/10
+  instrumentation PASS; static guards PASS. Shift form intentionally deferred
+  to DRV-18; no push/PR/merge.
+
+- DRV-15 2026-10-26: LOCAL_DONE / INTEGRATION_PENDING, parent 27a0fc95,
+  behavior 24aa536a. [Evidence](docs-backend-evidence-driver-suite-DRV-15.md).
+  Explicit per-dataset cloud consent (migration 000138), four driver datasets,
+  strict derived-payload validation, two-device pull/snapshot/restore,
+  conflict/replay, foreign refusal and erasure epoch/old-snapshot purge. Full
+  cloudsync/driver tests under -race, backend unit, vet/staticcheck/sqlc PASS.
+  No Android client/UI or driver_shifts registration; no push/PR/merge in this
+  checkpoint.
+
+- DRV-14 2026-10-26: LOCAL_DONE / INTEGRATION_PENDING, parent b5957f53,
+  behavior 72f8bd46. [Evidence](docs-backend-evidence-driver-suite-DRV-14.md).
+  PENDING/SYNCED/CONFLICT outbox, 29→30 lease migration, owner/guest-isolated
+  claims, expired-lease reuse, bounded backoff/retry-limit and exact shared
+  Go→Kotlin receipt/error fixtures. Android API35 7/7 instrumentation, Go
+  fixture test, JVM data tests, app compile and mobile static guards PASS.
+  Disk-full test not executed (explicit gap). No live dispatcher/cloud/UI.
+  No push/PR/merge in this checkpoint.
+
+- DRV-13 2026-10-26: LOCAL_DONE / INTEGRATION_PENDING, parent 6d665c3b,
+  behavior 062a4030. [Evidence](docs-backend-evidence-driver-suite-DRV-13.md).
+  Room schema 29 with owner/origin-scoped shift/gap, earning/revision, distance,
+  local command and draft tables; transactional writes, append-only 28→29
+  migration, owner A/B/guest isolation and exact integer-unit restart. Real
+  emulator API35: 4/4 instrumentation PASS; JVM migration/repair tests, full
+  data unit tests, app compile and mobile static guards PASS. No UI/GPS/sync/
+  cloud; DRV-14 next. No push/PR/merge.
+
+- DRV-11 2026-10-26: LOCAL_DONE / INTEGRATION_PENDING, parent 568ae322,
+  behavior 470e1d26. [Evidence](docs-backend-evidence-driver-suite-DRV-11.md).
+  Revisioned DAY/WEEK/MONTH/CUSTOM projections, exact cost/distance coverage,
+  stale report refusal, private snapshots, signed HTTP earnings/report routes,
+  owner cursors, no-store, feature flag and bounded worker cleanup (migration
+  000137). Real PostGIS/HTTP/worker/application/domain checks PASS under -race;
+  full backend unit, vet, staticcheck, sqlc, OpenAPI lint and golden vectors
+  PASS. No mobile/provider/staging acceptance. No push/PR/merge.
+
+- DRV-12 2026-10-26: LOCAL_DONE / INTEGRATION_PENDING, parent 470e1d26,
+  behavior 69bdb374. [Evidence](docs-backend-evidence-driver-suite-DRV-12.md).
+  Real signed HTTP chain: earning save/replay/erase, shift start, cost save,
+  report build/get, correction/stale, foreign-owner denial; snapshot restart,
+  soft erasure and expiry cleanup. 51 top-level PASS under -race, full backend
+  unit/build/vet/staticcheck/sqlc/gofmt/OpenAPI PASS. Command HTTP is limited
+  to earning/shift/cost and erasure; no provider/staging/mobile claim.
+
+- DRV-10 2026-10-26: LOCAL_DONE / INTEGRATION_PENDING, parent fd176a8a
+  behavior 0c98c0b4. [Evidence](docs-backend-evidence-driver-suite-DRV-10.md).
+  Signed command service, transactional professional capability hook, versioned
+  summary/detail and payout/earnings decisions, and retained reads after lapse
+  were added by migration 000136 after 000135. Real disposable PostGIS: 24
+  adapter tests plus 19 driver domain and one application test group PASS under
+  -race, including concurrent duplicate saves, cancellation after writes and
+  stale epochs. No HTTP/identity wiring/cloud/mobile admission; DRV-11 next.
+  No push/PR/merge here.
+
+- DRV-09 2026-10-26: LOCAL_DONE / INTEGRATION_PENDING, parent babf66a7,
+  behavior 9241b869. [Evidence](docs-backend-evidence-driver-suite-DRV-09.md).
+  Versioned private cost profiles/items and maintenance schedules, exact
+  transaction-bound ledger links, zero-versus-unknown values, odometer segment/
+  reset context, owner epochs and record tombstones were added by migration
+  000135 after 000134. Real disposable PostGIS: 21 adapter tests plus 19 driver
+  domain tests PASS under -race, including concurrent ledger fencing and soft
+  erasure. Full backend unit, vet, staticcheck, sqlc and formatting PASS. No
+  HTTP/Premium/cloud/GPS/mobile admission; DRV-10 next. No push/PR/merge here.
+
+- DRV-08 2026-10-26: LOCAL_DONE / INTEGRATION_PENDING, parent 84dfd74d,
+  behavior 4026df2a. [Evidence](docs-backend-evidence-driver-suite-DRV-08.md).
+  Durable private shifts, monotonic recovery gaps, version-fenced receipts,
+  aggregate distance observations and owner/vehicle scoping were added by
+  migration 000134 after 000133. Real disposable PostGIS: 16 adapter tests plus
+  17 driver domain tests PASS under -race, including two-device start, replay,
+  stale pause, rollback, overlap and soft-erasure cases. Full backend unit,
+  vet, staticcheck, sqlc and formatting checks PASS. No HTTP/Premium/cloud/GPS/
+  mobile admission; DRV-09 next. No push/PR/merge in this commit.
+
+- DRV-03–07 batch: LOCAL_DONE / INTEGRATION_PENDING, isolated driver PR #152
+  (`driver-suite/drv-00-02` → `dev`, base `507d915e`). Exact money, shifts,
+  distance quality, cost allocation and private earnings storage are delivered;
+  [batch evidence](docs-backend-evidence-driver-suite-DRV-03-07_ACCEPTANCE.md) records
+  real PostGIS/Android proofs and the inherited global coverage blocker.
+  API26 found an unavailable BigInteger method; checked compatible conversion
+  now passes the same two runtime tests. No threshold waiver or aggregate PASS.
+  Final publication/check receipt belongs to PR metadata; no merge/deploy/wiki.
+  Stop at DRV-07; DRV-08 onward require another request. Other fronts preserved.
+
+- DRV-07 LOCAL_DONE / INTEGRATION_PENDING at `7d830547`: private earnings, source identity and revision persistence. [Evidence](docs-backend-evidence-driver-suite-DRV-07.md). Immediate risk tests PASS; isolated driver PR #152. Next DRV-08 (not authorized); no main/dev push or merge.
+
+- DRV-06 LOCAL_DONE / INTEGRATION_PENDING at `d21e5a34`: vehicle cost profiles and exact allocation. [Evidence](docs-backend-evidence-driver-suite-DRV-06.md). Immediate risk tests PASS; isolated driver PR #152. Next DRV-07; no main/dev push or merge.
+
+- DRV-05 LOCAL_DONE / INTEGRATION_PENDING at `fadfca59`: distance sources, partitions and gps quality. [Evidence](docs-backend-evidence-driver-suite-DRV-05.md). Immediate risk tests PASS; isolated driver PR #152. Next DRV-06; no main/dev push or merge.
+
+- DRV-04 LOCAL_DONE / INTEGRATION_PENDING at `6a66f414`: shifts, clock recovery and multiapp time. [Evidence](docs-backend-evidence-driver-suite-DRV-04.md). Immediate risk tests PASS; isolated driver PR #152. Next DRV-05; no main/dev push or merge.
+
+- DRV-03 LOCAL_DONE / INTEGRATION_PENDING at `97b42c60`: exact earned/cash/recorded/modeled rules, twelve shared production vectors, Go/Kotlin negative and weighted-money tests PASS. [Evidence](docs-backend-evidence-driver-suite-DRV-03.md). Isolated driver PR #152; next DRV-04; no main/dev push or merge.
+
+- DRV-02 completion review 2026-10-26: LOCAL_DONE / INTEGRATION_PENDING at
+  behavior `29f6c4fe`, manual oracle `566c3516`. [Evidence](docs-backend-evidence-driver-suite-DRV-02.md).
+  Preserved owner-reviewed legacy repair; fixed post-read owner/login/consent
+  races, revision drift, gap/reset transport and malformed proof coercion.
+  Final application 479 + affected data 25/app 30 tests, build/lint PASS;
+  actual Room 8/8, Compose 5/5 on own API35/16KB emulator, then shut down.
+  Added 15 manual gain/time reference rows executed in Go/Kotlin; runtime
+  earnings/shifts remain future work. Original financial goldens unchanged.
+  Foundation gate PASS locally; DRV-03–35 PLANNED. Isolated maintained dev;
+  other branches/checkouts preserved, no push/PR/merge/wiki/deploy.
+
+- DRV-02 2026-10-26: LOCAL_DONE / INTEGRATION_PENDING, parent d4223b5c.
+  [Evidence](docs-backend-evidence-driver-suite-DRV-02.md): legacy odometer units
+  are UNVERIFIED until an owner-reviewed, CAS-fenced, receipt-backed choice;
+  derived consumption/cost/km blocked meanwhile, purchases kept; local envelope
+  never sent. Real Room 6/6 and Compose 5/5 on owned emulator-5568; Go+Kotlin
+  unit oracle (19 rows) and unchanged financial-v1 PASS; final Gradle matrix PASS.
+  **DRIVER_FOUNDATION_GATE: PASS locally** (DRV-00/01/02), not production or
+  full-suite acceptance. DRV-03–35 not started.
+
+- DRV-01 2026-10-26: LOCAL_DONE / INTEGRATION_PENDING, parent e9f1ce25.
+  [Evidence](docs-backend-evidence-driver-suite-DRV-01.md): real form RED→GREEN,
+  exact km/metres with localized edit, BRL/km from rational centavos and
+  overflow refusal. 18 focused tests, app debug build and final label/lint PASS.
+  No schema/backend/provider/device change. Next DRV-02 legacy owner review;
+  other primary/MAP branches preserved, no delivery/deploy authorized here.
+
+- DRV-00 2026-10-26: LOCAL_DONE / INTEGRATION_PENDING in isolated planning
+  clone, parent42250934/runtime f1e1d0db. [Evidence](docs-backend-evidence-driver-suite-DRV-00.md)
+  freezes Premium, exact km/money, legacy review and manual/GPS/owner boundaries,
+  five driver scenarios and existing schema/limits. Remote main eee1b33f and
+  dev f1e1d0db verified; foreign primary/MAP edits preserved. Next DRV-01 RED
+  and actual existing-entry fixes; no DRV-03+, push/PR/merge/device/VPS.
+
+- Driver suite planning 2026-10-26: PLANNED / IMPLEMENTATION_NOT_STARTED.
+  Owner confirmed professional Premium. [DRV-00–35](docs-planning-DRIVER_SUITE_EXECUTION_PLAN.md)
+  defines 36 phases/108 tasks for existing financial-unit repair plus real
+  private shifts/earnings/distance/cost/report mobile journeys. [Contract](docs-product-DRIVER_SUITE_CONTRACT.md)
+  explicitly amends named prior exclusions without changing financial-v1,
+  free/public behavior or raw-GPS cloud exclusions. [Planning validation](docs-planning-DRIVER_SUITE_PLAN_VALIDATION.md)
+  checks identifiers, dependencies, links and 20 synthetic worked vectors only.
+  Isolated planning source f1e1d0db; foreign-dirty primary/MAP checkouts preserved.
+  No runtime/device/provider/VPS/push/PR/merge/wiki/production change.
+  Next, only on implementation request: DRV-00 → DRV-01 → DRV-02.
+
+
+- MAP national stations 2026-10-27: APPLIED on staging / INTEGRATION_PENDING.
+  Branch `codex/map-national-staging` (merge `b1b85f94`) merges the six dev map-UI
+  commits (persistent host, compact controls, grouped filters, shared fuel
+  selector, action cards, panel collapse) with the national pin tiers:
+  40,388/45,688 pins (88.4%); 5,300 L5 stations stay list-only. Staging smoke:
+  `health/ready` 200; Manaus 15 km nearby 100 items (99 `anp-reported`,
+  1 `address-point`); nearby p50/p95 São Paulo 15 km 15.6/19.2 ms, Curitiba
+  9.1/12.5 ms, Sorriso 4.6/8.0 ms, Manaus 9.1/11.2 ms. Device POCO 2311DRK48G:
+  new UI and pins verified in Curitiba, Sorriso, São Paulo and Manaus;
+  bottom-sheet quality labels captured in Curitiba (`anp-reported`) and
+  Sorriso (`address-point`). Base tiles render only for the admitted Paraná fixture
+  because `mapDistBaseUrl`, `mapDistRegion` and `mapDistKeys` are empty in every
+  built variant (BLOCKED_CONFIG); the three requested cities keep pins over a
+  blank base. Merged-head device run (`ed4f685f`): `MapScreenInstrumentedTest`
+  13/13, saved places 3/3, all `maps:engine` host/overlay classes and
+  `MapDownloadWorkerTest` 7/7 (stale pre-MAP-24 `CONNECTED` assertion fixed)
+  pass. `MapRouteInstrumentedTest` and `NativeRouteScreenInstrumentedTest` fail
+  identically on pure `origin/dev` `6f8b82b5` (persistent-host and compact-panel
+  UI; open for that work); bottom-tab/home/training-consent rows are
+  pre-existing. Separate P38 matrix on the PR #157 tree (not this merge): app
+  87/120, data 112/117, engine 9/10; BLOCKED_MEDIA and missing admitted
+  regional fixture remain. No
+  backend change, so no redeploy. Receipt with screenshots:
+  [MAP_NATIONAL_FINAL_RECEIPT](docs-planning-MAP_NATIONAL_FINAL_RECEIPT.md#device-validation).
+  Delivery: [PR #162](https://github.com/AlexandreZanata/Abastevo/pull/162)
+  (`codex/map-national-staging` -> `dev`); no merge, auto-merge or CI polling.
+
+- MAP national stations Phase 4 static overlay 2026-10-26: SERVED on staging /
+  INTEGRATION_PENDING. New `mapoverlay` builds a release-addressed per-UF JSON
+  overlay from the active generation and the latest official week. Release
+  `phase3-coverage-sample-20261026-5e8d5a74`: 565 assertions, 19 UFs, 102 with
+  prices (week 2026-10-18..2026-10-24); manifest SHA-256 `1856ce2c...`. The
+  staging web tier serves `/dados/mapa/*` with immutable caching; the edge
+  returned 200 for `current/manifest.json` and `current/PR.json`. The generator
+  is read-only against PostgreSQL; no production change. The first web rollout
+  hit the namespace CPU quota; deleting the temporary overlay pod freed it and
+  the rollout completed. Receipt:
+  [MAP_NATIONAL_STATIC_OVERLAY_RECEIPT](docs-planning-MAP_NATIONAL_STATIC_OVERLAY_RECEIPT.md);
+  operator guide: [map-static-overlay](docs-operator-map-static-overlay.md). B3
+  (D2), D1 and A1.a remain blocked.
+
+- MAP national stations Phase 3 A3 staging apply 2026-10-26: APPLIED on staging
+  only / B3 BLOCKED by D2. Namespace `abastevo-temp` on `sorrimobi-vps`; no
+  production change. `station-review` applied 361 L1 reviews, 0 failed
+  (reviewed revisions 0 -> 361). `map-load` published generation
+  `02ea6e7d-19ce-4942-a369-1aa7efdd03dd` ACTIVE, source revision
+  `phase3-coverage-sample-20261026`, 565 assertions (generations 0 -> 1). API
+  smoke exposed the active generation; the endpoint accepts ANP/COMMUNITY only,
+  so OSM assertions are stored but not served by this price endpoint. L3 1,574
+  (D1) and L4 186 (D2) were not applied; A1.a remains blocked by 429. Evidence:
+  `work/phase3-apply-*` and receipt hash `c580a8a3...`; see
+  [MAP_NATIONAL_APPLY_RECEIPT](docs-planning-MAP_NATIONAL_APPLY_RECEIPT.md). Temporary apply
+  pod deleted; rollback not needed.
+
+- MAP national stations Phase 3 coverage/apply prep 2026-10-26: LOCAL_DONE /
+  INTEGRATION_PENDING. New `prepare_national_coverage` reconciles A2/B2 into
+  one final tier per station, writes per-UF coverage, merges L2 assertions and
+  builds a `map-load` prepared envelope; `station-review`/`map-load` commands
+  are emitted with `<STAGING_DSN>` placeholders. Sample: 45,688 stations, 926
+  published (2.03%), 1,760 candidates, 43,002 no point; 361 reviews and 565 map
+  assertions ready; envelope validated by Go `mapcontract`. L3 1,574 (D1) and
+  L4 186 (D2) remain blocked; A1.a remains blocked by 429. No DB/deploy/app
+  change. At coverage closure no DB write had been made; the staging apply is
+  recorded above. Apply gate documented in
+  [MAP_NATIONAL_APPLY_GATE](docs-planning-MAP_NATIONAL_APPLY_GATE.md).
+
+- MAP national stations Phase 2 B2 2026-10-26: LOCAL_DONE / INTEGRATION_PENDING.
+  New `prepare_open_geocode` (`open_geocode.rs` + bin) consumes A2 L5 decisions,
+  registry, OSM, CNEFE and RFB address extracts. It tries OSM CNPJ/address L2,
+  exact CNEFE establishment L4 (publish false while D2 is open) and L5 with
+  reasons; RFB overrides a stale registry address only for the same CNPJ. No
+  centroid, nearest-street or street-only match. Bounds: 5M CNEFE points, 500k
+  RFB rows, 200k decisions, 10k map assertions, 100 m ambiguity radius. Local
+  validation: `check-rust-fast.sh` PASS, 11 B2 tests PASS, real pilot
+  (Londrina/PR, Cuiaba/MT, Ribeirao Preto/SP) with 985,846 CNEFE points and 424
+  RFB addresses produced 186 L4 candidates and 43,002 L5 in 10.12 s / 679,240
+  KiB; 396/424 addresses came from RFB; deterministic reruns. No DB/deploy/app
+  change. At B2 closure B3/Phase 3 had not started; coverage/apply prep is
+  recorded above.
+
+- MAP national stations Phase 2 A2 2026-10-26: LOCAL_DONE / INTEGRATION_PENDING.
+  Branch `codex/map-national-stations-plan`; new `prepare_national_matches`
+  (`national_match.rs` + bin) joins ANP API pages, OSM references and prepared
+  registry assertions with grid/CNPJ/address indexes, emits L1 reviews for
+  `station-review`, L2 `osm-mapped` map assertions, L3/L5 decisions and
+  deterministic outputs. `station-review` accepts the new
+  `ANP_REGISTRY_API+OSM_CNPJ` method. Source and worker limits are documented in
+  [MAP_NATIONAL_SOURCE_LIMITS](docs-planning-MAP_NATIONAL_SOURCE_LIMITS.md). Local validation:
+  `check-rust-fast.sh` PASS, full Rust crate tests PASS, Go
+  `./cmd/station-review` PASS, 1M-point release test PASS (2.98-8.72 s under load, 594 MiB), and
+  the Phase 1 VPS sample produced 361 L1 reviews / 565 L2 map assertions /
+  1,574 L3 / 43,188 L5 in 1.48 s / 142,648 KiB with byte-identical reruns.
+  No DB/deploy/app change. At A2 closure B2 and Phase 3 had not started; B2 is
+  recorded above.
+
+- MAP national stations Phase 1 2026-10-26: PARTIAL / A1.a BLOCKED.
+  Branch `codex/map-national-stations-plan`; private VPS root
+  `/opt/abastevo-temp/map-national-20261026` (mode 700); no data in Git and no
+  DB/deploy/app change. A1.b/A1.c/A1.d/B1 done: registry 45,808 rows (45,688
+  accepted), OSM 2026-10-25 PBF 2,098,807,156 B, `prepare_osm` 7m14s /
+  875,904 KiB RSS / 363,382,865 elements / 28,565 fuel POIs / 5 valid CNPJ
+  (46 raw tags), reviews Curitiba 68/280, Sorriso 1/24, Sao Paulo 290/1,235,
+  CNEFE PR/MT/SP 31,061,064 rows, RFB 73,809,386 rows, Overture 2026-10-21.0
+  62,091 fuel places. A1.a stopped on repeated HTTP 429 for AC/MANCIO LIMA
+  after 12 municipalities (1,958 rows / 1,935 valid points); no 401/403, no
+  credential request, no retry after STOP. Evidence in
+  `inputs/SOURCES.md` and `inputs/phase1-report.md`. Phase 2 had not started at
+  this closure; A2 is recorded above and B2 remains pending.
+
+- LH10 learning UI 2026-10-26: STAGING_DONE / INTEGRATION_PENDING.
+  Isolated `codex/learning-pages-ui` from the website staging candidate
+  `9e6da1ae` (PR #155); maintained dev has the independent map PR #154.
+  Guias/Como usar and 19 detail routes share the existing home header/footer
+  and neutral card UI. Typecheck/build/check and 68/68 landing tests PASS;
+  desktop/375 px browser review and native mobile menu PASS.
+  [Evidence](docs-release-evidence-learning-ui-20261026.md).
+  Published `releases/lh10-3981322e-71f98ae2` to `teste.abastevo.com.br`:
+  21 HTML + new CSS verified by HTTPS hashes, noindex/CSP; 135 existing
+  files unchanged, old release retained, live hubs/footer visually checked.
+  Existing website PR #155 carries this UI; exact-head checks/review remain
+  pending. No map PR merge, API rollout or apex deployment.
+
+- Staging landing + portal search + ingestion 2026-10-26: STAGING_DONE /
+  INTEGRATION_PENDING on `codex/vps-staging-landing-perf` from `main`
+  4eeccfbf, PR to main. Owner-authorized `teste.abastevo.com.br` scope,
+  namespace `abastevo-temp` only, noindex. Landing + same-origin portal search
+  live; Rust registry refresh and ANP weekly import (B-BR-002a float-noise,
+  owner-approved) running; eleven measured gaps fixed with tests (ingest load
+  wait, landing chrome, budgets, CPF minimization, verify 4.6x, promote 3.9x,
+  web tier OOM, list keyset). Load @300 req/s: 0 errors, p95 10 ms.
+  [Evidence](docs-backend-evidence-STAGING_LANDING_PORTAL_2026-10-26.md).
+  Next: review/merge; Directory CPF-name projection as its own task.
+
+- P38-T02 end acceptance 2026-10-26: PARTIAL / BLOCKED_DEVICE on
+  `codex/p38-acceptance-20261026` from `origin/dev` `6f8b82b5`. Backend unit
+  regression PASS; Android unit/lint/assemble PASS; two test-only defects fixed
+  (missing `Routes.MAP` in the nav harness and an ambiguous `Community` matcher)
+  and compile PASS. API 35 16k device run reached 21/45 tests with 5 retained
+  failures (two private-corpus photo tests, the two fixed nav cases, one fixed
+  home matcher) before the emulator system died; API 26 x86_64 is ABI-
+  incompatible (app native code is ARM-only), the ARMv7 AVD is unsupported by
+  QEMU2 and the physical POCO is not connected. Manual/provider/media/TLS and
+  P25–P33 rows remain OWED. Evidence:
+  [p38-t02-acceptance-20261026](docs-mobile-p38-t02-acceptance-20261026.md).
+  No release/acceptance claim.
+
+- Map panel-collapse follow-up 2026-10-26: LOCAL_DONE / INTEGRATION_PENDING from
+  dev `e64b655f`, existing PR #154. A visible 48 dp chevron hides/reopens the action
+  container; attribution remains visible and saved-state restoration retains the
+  local choice. Existing overlay measurement updates recenter inset in both states.
+  APKs/lint (zero errors), API30 native 13/13 (including restore, callback, geometry
+  and 200% font), reviewed captures, diff/secret checks PASS. New hide/show labels
+  cover eight locales. [Evidence/previews](docs-backend-evidence-maps-MAP-UI-REFINEMENT-20261026.md#follow-up-minimal-action-panel-collapse-control).
+  Original occupied checkout/emulator preserved; no new physical/16 KB, deployment
+  or release acceptance. Next: normal dev push/update of #154; leave PR open for
+  current-head CI/review without merge.
+
+- Map action-panel follow-up 2026-10-26: LOCAL_DONE / INTEGRATION_PENDING from
+  dev `c04e8ac4`, existing PR #154. OpenStreetMap attribution is a separate map
+  overlay above/right of the action panel. Filters/Search/Download/Saved reuse
+  shared action cards in an adaptive grid; measured overlay height and reserved
+  clearance keep recenter accessible. Updated skeleton; existing callbacks kept.
+  APKs/lint (zero errors), full API30 UI 12/12, light/dark/200% captures,
+  diff and secret checks PASS. [Evidence/previews](docs-backend-evidence-maps-MAP-UI-REFINEMENT-20261026.md#follow-up-map-attribution-and-standard-action-cards).
+  Original occupied checkout and emulator preserved; no new physical/16 KB or
+  staging/release acceptance. Next: normal dev push/update of #154; current-head
+  CI/review pending, leave PR open without merge.
+
+- Map city/fuel follow-up 2026-10-26: LOCAL_DONE / INTEGRATION_PENDING from
+  remote dev `cb111741`, existing PR #154. City aligns to the header start and
+  truncates visually with ellipsis; the fuel field reuses the shared vehicle
+  selector/modal instead of adjacent chips, retaining Apply/Cancel drafts.
+  Debug app/test APKs, lint (zero errors), diff/secret review and API30 native
+  10/10 PASS, including actual city text-layout assertions and eight choices at
+  200% font. Physical phone disconnected; API35 16 KB emulator attempts crashed
+  and are not accepted. [Evidence](docs-backend-evidence-maps-MAP-UI-REFINEMENT-20261026.md#follow-up-left-aligned-city-and-shared-fuel-selector).
+  Original occupied checkout/dev preserved. Next: normal push/update of #154;
+  current-head CI/review pending, no merge or staging change.
+
+- Map UI refinement 2026-10-26: LOCAL_DONE / INTEGRATION_PENDING from remote
+  dev parent `6a689e58`; delivery target [PR #154](https://github.com/AlexandreZanata/Abastevo/pull/154),
+  `dev` -> `main`. Compact expandable map controls; grouped filter sheet with all
+  fuel icons and pinned Apply/Cancel; actual state/municipality location search
+  preserves filter drafts. App JVM 92/92, engine 37/37 (cached), final APKs,
+  phone 9/9 (including dark/200% font), lint (zero errors), diff and secret review
+  PASS. [Evidence/screenshots/tested fingerprints](docs-backend-evidence-maps-MAP-UI-REFINEMENT-20261026.md).
+  Final debug APK installed without clearing data. Original occupied checkout/dev
+  preserved; no staging change or merge. New-head CI remains pending publication;
+  next: normal push/update of PR #154, leave open for current-head CI/review.
+
+- Map UI isolation 2026-10-26: LOCAL_DONE / INTEGRATION_PENDING on
+  `codex/map-ui` (parent `fe6ca851`). Native map moved to the shell and kept
+  alive across tabs; no engine/surface reinit on return; tab transitions are
+  instant (no crossfade ghost); full-size map with overlay controls; skeleton
+  gates on the first rendered native frame; FlowRow filters and stable 48 dp
+  action bar; map screen instrumented tests 5/5, targeted unit/engine tests and
+  lint PASS. Installed locally on the authorized phone; not pushed/merged.
+  [Evidence](docs-backend-evidence-maps-MAP-UI-ISOLATION-20261026.md).
+  Staging `nearby` empty/data update remains separate.
+
+- C3 app contributor self-service 2026-10-27: LOCAL_DONE /
+  INTEGRATION_PENDING. Branch `codex/adm-c3-app-contributor-self` stacked
+  on C2. Signed-in claim flow (login → one-time code + copy + gist
+  instructions → gist proof → status, withdraw; pending code re-shown) and
+  profile edit (name, ≤2 links, visibility + explicit consent, show-roles)
+  against the A3 user routes; client validators mirror CTB-03/08, server
+  stays authoritative; 401/403/409/429 mapped distinctly; 8 locales.
+  Tested revision: branch head; Android gate green, androidTest compiled
+  only (device refuses installs). [Evidence](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/backend/evidence/admin/C3-APP-SELF-SERVICE.md).
+  PR #175 stacked on #174. Next: C4 staging check (blocked: staging lacks
+  A1–A4).
+
+- C2 landing contributors page 2026-10-27: LOCAL_DONE /
+  INTEGRATION_PENDING. Branch `codex/adm-c2-landing-contributors` stacked
+  on C1. Static `/contribuidores/` shell + `contributors.ts` progressive
+  enhancement (meta-gated API origin, textContent-only cards, CTB-08 link
+  allowlist), per-path CSP, sitemap/llms entries. Tested revision: branch
+  head; landing gate green (69/69). [Evidence](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/backend/evidence/admin/C2-LANDING-CONTRIBUTORS.md).
+  PR #174 stacked on #173. Next: C3 self-service.
+
+- CD-02 staging deploy planner 2026-10-27: LOCAL_DONE / INTEGRATION_PENDING.
+  Pull-based dry-run agent in `infra/deploy/agent/` verifies the signed
+  `staging` manifest (keyless identity/issuer), checks main ancestry through
+  the anonymous GitHub API, compares `current.json` and writes a mode-600 plan
+  receipt without deploying or changing state. `make test-deploy-agent` 33/33,
+  shellcheck, a real-artifact dry run and real tamper/foreign-identity refusals
+  PASS. VPS install/timer and Phase 3 rollout remain OWED.
+  [CD-02 evidence](docs-backend-evidence-cd-CD-02.md).
+
+- CD-01 staging release artifacts 2026-10-27: INTEGRATED / LOG_CLEAN_RUN_PENDING.
+  PR #158 (`ef86cc93`) and the ORAS pin fix PR #159 (`2cd8f0ac`) are merged.
+  Run `40494565772` published the signed manifest and images; cosign,
+  attestations and anonymous GHCR pulls passed. `setup-node` was replaced by a
+  preinstalled-Node check so runner cache paths stay out of logs; the
+  log-clean rerun is pending. No VPS, deploy, production or Phase 2 work.
+  [CD-01 evidence](docs-backend-evidence-cd-CD-01.md).
+
 - Landing LH09 / portal shared chrome 2026-10-26: LOCAL_DONE / INTEGRATION_PENDING.
   User-authorized branch `codex/landing-portal-visual` from `origin/main` (dev
   carries unrelated open PR #151) with a PR to main. Uber-style light-only home
@@ -11,13 +1065,16 @@
   race tests, vet, gofmt, secret scan and `git diff --check` passed locally.
   No deployment, DNS or public portal publication; required Quick verification
   and review gate the merge.
-- MAP-33 cumulative delivery: IN_PROGRESS / CI_PENDING. Existing open
-  `dev → main` PR #151 updated (not PR #150; PR #152 driver is a separate front
-  and untouched). Source union includes `507d915e` and `4eeccfbf`; MAP-23
-  current phone proof, MAP-27/28 local real-engine/UI evidence, MAP-31 local
-  union and MAP-30/32 dispositions are included. Exact-head checks/reviews,
-  guarded merge, post-merge ancestry and wiki remain pending; no merge/deploy is
-  claimed by this entry. [MAP-33 evidence](docs-backend-evidence-maps-MAP-33.md).
+- MAP-33 cumulative delivery: **INTEGRATED / WIKI_SYNCED** for source only.
+  Existing `dev → main` PR #151 (not PR #150; PR #152 driver untouched) merged
+  at `bbd96568180563ced975b96f8f89f7a3c242522e` (2026-10-26T19:28:55Z), checked
+  head `04e9a6b3`. Quick verification, fast, integration and test all passed;
+  no failed/skipped/cancelled required check and no review was requested.
+  `main` and retained `dev` both matched the merge SHA; wiki published from
+  `bbd96568` as commit `3c08ac4` (778 pages, independently verified source
+  SHA). This post-merge docs note is on dev only. MAP-29 PARTIAL, MAP-30
+  EXTERNAL_PENDING, MAP-32 STAGING_PENDING and the external/manual obligations
+  remain. [MAP-33 evidence](docs-backend-evidence-maps-MAP-33.md).
 
 - MAP-32 local checkpoint: LOCAL_DONE (runbook + local restore rehearsal) /
   STAGING_PENDING. Frozen candidate manifest, staging-scoped apply/backup/
@@ -440,8 +1497,8 @@
   Stripe Go `v87.0.0`/API `2026-09-30.endive` (MIT, Go 1.24+, hosted Checkout +
   SDK raw-body webhooks) and an Asaas v3 `net/http` client (no vendor Go SDK;
   `access_token` API header, `asaas-access-token` webhook header). Synthetic
-  [Stripe](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bbd96568180563ced975b96f8f89f7a3c242522e/contracts/testdata/payments/stripe-contracts-v1.json) and
-  [Asaas](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bbd96568180563ced975b96f8f89f7a3c242522e/contracts/testdata/payments/asaas-contracts-v1.json) fixtures cover
+  [Stripe](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/contracts/testdata/payments/stripe-contracts-v1.json) and
+  [Asaas](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/contracts/testdata/payments/asaas-contracts-v1.json) fixtures cover
   endpoints, events, status maps, idempotency limits, Pix QR and provider-owned
   Pix Automático (`SUBSCRIPTION`, retry `NOT_ALLOWED`). No go.mod/go.sum,
   provider/runtime, credential or sale change; SDK installation remains PAY-06
@@ -454,7 +1511,7 @@
   period, exact amount), refund/dispute/excess/switching rules and the
   provider-owned Pix Automático scheduler. Production prices remain UNRESOLVED
   (`1234` centavos is synthetic only); Enterprise is non-sellable and all three
-  channels stay OFF. [26-case golden fixture](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bbd96568180563ced975b96f8f89f7a3c242522e/contracts/testdata/payments/offer-policy-v1.json)
+  channels stay OFF. [26-case golden fixture](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/contracts/testdata/payments/offer-policy-v1.json)
   and [PAY-01 evidence](docs-backend-evidence-payments-PAY-01.md): period/access/
   refund/dispute/excess/switch/sale recomputation, diff, links and secret scan
   PASS. Additive shared edit to `PREMIUM_PRODUCT_CONTRACT.md`; no provider/
@@ -750,11 +1807,11 @@
 - Map/EV execution 2026-10-24: MAP-00–07 LOCAL_DONE / INTEGRATION_PENDING;
   MAP-08 IN_PROGRESS/BLOCKED; engine spike PASS but adapter pending. Commits
   `34750fe1..5cf02a73` on maintained dev after `01c1f068`; no PR/merge/wiki.
-  [MAP-00](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bbd96568180563ced975b96f8f89f7a3c242522e/docs/planning/evidence/MAP-00.md), [MAP-01](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bbd96568180563ced975b96f8f89f7a3c242522e/docs/planning/evidence/MAP-01.md),
-  [MAP-02](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bbd96568180563ced975b96f8f89f7a3c242522e/docs/planning/evidence/MAP-02.md), [MAP-03](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bbd96568180563ced975b96f8f89f7a3c242522e/docs/planning/evidence/MAP-03.md),
-  [MAP-04](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bbd96568180563ced975b96f8f89f7a3c242522e/docs/planning/evidence/MAP-04.md), [MAP-05](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bbd96568180563ced975b96f8f89f7a3c242522e/docs/planning/evidence/MAP-05.md),
-  [MAP-06](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bbd96568180563ced975b96f8f89f7a3c242522e/docs/planning/evidence/MAP-06.md), [MAP-07](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bbd96568180563ced975b96f8f89f7a3c242522e/docs/planning/evidence/MAP-07.md),
-  [MAP-08](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bbd96568180563ced975b96f8f89f7a3c242522e/docs/planning/evidence/MAP-08.md), [engine spike](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bbd96568180563ced975b96f8f89f7a3c242522e/docs/planning/MAP-14_SPIKE.md).
+  [MAP-00](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/docs/planning/evidence/MAP-00.md), [MAP-01](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/docs/planning/evidence/MAP-01.md),
+  [MAP-02](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/docs/planning/evidence/MAP-02.md), [MAP-03](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/docs/planning/evidence/MAP-03.md),
+  [MAP-04](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/docs/planning/evidence/MAP-04.md), [MAP-05](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/docs/planning/evidence/MAP-05.md),
+  [MAP-06](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/docs/planning/evidence/MAP-06.md), [MAP-07](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/docs/planning/evidence/MAP-07.md),
+  [MAP-08](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/docs/planning/evidence/MAP-08.md), [engine spike](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/docs/planning/MAP-14_SPIKE.md).
   Contracts/goldens for POI/price/native manifest; OSM PBF nodes/ways/relations;
   exact ANP station facts; admitted OCM/PBE reuse; reviewed charging/station
   links and separate access points; electric handlers/ledger charge fixed.
@@ -770,7 +1827,7 @@
 - Map minimum local acceptance 2026-10-25: **MINIMUM_MAP_GATE LOCAL_PASS /
   STAGING_PENDING / PRODUCTION_PENDING**, LOCAL_DONE / INTEGRATION_PENDING on
   `codex/map-ev-minimum-gate`. [Evidence](docs-backend-evidence-maps-MAP-20_MINIMUM_LOCAL_20261025.md),
-  [receipt](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bbd96568180563ced975b96f8f89f7a3c242522e/docs/backend/evidence/maps/MAP-20-minimum-local-20261025/receipt.json).
+  [receipt](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/docs/backend/evidence/maps/MAP-20-minimum-local-20261025/receipt.json).
   Real ANP registry (45,706 stations), real 2026-10-11..17 survey facts and the
   ANP Curitiba API were combined with admitted OSM geometry under exact
   address/number + ≤50 m review: 62 reviewed points and 33 exact priced
@@ -814,7 +1871,7 @@
   **LOCAL_DONE / ENGINE_GATE_PASS / INTEGRATION_PENDING** on
   `codex/map-ev-implementation`, from `8e707b62` plus the checkpoint commit
   containing this record. [Current evidence](docs-backend-evidence-maps-MAP-14_ENGINE_GATE.md),
-  [acceptance receipt](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bbd96568180563ced975b96f8f89f7a3c242522e/docs/backend/evidence/maps/map14-final/acceptance.json),
+  [acceptance receipt](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/docs/backend/evidence/maps/map14-final/acceptance.json),
   [resume](docs-planning-MAP_EV_RESUME.md). MAP-15/16 local records remain; their retained
   integration gaps must be closed as engineering tasks, not owner decisions.
   Both ARM ABIs have byte-identical independent-checkout AAR/classes/core
@@ -853,7 +1910,7 @@
 
 - Fuel/electric map planning 2026-10-24: PLANNING_LOCAL_DONE /
   IMPLEMENTATION_PLANNED, isolated from occupied checkouts at `b90a0cd1`.
-  [MAP-00–33](docs-planning-MAP_EV_EXECUTION_PLAN.md), [phase registry](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bbd96568180563ced975b96f8f89f7a3c242522e/docs/planning/MAP_EV_PHASES.json),
+  [MAP-00–33](docs-planning-MAP_EV_EXECUTION_PLAN.md), [phase registry](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/docs/planning/MAP_EV_PHASES.json),
   [rights/source register](docs-planning-MAP_EV_SOURCE_REGISTER.md), [agent prompt](docs-planning-MAP_EV_AGENT_PROMPT.md).
   User-requested data-first pipeline, commercial/open-only dependencies, CoMaps
   native proof gate, four-tab minimum map and later offline/EV journeys are scoped.
@@ -1145,7 +2202,7 @@
 
 - EE-04 2026-10-22: LOCAL_DONE / INTEGRATION_PENDING, parentc3de5c03. User-authorized OCM admission (open licenses 1/40/57). [Rust charging-location preparation](docs-backend-evidence-ev-support-EE-04.md): whole-Brazil snapshot (1,298 POIs, pinned commit, blob-verified, 1.8 MB) with license/PII analysis; profile amended to admitted; dependency-free Rust reader (places + connection groups, exact lexemes, frozen enums, assertion digests) plus prepare_charging CLI (4-file batch, deterministic, 0600/0700). Real-file acceptance matches independent oracle (3,387 units, zero PII, unique keys, byte-identical repeats); 174 Rust tests, fmt/clippy green, no new dependency. No vehicle/bridge/storage/activation.
 
-- Recent-main audit 2026-10-23: LOCAL_DONE / INTEGRATION_PENDING. [Independent review](docs-backend-evidence-reviews-RECENT_MAIN_PRS_AUDIT.md) and [acceptance](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bbd96568180563ced975b96f8f89f7a3c242522e/docs/backend/evidence/reviews/RECENT_MAIN_PRS_ACCEPTANCE.json). PR140–146 are actually merged through main `c3de5c03`; older per-phase pending notes below remain historical. Corrected guarded enforcement publication/live company reads, nullable geography, Android revocation/stale/detail/revision/filter handling and seven exact upgrade assertions; delivery guard now rejects enabled failed/incomplete CI even outside the required list. GitHub confirms PR142/145 merged with failed integration signals. Final local union116 Go packages/3287 outcomes, Kotlin644/390/477/410 (two existing data skips), Rust170, whole244247-row/two2443-page source traversal, security/static/build/lint PASS; domain90% gate repaired via behavioral default-event identity/clock tests (90.44%, no weakened gate). Changes isolated on `codex/audit-recent-main-prs`; preserve the other agent's occupied dev and primary changes. Next: reconcile this tested correction into maintained dev when its front is ready, then current-head protected delivery; no merge/deploy/activation/manual or production certification claimed.
+- Recent-main audit 2026-10-23: LOCAL_DONE / INTEGRATION_PENDING. [Independent review](docs-backend-evidence-reviews-RECENT_MAIN_PRS_AUDIT.md) and [acceptance](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/docs/backend/evidence/reviews/RECENT_MAIN_PRS_ACCEPTANCE.json). PR140–146 are actually merged through main `c3de5c03`; older per-phase pending notes below remain historical. Corrected guarded enforcement publication/live company reads, nullable geography, Android revocation/stale/detail/revision/filter handling and seven exact upgrade assertions; delivery guard now rejects enabled failed/incomplete CI even outside the required list. GitHub confirms PR142/145 merged with failed integration signals. Final local union116 Go packages/3287 outcomes, Kotlin644/390/477/410 (two existing data skips), Rust170, whole244247-row/two2443-page source traversal, security/static/build/lint PASS; domain90% gate repaired via behavioral default-event identity/clock tests (90.44%, no weakened gate). Changes isolated on `codex/audit-recent-main-prs`; preserve the other agent's occupied dev and primary changes. Next: reconcile this tested correction into maintained dev when its front is ready, then current-head protected delivery; no merge/deploy/activation/manual or production certification claimed.
 
 - MEX-27 2026-10-22: LOCAL_DONE / INTEGRATION_PENDING, parent69d584bb. User-authorized Android scope. [Station filters and timeline](docs-backend-evidence-mobile-expansion-MEX-27.md): modal filter sheet (UF/segment/kind with clear/apply), company/source-global date-descending timeline sections, preserved filters/pages, every selection hits the wire, no clean-filter inference; six ViewModel tests plus navigation regression PASS; app lint green with eight locales. No backend/Room/activation.
 
@@ -1163,7 +2220,7 @@
 
 - MEX-21 2026-10-22: LOCAL_DONE / INTEGRATION_PENDING, parent08495125. [Revalidation and conservative association](docs-backend-evidence-mobile-expansion-MEX-21.md): enforcement company linkage under the current-company policy reusing exact-CNPJ resolution; admitted records only (source-global records refused, not dropped); revision-scoped association tables (migration 000112, FK'd to enforcement records, sanctions table untouched) with sqlc ports; pure deterministic revalidator flagging unbind on retirement/succession/suspension and review-only rebound, restart-safe, no Directory writes, no fuzzy binding. Five unit tests plus PostGIS staging/withdrawal/Directory-untouched integration PASS; quality module, vet, staticcheck, sqlc vet/diff green. No publication/reads/HTTP, no activation.
 
-- MEX-20f 2026-10-22: LOCAL_DONE / INTEGRATION_PENDING, parent91d86a05. [Whole-source acceptance](docs-backend-evidence-mobile-expansion-MEX-20f.md), [aggregate](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bbd96568180563ced975b96f8f89f7a3c242522e/docs/backend/evidence/mobile-expansion/MEX-20f-acceptance.json): pinned244247 rows through image Rust→Go→worker→PostGIS, native replay and private full-file correction; every public field on two2443-page frozen traversals matches. Fresh independent/native census and whole-artifact privacy PASS; race203.7s and final valid-XML fixture54.4s, targeted runtime/static/secrets PASS. Four authorized units MEX-20c/d/e/f complete; source flags OFF and admission/production/Android obligations remain OWED. dev cumulative PR144 includes20b–f; next delivery current-head remote checks/guarded integration/wiki, no MEX-21 implementation in this batch.
+- MEX-20f 2026-10-22: LOCAL_DONE / INTEGRATION_PENDING, parent91d86a05. [Whole-source acceptance](docs-backend-evidence-mobile-expansion-MEX-20f.md), [aggregate](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/docs/backend/evidence/mobile-expansion/MEX-20f-acceptance.json): pinned244247 rows through image Rust→Go→worker→PostGIS, native replay and private full-file correction; every public field on two2443-page frozen traversals matches. Fresh independent/native census and whole-artifact privacy PASS; race203.7s and final valid-XML fixture54.4s, targeted runtime/static/secrets PASS. Four authorized units MEX-20c/d/e/f complete; source flags OFF and admission/production/Android obligations remain OWED. dev cumulative PR144 includes20b–f; next delivery current-head remote checks/guarded integration/wiki, no MEX-21 implementation in this batch.
 
 - MEX-20e 2026-10-22: LOCAL_DONE / INTEGRATION_PENDING, parente10af8bc. [Bounded native worker](docs-backend-evidence-mobile-expansion-MEX-20e.md): exact HTTPS resource/listing, existing source lease/private fetch, cleanup-before-publication,200MiB writer/bridge ceiling,120s runner, independent default-off flags and reserved queue kinds. Actual Rust/image-preparer→worker→PostGIS correction/replay/ack-loss/cleanup/dead-budget proofs PASS; affected race matrix, Rust170/fmt/clippy, static/vet and nonroot static image smoke PASS. Next MEX-20f full pinned source; no activation.
 

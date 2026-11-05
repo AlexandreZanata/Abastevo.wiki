@@ -63,19 +63,19 @@ The first Vulkan render attempt produced severe SwiftShader artifacts; setting
 `PreferredGraphicsAPI=OpenGLES3` produced the clean render below. This is a
 local emulator profile, not a new all-device certification.
 
-- [Map with 62 native fuel pins](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bbd96568180563ced975b96f8f89f7a3c242522e/docs/backend/evidence/maps/MAP-20-minimum-local-20261025/map-pins.png)
+- [Map with 62 native fuel pins](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/docs/backend/evidence/maps/MAP-20-minimum-local-20261025/map-pins.png)
   (no technical UUID label; marker labels use station names and cluster counts).
-- [Exact quick sheet](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bbd96568180563ced975b96f8f89f7a3c242522e/docs/backend/evidence/maps/MAP-20-minimum-local-20261025/map-sheet-price.png):
+- [Exact quick sheet](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/docs/backend/evidence/maps/MAP-20-minimum-local-20261025/map-sheet-price.png):
   `Regular gasoline R$ 6,79 L`, `Standard`, `2026-10-11..2026-10-17
   (2026-10-13)`, `Reviewed location`, ANP source.
-- [Existing station profile](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bbd96568180563ced975b96f8f89f7a3c242522e/docs/backend/evidence/maps/MAP-20-minimum-local-20261025/map-profile.png).
+- [Existing station profile](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/docs/backend/evidence/maps/MAP-20-minimum-local-20261025/map-profile.png).
 - Tapping a native pin without a survey price opened the sheet with the explicit
   `No price for this station.` state (no fallback/average).
-- [Offline after process restart](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bbd96568180563ced975b96f8f89f7a3c242522e/docs/backend/evidence/maps/MAP-20-minimum-local-20261025/map-offline.png):
+- [Offline after process restart](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/docs/backend/evidence/maps/MAP-20-minimum-local-20261025/map-offline.png):
   Wi-Fi/data disabled, API reverse removed, app force-stopped and reopened;
   62 pins/list items came from the separate Room public-page cache with the
   visible `Showing last known data (offline cache).` banner.
-- [Offline quick sheet](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bbd96568180563ced975b96f8f89f7a3c242522e/docs/backend/evidence/maps/MAP-20-minimum-local-20261025/map-offline-sheet.png):
+- [Offline quick sheet](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/docs/backend/evidence/maps/MAP-20-minimum-local-20261025/map-offline-sheet.png):
   cached exact price is labeled `Cached price (offline)` with its survey date.
   The native MWM package and the public overlay cache are distinct generations.
 - GPS was denied during the flow; the default Curitiba city/viewport still

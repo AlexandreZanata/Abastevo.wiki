@@ -57,7 +57,7 @@ oversize/gzip expansion, foreign redirects, malformed references, cancellation,
 source tampering, overlap, missing DB evidence, rename recovery and bounded
 private artifact retention without deleting a neighboring directory.
 
-The deployment template is [the scoped CronJob](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bbd96568180563ced975b96f8f89f7a3c242522e/infra/k8s/registry-sync-cronjob.yaml).
+The deployment template is [the scoped CronJob](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/infra/k8s/registry-sync-cronjob.yaml).
 It starts suspended, runs daily03:00 America/Cuiaba after validation, forbids
 scheduled overlap, allows at most two supervisor retries, and has a20-minute hard
 Job deadline. Resources are25m/32Mi requested and250m/256Mi maximum. The Go
@@ -100,6 +100,18 @@ The initial988740b binaries were installed for a server-side CronJob dry run
 only; no live sync used that superseded refusal policy.
 
 ## Reproduction and scoped operations
+
+The optional pinned name descriptor is auto-discovered at
+`<root>/name-inputs/manifest.json`, or selected with `--name-inputs`.
+The supervisor freezes its files and binds their hashes into the edition
+fingerprint. Missing/corrupt previously configured inputs refuse publication;
+pending retries use the frozen edition. The
+[OpenCNPJ procedure](docs-backend-evidence-sna-OPENCNPJ_STATION_NAMES.md) documents the
+minimized offline export, source/license attribution, exact full-CNPJ join,
+monthly refresh and Android presentation. Migration 156 indexes station
+ownership lookups for national publication without changing source facts.
+Source support alone does not establish deployment of the updated tools or
+publication of a named edition.
 
 Source checks (from the repository root):
 
@@ -230,11 +242,11 @@ and failed; it was corrected to distinguish source membership rather than create
 a synthetic profile or misreport acceptance. Existing API/general
 worker each have one intentional restart; storage/DB remain at zero.
 
-[Sanitized acceptance/provenance](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bbd96568180563ced975b96f8f89f7a3c242522e/docs/backend/evidence/registry-sync-20261010/acceptance.json),
-[prepared manifest](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bbd96568180563ced975b96f8f89f7a3c242522e/docs/backend/evidence/registry-sync-20261010/prepared-manifest.json),
-[mixed HTTPS](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bbd96568180563ced975b96f8f89f7a3c242522e/docs/backend/evidence/registry-sync-20261010/https-mixed-5.json),
-[final API HTTPS](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bbd96568180563ced975b96f8f89f7a3c242522e/docs/backend/evidence/registry-sync-20261010/https-postdeploy-5.json) and
-[executable hashes](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bbd96568180563ced975b96f8f89f7a3c242522e/docs/backend/evidence/registry-sync-20261010/deployed-binaries.sha256)
+[Sanitized acceptance/provenance](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/docs/backend/evidence/registry-sync-20261010/acceptance.json),
+[prepared manifest](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/docs/backend/evidence/registry-sync-20261010/prepared-manifest.json),
+[mixed HTTPS](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/docs/backend/evidence/registry-sync-20261010/https-mixed-5.json),
+[final API HTTPS](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/docs/backend/evidence/registry-sync-20261010/https-postdeploy-5.json) and
+[executable hashes](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/docs/backend/evidence/registry-sync-20261010/deployed-binaries.sha256)
 record the measured revision, bounds, counters and raw artifact fingerprints.
 Only aggregate/method/provenance data is committed; source rows, photos,
 credentials and raw API logs remain excluded. RST20/21 prolonged stability,
@@ -247,3 +259,26 @@ credentials) is retained mode0600 at
 SHA-256: `2539b17df9ff518b723aca0e84f25aaa2ef7548c66ec8f74782c638bb16799da`.
 It preserves the failed global-media comparison as an unaccepted diagnostic,
 and never treats it as successful integrity evidence.
+
+## Automatic national names and monthly RFB source (NAT, 2026-11-05)
+
+The VPS-local mode uses `--opencnpj-root /rfb --opencnpj /tools/opencnpj`.
+It joins each newly fetched ANP membership against the verified local monthly
+snapshot and pins the minimized result before preparation. No manually
+maintained CNPJ list is used. It cannot be combined with `--name-inputs`.
+Pending editions resume from their existing pins before any regeneration.
+
+The CLI also exposes DB-free `--rfb-update` for the bounded monthly-source
+oneshot, and `--names-dir /absolute/frozen-input-directory` for offline
+acceptance. The latter requires a private `--root` for its serialized cache.
+Source refresh and name export share a filesystem lock; a changed monthly
+snapshot invalidates an unchanged ANP cache pair. The new edition audit and
+admission threshold precede any DB load. Missing rows remain review evidence,
+not deletion or closure instructions.
+
+See [source operations](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/infra/deploy/registry/README.md) for resource
+limits, source verification, private ownership, retention, staleness and
+recovery. See [current acceptance](docs-backend-evidence-sna-NATIONAL_REFRESH_AND_PORTAL.md)
+for the tested source and separate activation state. The portal remains static
+and publishes generated immutable search files; none of these jobs provide a
+website search API.

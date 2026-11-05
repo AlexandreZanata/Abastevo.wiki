@@ -9,28 +9,28 @@ reader/native/artwork claims are superseded by the [current remediation evidence
   LOCAL_DONE / INTEGRATION_PENDING; MAP-20 LOCAL_DONE / INTEGRATION_PENDING
   with MINIMUM_MAP_GATE PARTIAL (no fake PASS) on `codex/map-ev-implementation`
   (`a203b7ad`, `5473ccfb`, `235d52e7`, `cf031ce9`, `27801f48`, `3496a5ba`
-  plus this progress record). [MAP-15](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bbd96568180563ced975b96f8f89f7a3c242522e/docs/planning/backend/evidence/maps/MAP-15.md)
+  plus this progress record). [MAP-15](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/docs/planning/backend/evidence/maps/MAP-15.md)
   proves API-26 Monocypher/JNI Ed25519 with Go bytes, 18→26 migration,
   WorkManager retry/cancel, streaming byte-cap enforcement, incompatible
   Content-Range rejection, atomic `<formatVersion>/<file>.mwm` native layout
   materialization (`FindAllLocalMapsAndCleanup`), reader retention leases, and
-  explicit distribution configuration gating. [MAP-16](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bbd96568180563ced975b96f8f89f7a3c242522e/docs/planning/backend/evidence/maps/MAP-16.md)
+  explicit distribution configuration gating. [MAP-16](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/docs/planning/backend/evidence/maps/MAP-16.md)
   proves single-owner `MapViewModel.ensureInitialized(context)` with application
   context, readiness-gated surface, GPS/off/no-fix states, camera restore, and
   production route proof (`MapRouteInstrumentedTest` on physical device
-  2311DRK48G / VKCQGAUCGYAMR4W4). [MAP-17](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bbd96568180563ced975b96f8f89f7a3c242522e/docs/planning/backend/evidence/maps/MAP-17.md)
+  2311DRK48G / VKCQGAUCGYAMR4W4). [MAP-17](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/docs/planning/backend/evidence/maps/MAP-17.md)
   delivers Explorar|Comunidade|Mapa|Perfil with real `MapHost`, ANP/Community
   selector, active-package availability refresh, wired `MapDownloadsScreen`
   actions (download/cancel/retry), and eight-locale strings.
-  [MAP-18](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bbd96568180563ced975b96f8f89f7a3c242522e/docs/planning/backend/evidence/maps/MAP-18.md) proves UUID-stable deterministic
+  [MAP-18](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/docs/planning/backend/evidence/maps/MAP-18.md) proves UUID-stable deterministic
   clusters, REVIEWED-only pins with unknown/city-centroid/null-coordinate
   stations selectable by UUID (`selectableByUuid`), accessible cluster member
   chooser (2nd/last member selection and cross-generation reconciliation),
   combined `#placemark-purple` KML style, and 48dp TalkBack list.
-  [MAP-19](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bbd96568180563ced975b96f8f89f7a3c242522e/docs/planning/backend/evidence/maps/MAP-19.md) wires real `SheetPriceSource`
+  [MAP-19](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/docs/planning/backend/evidence/maps/MAP-19.md) wires real `SheetPriceSource`
   (ANP station detail + Community feed/detail + EV community reports), fixes
   the ANP EV source-switch race (`MapReviewRegressionTest` in permanent suite),
-  and routes electric vs fuel actions honestly. [MAP-20](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bbd96568180563ced975b96f8f89f7a3c242522e/docs/planning/backend/evidence/maps/MAP-20.md)
+  and routes electric vs fuel actions honestly. [MAP-20](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/docs/planning/backend/evidence/maps/MAP-20.md)
   connects viewport movement, city selection, paginated EE-18 charging snapshot
   queries (no silent 100-item truncation), extended fuel/EV filters, 36 map
   strings × 8 locales, reproducible `comapsSdkDir` SHA-256 verification, and

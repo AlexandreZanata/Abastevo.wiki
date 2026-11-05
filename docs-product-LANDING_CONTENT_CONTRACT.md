@@ -140,7 +140,7 @@ Evaluate the chosen host against these before publication (document the verifica
 
 ## Visual contract
 
-Maintainer-reviewable static artifacts: [375 px wireframe](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bbd96568180563ced975b96f8f89f7a3c242522e/docs/assets/landing/wireframe-375.svg) and [1280 px wireframe](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bbd96568180563ced975b96f8f89f7a3c242522e/docs/assets/landing/wireframe-1280.svg). They are low-fidelity (structure, hierarchy, copy), generated as plain SVG with no script, font file, image or external reference, and are **not** the final visual style. Layout decisions captured there:
+Maintainer-reviewable static artifacts: [375 px wireframe](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/docs/assets/landing/wireframe-375.svg) and [1280 px wireframe](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/docs/assets/landing/wireframe-1280.svg). They are low-fidelity (structure, hierarchy, copy), generated as plain SVG with no script, font file, image or external reference, and are **not** the final visual style. Layout decisions captured there:
 
 - Mobile: one column; header logo plus three anchor links in a row (no JS); hero, comparison cards stacked, three step cards stacked, optional profiles as a list, project block with privacy summary card, app card, FAQ as full-width disclosures, quiet footer.
 - Desktop: content width about 60 rem (960 px); hero with the illustrative comparison beside the introduction; three columns for “Como funciona” and “Para quem é”; project block as two columns; app and FAQ side by side.
@@ -220,7 +220,7 @@ the approved low-fi structure; this revision changes style tokens, not layout.
 
 ## Identity assets
 
-Use only approved sources under `docs/assets/brand/`: [logo SVG](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bbd96568180563ced975b96f8f89f7a3c242522e/docs/assets/brand/abastevo-logo.svg), [wordmark SVG](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bbd96568180563ced975b96f8f89f7a3c242522e/docs/assets/brand/abastevo-wordmark.svg), [app icon SVG](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bbd96568180563ced975b96f8f89f7a3c242522e/docs/assets/brand/abastevo-app-icon.svg) and [1024 px icon PNG](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bbd96568180563ced975b96f8f89f7a3c242522e/docs/assets/brand/abastevo-app-icon-1024.png). T04 derives the favicon set (SVG, ICO, 180, 192, 512), `site.webmanifest` icons and the 1200×630 social image from them with recorded provenance; no new logo, lettering or illustration is created.
+Use only approved sources under `docs/assets/brand/`: [logo SVG](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/docs/assets/brand/abastevo-logo.svg), [wordmark SVG](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/docs/assets/brand/abastevo-wordmark.svg), [app icon SVG](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/docs/assets/brand/abastevo-app-icon.svg) and [1024 px icon PNG](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/docs/assets/brand/abastevo-app-icon-1024.png). T04 derives the favicon set (SVG, ICO, 180, 192, 512), `site.webmanifest` icons and the 1200×630 social image from them with recorded provenance; no new logo, lettering or illustration is created.
 
 ## Approvals and open inputs
 
@@ -341,3 +341,44 @@ buttons, matches the height of its art tile.
 The "Explore o que dá para fazer" cards then moved into a black band directly
 under the hero, with larger art, one short line each and an arrow; on phones
 they scroll horizontally with snap points.
+
+
+## Legal pages shared UI — 2026-11-05
+
+Scope: the user-requested presentation alignment of `/privacidade/`,
+`/excluir-conta/` and `/termos/` with the current home and learning pages.
+
+- **B-BR-L07-UI01:** generate the three pages with the canonical home header
+  and footer, including branding, desktop navigation, native mobile menu,
+  consultation CTA and all footer groups. Nested home-section links use `/`.
+- **B-BR-L07-UI02:** reuse the home color tokens, local fonts and shell, and
+  the learning pages' readable article width, heading scale and spacing.
+  Preserve legal copy, contact destinations, metadata and account behavior.
+- **BUC-L07-UI01:** a reader opens any legal page from the footer, reads it
+  on desktop or mobile and reaches the other public pages through the same
+  navigation, including when JavaScript is unavailable.
+- **Acceptance:** emitted header/footer parity with home, retained legal
+  content and metadata, working home-section links, keyboard/native menu
+  access and no horizontal overflow at 320, 390 and 1440 CSS pixels.
+
+## LH10 Learning pages shared UI — 2026-10-26
+
+Owner scope: align `/guias/` and `/como-usar/` with the existing home and
+consultation UI, then publish the static update to `teste.abastevo.com.br`.
+The learning hubs and their existing detail routes inherit the home header,
+footer, local fonts, neutral surfaces, spacing, buttons and keyboard focus.
+
+- **B-BR-LH10-01:** build learning chrome from the canonical home markup;
+  home-section links resolve through `/` from every nested learning route.
+- **B-BR-LH10-02:** keep educational claims, formulas, sources, canonical
+  URLs, tutorial chapters and availability statuses intact. Unpublished
+  chapters remain noninteractive. No new feature, tracking or dependency.
+- **BUC-LH10-01:** a reader opens either hub, chooses a guide/journey,
+  follows a published chapter and uses the same navigation/footer on every
+  learning route, including mobile and without JavaScript.
+- **Acceptance:** header/footer parity, working local and home-section
+  links, all 30 chapter entries/statuses, responsive cards/readable article
+  widths, existing metadata/noindex/CSP and content tests.
+- **Delivery boundary:** static landing files only, atomic release switch
+  with the old release retained. Portal data, API/worker images, migrations,
+  other namespaces and the production apex domain are outside this update.

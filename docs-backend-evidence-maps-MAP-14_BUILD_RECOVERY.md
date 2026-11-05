@@ -21,10 +21,10 @@ NDK LLD and `LOAD` alignment `0x4000`; no generated Ninja file was edited.
 The real SDK release build subsequently passed in 3m31s, including a new
 API-26 native configuration, release Java classes and Gradle AAR packaging.
 
-Files: [source patch](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bbd96568180563ced975b96f8f89f7a3c242522e/maps/engine/upstream/ndk-r28-lld.patch),
-[builder](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bbd96568180563ced975b96f8f89f7a3c242522e/scripts/maps/build-comaps-aar.sh),
-[verifier](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bbd96568180563ced975b96f8f89f7a3c242522e/scripts/maps/verify-comaps-aar.py),
-[build notes](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bbd96568180563ced975b96f8f89f7a3c242522e/maps/engine/upstream/README.md),
+Files: [source patch](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/maps/engine/upstream/ndk-r28-lld.patch),
+[builder](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/scripts/maps/build-comaps-aar.sh),
+[verifier](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/scripts/maps/verify-comaps-aar.py),
+[build notes](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/maps/engine/upstream/README.md),
 [continuation](docs-planning-MAP_EV_RESUME.md).
 
 The adapter now consumes the original release BuildConfig instead of generating

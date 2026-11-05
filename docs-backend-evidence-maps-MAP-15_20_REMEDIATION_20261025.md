@@ -53,7 +53,7 @@ were preserved. Code checkpoint: `51cc445700761d782587ce0a38450b6e356addb2`.
 - JVM matrix during this batch: domain 675, application 454, data 609 (two
   unrelated external checks skipped), engine 32 and app 535; zero failures.
   `MapDistributionClientTest` also passes 3/3 in release, proving no release
-  HTTP exception. Final build details are in the [receipt](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bbd96568180563ced975b96f8f89f7a3c242522e/docs/backend/evidence/maps/MAP-15_20-final/receipt.json).
+  HTTP exception. Final build details are in the [receipt](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/docs/backend/evidence/maps/MAP-15_20-final/receipt.json).
 - `lintDebug` PASS after fixing explicit `includeSubdomains=false` on the
   debug-only loopback entries. No lint suppression or baseline was added.
 - Real phone: 2311DRK48G, Android 16 / API 36, arm64. The opt-in production
@@ -93,7 +93,7 @@ were preserved. Code checkpoint: `51cc445700761d782587ce0a38450b6e356addb2`.
 - No SQL schema or migration changed in this continuation. The real Room
   activation is exercised by the production download flow on the phone.
 - Scoped compilation/static checks, secret scan, diff-check, release size and
-  native alignment are recorded with the [final receipt](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bbd96568180563ced975b96f8f89f7a3c242522e/docs/backend/evidence/maps/MAP-15_20-final/receipt.json). Existing engine
+  native alignment are recorded with the [final receipt](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/docs/backend/evidence/maps/MAP-15_20-final/receipt.json). Existing engine
   binary/resource admission stays pinned; no SDK core was rebuilt.
 
 ## Reproducing the local native proof

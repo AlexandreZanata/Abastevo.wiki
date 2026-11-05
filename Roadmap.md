@@ -8,7 +8,7 @@ Planning revision: 2026-10-05; [commercial community plan](docs-planning-COMMERC
 
 ## How to execute
 
-Read [AGENTS](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bbd96568180563ced975b96f8f89f7a3c242522e/AGENTS.md), [FAST_EXECUTION](docs-planning-FAST_EXECUTION.md), current [PROGRESS](docs-planning-PROGRESS.md) and the selected task. [DELIVERY_WORKFLOW](docs-planning-DELIVERY_WORKFLOW.md) and [CI_PLAN](docs-planning-CI_PLAN.md) govern one issue/atomic commit per task and one milestone/isolated branch per phase, local checkpoints and one cumulative final project batch PR under ADR-018. Helpers and required Quick verification are active; protection was reverified on 2026-09-30. Historical task labels remain as original estimates where not individually reconciled; Git and linked evidence determine actual state.
+Read [AGENTS](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/AGENTS.md), [FAST_EXECUTION](docs-planning-FAST_EXECUTION.md), current [PROGRESS](docs-planning-PROGRESS.md) and the selected task. [DELIVERY_WORKFLOW](docs-planning-DELIVERY_WORKFLOW.md) and [CI_PLAN](docs-planning-CI_PLAN.md) govern one issue/atomic commit per task and one milestone/isolated branch per phase, local checkpoints and one cumulative final project batch PR under ADR-018. Helpers and required Quick verification are active; protection was reverified on 2026-09-30. Historical task labels remain as original estimates where not individually reconciled; Git and linked evidence determine actual state.
 
 [Functional multiplatform delivery](docs-planning-MOBILE_DELIVERY_PLAN.md) is the new plan. **G09 is a deferred real-production RELEASE after G24-ANDROID-COMMERCIAL for Android/backend scope, not an app-entry blocker (ADR-016).** Historical full G18 remains unaccepted; iOS is archived until a new explicit user request. App work requires **G09-LOCAL**: the locally validated corrections integrated with current-head required CI. Free email-code/Google/Apple accounts and 280-character comments are user-confirmed; future functionality is NOT IMPLEMENTED merely by this plan. Existing Android regression remains allowed at any time.
 
@@ -91,7 +91,7 @@ No deployment or remote delivery is inferred from these local checks.
 adds BEV/PHEV/non-plug-in hybrid data support to MEX without renumbering existing
 owners. [Source research](docs-planning-EV_SOURCE_RESEARCH.md),
 [EV rules](docs-product-EV_SUPPORT_CONTRACT.md),
-[combined dependencies](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bbd96568180563ced975b96f8f89f7a3c242522e/docs/planning/EV_MEX_DEPENDENCIES.json) and
+[combined dependencies](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/docs/planning/EV_MEX_DEPENDENCIES.json) and
 [agent prompt](docs-planning-EV_SUPPORT_EXECUTION_PROMPT.md) govern initial source
 qualification, Rust batches, Go contracts, community prices, Room/offline and
 private EV ledger/report/sync. Planning only; 77 combined execution units include
@@ -3551,7 +3551,7 @@ Current authority: local planning only (specification revision 2, including the 
 
 ### P25-T01 — Landing content, visual and decision contract
 
-- **ID / priority / status:** P25-T01 / MUST / LOCAL_DONE (2026-10-05, issue #106) — APPROVED. Output: [content contract](docs-product-LANDING_CONTENT_CONTRACT.md), [375 px](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bbd96568180563ced975b96f8f89f7a3c242522e/docs/assets/landing/wireframe-375.svg) and [1280 px](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bbd96568180563ced975b96f8f89f7a3c242522e/docs/assets/landing/wireframe-1280.svg) wireframes.
+- **ID / priority / status:** P25-T01 / MUST / LOCAL_DONE (2026-10-05, issue #106) — APPROVED. Output: [content contract](docs-product-LANDING_CONTENT_CONTRACT.md), [375 px](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/docs/assets/landing/wireframe-375.svg) and [1280 px](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/docs/assets/landing/wireframe-1280.svg) wireframes.
 - **Goal:** Freeze a clear Portuguese product explanation, calm section layout, approved visual contract, legal-destination requirements, owner-decision status and truthful prelaunch/published-store states.
 - **Inputs / rules:** [Landing specification](docs-planning-STATIC_LANDING_PLAN.md), B-BR-L01–L07, BUC-L01–L05; approved brand, [security/privacy plan](docs-security-SECURITY_PRIVACY.md) and current owning product/release evidence. Zaflas is a read-only design/SEO reference.
 - **Dependencies:** Existing G09-LOCAL integration and approved identity; no public Play Store listing needed to plan the prelaunch state.
@@ -3752,7 +3752,7 @@ Google Play is LATER. Reuse PRM subscription/account/jobs; no Stage D team/tenan
 expansion.
 
 Canonical [plan](docs-planning-STRIPE_ASAAS_PAYMENT_PLAN.md),
-[phase checklist](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bbd96568180563ced975b96f8f89f7a3c242522e/docs/planning/STRIPE_ASAAS_PAYMENT_PHASES.json),
+[phase checklist](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/docs/planning/STRIPE_ASAAS_PAYMENT_PHASES.json),
 [provider register](docs-planning-STRIPE_ASAAS_PROVIDER_REGISTER.md),
 [provider admission v1](docs-planning-STRIPE_ASAAS_PROVIDER_ADMISSION.md),
 [rules/use cases](docs-product-STRIPE_ASAAS_PAYMENT_CONTRACT.md) and
@@ -3760,34 +3760,34 @@ Canonical [plan](docs-planning-STRIPE_ASAAS_PAYMENT_PLAN.md),
 PAY-00 [baseline/ownership evidence](docs-backend-evidence-payments-PAY-00.md) and
 [versioned threat matrix](docs-backend-evidence-payments-PAY_THREAT_MATRIX.md),
 PAY-01 [offer/lifecycle policy](docs-product-STRIPE_ASAAS_OFFER_POLICY.md) with
-its [golden fixture](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bbd96568180563ced975b96f8f89f7a3c242522e/contracts/testdata/payments/offer-policy-v1.json), and PAY-03
-[pure billing/access domain](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bbd96568180563ced975b96f8f89f7a3c242522e/backend/internal/modules/payments/domain) with
+its [golden fixture](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/contracts/testdata/payments/offer-policy-v1.json), and PAY-03
+[pure billing/access domain](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/backend/internal/modules/payments/domain) with
 [evidence](docs-backend-evidence-payments-PAY-03.md), and PAY-04
-[persistence/store](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bbd96568180563ced975b96f8f89f7a3c242522e/backend/internal/modules/payments/adapters) with
+[persistence/store](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/backend/internal/modules/payments/adapters) with
 [evidence](docs-backend-evidence-payments-PAY-04.md), and PAY-05
-[provider configuration](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bbd96568180563ced975b96f8f89f7a3c242522e/backend/internal/platform/config/payments.go) with
+[provider configuration](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/backend/internal/platform/config/payments.go) with
 [evidence](docs-backend-evidence-payments-PAY-05.md), and PAY-06
-[Stripe checkout use case](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bbd96568180563ced975b96f8f89f7a3c242522e/backend/internal/modules/payments/application) with
+[Stripe checkout use case](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/backend/internal/modules/payments/application) with
 [evidence](docs-backend-evidence-payments-PAY-06.md), and PAY-07
-[conventional Pix use case/adapter](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bbd96568180563ced975b96f8f89f7a3c242522e/backend/internal/modules/payments/application/pix.go)
+[conventional Pix use case/adapter](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/backend/internal/modules/payments/application/pix.go)
 with [evidence](docs-backend-evidence-payments-PAY-07.md), and PAY-08
-[Stripe webhook inbox](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bbd96568180563ced975b96f8f89f7a3c242522e/backend/internal/modules/payments/adapters/http/stripe_webhook.go)
+[Stripe webhook inbox](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/backend/internal/modules/payments/adapters/http/stripe_webhook.go)
 with [evidence](docs-backend-evidence-payments-PAY-08.md), and PAY-09
-[Asaas webhook inbox](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bbd96568180563ced975b96f8f89f7a3c242522e/backend/internal/modules/payments/adapters/http/asaas_webhook.go)
+[Asaas webhook inbox](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/backend/internal/modules/payments/adapters/http/asaas_webhook.go)
 with [evidence](docs-backend-evidence-payments-PAY-09.md), and PAY-10
-[settlement/access projection](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bbd96568180563ced975b96f8f89f7a3c242522e/backend/internal/modules/payments/application/settlement.go)
+[settlement/access projection](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/backend/internal/modules/payments/application/settlement.go)
 with [evidence](docs-backend-evidence-payments-PAY-10.md), and PAY-11
-[Stripe lifecycle/portal](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bbd96568180563ced975b96f8f89f7a3c242522e/backend/internal/modules/payments/application/lifecycle.go)
+[Stripe lifecycle/portal](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/backend/internal/modules/payments/application/lifecycle.go)
 with [evidence](docs-backend-evidence-payments-PAY-11.md), and PAY-12
-[Pix Automático](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bbd96568180563ced975b96f8f89f7a3c242522e/backend/internal/modules/payments/application/pix_auto.go)
+[Pix Automático](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/backend/internal/modules/payments/application/pix_auto.go)
 with [evidence](docs-backend-evidence-payments-PAY-12.md), and PAY-13
-[provider-owned cycles](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bbd96568180563ced975b96f8f89f7a3c242522e/backend/internal/modules/payments/application/pix_auto_cycles.go)
+[provider-owned cycles](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/backend/internal/modules/payments/application/pix_auto_cycles.go)
 with [evidence](docs-backend-evidence-payments-PAY-13.md), and PAY-14
-[cross-provider switch fence](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bbd96568180563ced975b96f8f89f7a3c242522e/backend/internal/modules/payments/application/switch.go)
+[cross-provider switch fence](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/backend/internal/modules/payments/application/switch.go)
 with [evidence](docs-backend-evidence-payments-PAY-14.md), and PAY-15
-[billing exits](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bbd96568180563ced975b96f8f89f7a3c242522e/backend/internal/modules/payments/application/billing_exit.go)
+[billing exits](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/backend/internal/modules/payments/application/billing_exit.go)
 with [evidence](docs-backend-evidence-payments-PAY-15.md), and PAY-16
-[refunds/disputes](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bbd96568180563ced975b96f8f89f7a3c242522e/backend/internal/modules/payments/application/refund.go)
+[refunds/disputes](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/backend/internal/modules/payments/application/refund.go)
 with [evidence](docs-backend-evidence-payments-PAY-16.md), are local only. The
 checklist owns dependencies, steps, risk checks, shared-path coordination,
 evidence and commit topic.
@@ -3905,3 +3905,81 @@ Front B — public static consultation and operational handoff:
 Local data, static-artifact and real-preview gates are distinct. A completed
 plan/build or a 16 GB host does not prove thousands of concurrent users, current
 legal status, national coverage, enabled ingestion, public deployment or G09.
+
+
+## Individual app-driver suite — DRV (planning, 2026-10-26)
+
+[Complete DRV-00–35 execution plan](docs-planning-DRIVER_SUITE_EXECUTION_PLAN.md)
+and [selected product contract](docs-product-DRIVER_SUITE_CONTRACT.md): 36 phases,
+108 bounded tasks. Owner confirmed the professional suite remains Premium.
+Reuse PRM/MEX/EE ledger/metrics/cloud and MAP ports; first repair km/metres and
+financial display, then add private shifts/earnings/distance/cost allocation,
+manual and explicitly initiated GPS work, maintenance/goals/reports/import,
+real backend/mobile/privacy/performance/field acceptance and protected delivery.
+No runtime, sale, platform API, device, VPS, public release or integration was
+executed by creating this plan. Existing PAY/ESP/MAP obligations stay with their
+owning fronts; no raw GPS cloud inclusion or passenger data is introduced.
+
+Driver foundation execution checkpoint (2026-10-26): DRV-00–02 are
+LOCAL_DONE / INTEGRATION_PENDING; [DRV-02 acceptance](docs-backend-evidence-driver-suite-DRV-02.md)
+records real legacy review, unchanged financial corpus and explicit test-only
+earnings/time reference checks. At that initial checkpoint, DRV-03–35 remained planned; the later source
+continuation below supersedes that phase state. Full hosted/mobile driver
+journeys and live GPS remain future scope; local foundation acceptance is not suite delivery or production
+certification. Other construction fronts are preserved.
+
+Driver-only continuation (2026-10-26): DRV-03–07 are LOCAL_DONE /
+INTEGRATION_PENDING: exact earnings/results, clock-safe shifts, distinct
+distance/quality, dated cost allocation and actual private earnings persistence.
+[Batch acceptance](docs-backend-evidence-driver-suite-DRV-03-07_ACCEPTANCE.md)
+records PostGIS/Kotlin/Android checks and the inherited global coverage failure
+(pure dev 80.31%, batch 81.81%, unchanged minimum 90%; owned driver 93.48%).
+Delivery targets only driver PR #152 → dev, preserving other construction
+fronts. No main merge, public endpoint, driver hub, live GPS collector, signed
+cloud activation or production claim. DRV-11 is LOCAL_DONE / INTEGRATION_PENDING at behavior `470e1d26`;
+[evidence](docs-backend-evidence-driver-suite-DRV-11.md) records revisioned
+projections, private HTTP/snapshots, owner cursors and feature-gated worker
+cleanup. DRV-12 is LOCAL_DONE / INTEGRATION_PENDING at behavior `69bdb374`;
+[evidence](docs-backend-evidence-driver-suite-DRV-12.md) records the signed HTTP
+earning/shift/cost/report journey, restart/stale/erasure checks. DRV-13 is LOCAL_DONE / INTEGRATION_PENDING at behavior `062a4030`;
+[evidence](docs-backend-evidence-driver-suite-DRV-13.md) records Room schema 29,
+28→29 migration, transactional owner/origin state, restart and A/B/guest
+isolation on an owned API35 emulator. DRV-14 is LOCAL_DONE / INTEGRATION_PENDING at behavior `72f8bd46`;
+[evidence](docs-backend-evidence-driver-suite-DRV-14.md) records the durable
+outbox/leases/backoff and shared Go→Kotlin wire fixtures on an owned API35
+emulator. DRV-15 is LOCAL_DONE / INTEGRATION_PENDING at behavior `24aa536a`;
+[evidence](docs-backend-evidence-driver-suite-DRV-15.md) records explicit
+driver-dataset consent, two-device sync/restore, conflicts, foreign refusal and
+erasure-epoch snapshot purge on real PostGIS. DRV-16 is LOCAL_DONE / INTEGRATION_PENDING at behavior `d1db75ab`;
+[evidence](docs-backend-evidence-driver-suite-DRV-16.md) records the mobile
+driver hub, Premium/offline/lapse/signed-out states, retained-data actions and
+four-tab navigation regression on an owned API35 emulator. DRV-17 is LOCAL_DONE / INTEGRATION_PENDING at behavior `24c85e5a`;
+[evidence](docs-backend-evidence-driver-suite-DRV-17.md) records quick
+refuel/charge entry, separate charge fees, exact units and the existing
+consumption/energy unknown semantics on JVM and an owned API35 emulator.
+DRV-18–25 are IN_PROGRESS at behavior `757eb61f` (local shift/earnings/payout/cost, explicit GPS recorder, reconciliation, result, goals and maintenance). Break-even, coverage, reserve/vehicle reset, Compose/accessibility and real GPS/battery/field proof remain open; DRV-26–35 remain PLANNED.
+
+Durable movement continuation (2026-10-26): DRV-08 is LOCAL_DONE /
+INTEGRATION_PENDING at behavior `4026df2a`. [Evidence](docs-backend-evidence-driver-suite-DRV-08.md)
+records migration 000134, owner-fenced shift/version receipts, recovery gaps and
+aggregate distance observations, proven by 16 real disposable PostGIS adapter
+tests plus domain checks under `-race`. No HTTP, mobile, GPS, cloud or
+production admission is implied. DRV-09 is LOCAL_DONE / INTEGRATION_PENDING
+at behavior `9241b869`; [evidence](docs-backend-evidence-driver-suite-DRV-09.md)
+records versioned cost/maintenance persistence, exact ledger links and
+tombstone/epoch erasure, proven by 21 real PostGIS adapter tests plus driver
+domain checks under `-race`. DRV-10 is LOCAL_DONE / INTEGRATION_PENDING at
+behavior `0c98c0b4`; [evidence](docs-backend-evidence-driver-suite-DRV-10.md)
+records signed command/principal checks, transactional capability lapse,
+retained reads, versioned reconciliation decisions and cancellation/rollback,
+proven by 24 real PostGIS adapter tests plus application/domain checks under
+`-race`. HTTP/identity wiring and report consumption remain future work.
+DRV-11 is LOCAL_DONE / INTEGRATION_PENDING at behavior `470e1d26`;
+[evidence](docs-backend-evidence-driver-suite-DRV-11.md) records revisioned
+projections, private HTTP/snapshots, owner cursors and feature-gated worker
+cleanup. DRV-12 is LOCAL_DONE / INTEGRATION_PENDING at behavior `69bdb374`;
+[evidence](docs-backend-evidence-driver-suite-DRV-12.md) records the signed HTTP
+earning/shift/cost/report journey, restart/stale/erasure checks. DRV-13 is LOCAL_DONE / INTEGRATION_PENDING at behavior `062a4030`;
+[evidence](docs-backend-evidence-driver-suite-DRV-13.md) records Room schema 29,
+28→29 migration, transactional owner/origin state, restart and A/B/guest
+isolation on an owned API35 emulator. DRV-14–35 remain PLANNED.

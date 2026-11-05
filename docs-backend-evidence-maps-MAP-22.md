@@ -42,7 +42,7 @@ its viewport on actual graphics readiness.
    non-interpolation sentinel. The actual native 1.7 km fixture must contain more
    than two and fewer than 5,000 original junctions. The failed run is not accepted.
 3. Actual native INFO diagnostics exposed route checkpoints. Rebuilt both release
-   ABIs with [private-diagnostics.patch](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bbd96568180563ced975b96f8f89f7a3c242522e/maps/engine/upstream/private-diagnostics.patch),
+   ABIs with [private-diagnostics.patch](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/maps/engine/upstream/private-diagnostics.patch),
    suppressing native/Java payloads and native assertion fallback contents.
    No exception or user-location text enters SDK logcat/file sinks. This does not
    disable checks/aborts or replace route error codes. The host does not log fixes.
@@ -65,13 +65,13 @@ its viewport on actual graphics readiness.
   OSM source way 125539246 (Rua Barão do Serro Azul, oneway=yes) requires a reverse
   detour rather than driving the wrong way. Its admitted source.o5m SHA-256 is
   `6a4304dfcf397a454ee1590199fab62c470d62486e9f2962af6f06fbc502b137`.
-- [Rendered actual route](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bbd96568180563ced975b96f8f89f7a3c242522e/docs/backend/evidence/maps/MAP-22/native-route.png), after native camera settles
+- [Rendered actual route](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/docs/backend/evidence/maps/MAP-22/native-route.png), after native camera settles
   at Curitiba street scale. The no-package banner is correct for this controlled
   fixture: maps were preseeded privately for a runtime proof, not admitted into
   the app's signed-distribution Room registry. Production distribution is unchanged.
 - Independent complete-neighbor profile: official series 2026.06.28 / data version
   261004 East + West Paraná, sizes and SHA-1 checked against countries.txt at
-  source 4587b8ad; SHA-256 and URLs in [fixture receipt](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bbd96568180563ced975b96f8f89f7a3c242522e/docs/backend/evidence/maps/MAP-22/neighbor-fixtures.json).
+  source 4587b8ad; SHA-256 and URLs in [fixture receipt](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/docs/backend/evidence/maps/MAP-22/neighbor-fixtures.json).
   The actual offline Curitiba -> Guarapuava route crosses both regional files.
   After cancelling and suspending readers, withdrawing West refuses and names
   Parana_West; restoration succeeds in `finally`. PASS. Files are not shipped or
@@ -80,7 +80,7 @@ its viewport on actual graphics readiness.
 - Source builder/auditor PASS separately for ARM64 and ARMv7; merged AAR and all
   215 source components admitted, 193 pinned submodules clean, 0 unresolved licenses/
   endpoints. Resources/notice gates and original source pin remain unchanged.
-  [Exact two-ABI receipt](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bbd96568180563ced975b96f8f89f7a3c242522e/docs/backend/evidence/maps/MAP-22/native-build.json); updated vendored input/source
+  [Exact two-ABI receipt](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/docs/backend/evidence/maps/MAP-22/native-build.json); updated vendored input/source
   offer/SBOM and deterministic builder apply both recorded patches. 16 KB ARM64
   LOAD alignment preserved. Thirteen provisioning-tool tests PASS. ARM32 runtime
   regression and clean-source comparison are separate evidence; neither is

@@ -5,8 +5,8 @@ Date: 2026-10-24. Task: PAY-02.
 Owner: [payment plan](docs-planning-STRIPE_ASAAS_PAYMENT_PLAN.md).
 Sources: [provider register](docs-planning-STRIPE_ASAAS_PROVIDER_REGISTER.md).
 Evidence: [PAY-02](docs-backend-evidence-payments-PAY-02.md).
-Fixtures: [Stripe v87](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bbd96568180563ced975b96f8f89f7a3c242522e/contracts/testdata/payments/stripe-contracts-v1.json),
-[Asaas v3](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bbd96568180563ced975b96f8f89f7a3c242522e/contracts/testdata/payments/asaas-contracts-v1.json).
+Fixtures: [Stripe v87](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/contracts/testdata/payments/stripe-contracts-v1.json),
+[Asaas v3](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/contracts/testdata/payments/asaas-contracts-v1.json).
 
 This record admits the exact provider contracts, pinned client versions, auth
 rules, event/status mappings and retry limitations used by local implementation.

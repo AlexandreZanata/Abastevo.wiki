@@ -9,13 +9,13 @@ Retained before the local engine acceptance.
   IN_PROGRESS / ENGINE_GATE_PARTIAL; MAP-15 and MAP-16 LOCAL_DONE /
   INTEGRATION_PENDING; MAP-17 next but still gated by ENGINE_GATE. Local commits
   dc3282fb..8b5a3a21 on `codex/map-ev-implementation` (base `721582b8`); tree
-  clean, no push/PR/merge. [MAP-08](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bbd96568180563ced975b96f8f89f7a3c242522e/docs/planning/backend/evidence/maps/MAP-08.md),
-  [MAP-09](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bbd96568180563ced975b96f8f89f7a3c242522e/docs/planning/backend/evidence/maps/MAP-09.md),
-  [MAP-10](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bbd96568180563ced975b96f8f89f7a3c242522e/docs/planning/backend/evidence/maps/MAP-10.md),
-  [MAP-11](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bbd96568180563ced975b96f8f89f7a3c242522e/docs/planning/backend/evidence/maps/MAP-11.md),
-  [MAP-12](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bbd96568180563ced975b96f8f89f7a3c242522e/docs/planning/backend/evidence/maps/MAP-12.md),
-  [MAP-13](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bbd96568180563ced975b96f8f89f7a3c242522e/docs/planning/backend/evidence/maps/MAP-13.md),
-  [MAP-14](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bbd96568180563ced975b96f8f89f7a3c242522e/docs/planning/backend/evidence/maps/MAP-14.md).
+  clean, no push/PR/merge. [MAP-08](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/docs/planning/backend/evidence/maps/MAP-08.md),
+  [MAP-09](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/docs/planning/backend/evidence/maps/MAP-09.md),
+  [MAP-10](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/docs/planning/backend/evidence/maps/MAP-10.md),
+  [MAP-11](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/docs/planning/backend/evidence/maps/MAP-11.md),
+  [MAP-12](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/docs/planning/backend/evidence/maps/MAP-12.md),
+  [MAP-13](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/docs/planning/backend/evidence/maps/MAP-13.md),
+  [MAP-14](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/docs/planning/backend/evidence/maps/MAP-14.md).
   MAP-12: Ed25519 signed distribution envelope, pinned public keys, immutable
   package IDs, Range/ETag, config pairing, OpenAPI and actual API proof.
   MAP-13 DATA_GATE: real Rust registry→Go/PostGIS→HTTP→Kotlin codec, native
@@ -48,7 +48,7 @@ Retained before the local engine acceptance.
   36, 4 KB pages) with the release AAR inside an isolated `mapProbe` variant:
   render, pan, double-tap zoom, 38-result offline search, 1.6 km/288 s offline
   route and overlay UUID selection all worked; rotation recreated the surface
-  and repainted. Evidence: [MAP-14](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bbd96568180563ced975b96f8f89f7a3c242522e/docs/planning/backend/evidence/maps/MAP-14.md).
+  and repainted. Evidence: [MAP-14](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/docs/planning/backend/evidence/maps/MAP-14.md).
   The prior blank screen was caused by unreadable adb-created external map
   files; the probe used internal `files/261004` data. Overlay KML now starts
   with the XML declaration and escapes titles, fixing `Could not parse KML`.
@@ -102,11 +102,11 @@ Retained before the local engine acceptance.
   `am instrument`.
   Local commits only; no push/PR/merge, deploy, Play, production or
   RELEASE_CERTIFIED claim.
-  Build recovery: [MAP-14 T03](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bbd96568180563ced975b96f8f89f7a3c242522e/docs/planning/backend/evidence/maps/MAP-14_BUILD_RECOVERY.md)
+  Build recovery: [MAP-14 T03](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/docs/planning/backend/evidence/maps/MAP-14_BUILD_RECOVERY.md)
   resolves the manual-linker/hybrid-AAR blocker. Actual arm64/API-26 release AAR
   35,160,271 bytes; stripped core 14,675,096 bytes; app release 69,881,875 bytes
   (66.64 MiB), 80 MiB gate and APK/64-bit ELF alignment PASS. No new native
-  execution or full ENGINE_GATE acceptance. [Resume](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bbd96568180563ced975b96f8f89f7a3c242522e/docs/planning/history/MAP_EV_RESUME.md) records
+  execution or full ENGINE_GATE acceptance. [Resume](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/docs/planning/history/MAP_EV_RESUME.md) records
   remaining tasks, the existing native Ed25519 implementation direction and
   prior DATA_GATE/distribution review obligations. Next: T06 dense-OSM
   disambiguation/native map artwork/native 48 dp target; T07 legal sign-off,

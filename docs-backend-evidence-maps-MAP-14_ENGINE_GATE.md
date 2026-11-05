@@ -63,9 +63,9 @@ replace complete SDK snapshots rather than concatenating intermediate results.
 Upstream `4587b8ad4d12c9f59982709fdaf03cc925948827`; 193 clean pinned
 submodules; JDK 21; NDK `28.2.13676358`; CMake `3.22.1`; minSdk 26.
 The source/tool/resource hashes and final measured APK are in
-[acceptance.json](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bbd96568180563ced975b96f8f89f7a3c242522e/docs/backend/evidence/maps/map14-final/acceptance.json),
-[APK verification](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bbd96568180563ced975b96f8f89f7a3c242522e/docs/backend/evidence/maps/map14-final/apk-verification.json) and
-[fresh comparison](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bbd96568180563ced975b96f8f89f7a3c242522e/docs/backend/evidence/maps/map14-final/fresh-comparison.json).
+[acceptance.json](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/docs/backend/evidence/maps/map14-final/acceptance.json),
+[APK verification](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/docs/backend/evidence/maps/map14-final/apk-verification.json) and
+[fresh comparison](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/docs/backend/evidence/maps/map14-final/fresh-comparison.json).
 [Repeat the exact runtime proof](docs-backend-evidence-maps-map14-final-REPEAT_RUNTIME.md).
 
 The accepted local candidate is recorded in the receipt, outside Git and `/tmp`.

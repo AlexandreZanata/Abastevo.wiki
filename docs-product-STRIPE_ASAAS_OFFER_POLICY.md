@@ -4,7 +4,7 @@ Status: POLICY_FROZEN / CATALOG_UNRESOLVED / PRODUCTION_SALES_DISABLED.
 Date: 2026-10-24. Task: PAY-01.
 Owner: [payment plan](docs-planning-STRIPE_ASAAS_PAYMENT_PLAN.md).
 Rules: [B-BR-PAY-01–24 and BUC-PAY-01–10](docs-product-STRIPE_ASAAS_PAYMENT_CONTRACT.md).
-Golden cases: [offer-policy-v1.json](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bbd96568180563ced975b96f8f89f7a3c242522e/contracts/testdata/payments/offer-policy-v1.json).
+Golden cases: [offer-policy-v1.json](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/contracts/testdata/payments/offer-policy-v1.json).
 
 This policy freezes the technical offer and paid-through envelope needed by the
 payment implementation. It does **not** approve a commercial price, tax/fiscal
@@ -200,7 +200,7 @@ alone closes these gates.
 
 ## Golden acceptance cases
 
-[offer-policy-v1.json](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bbd96568180563ced975b96f8f89f7a3c242522e/contracts/testdata/payments/offer-policy-v1.json)
+[offer-policy-v1.json](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/contracts/testdata/payments/offer-policy-v1.json)
 contains synthetic, versioned cases for: month-end/leap anchors, early and late
 renewal, zero grace boundaries, partial/cumulative/full refunds, pending dispute
 vs confirmed chargeback, duplicate/excess settlement, amount mismatch, method

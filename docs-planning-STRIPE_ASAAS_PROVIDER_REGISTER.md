@@ -5,8 +5,8 @@ Owner: [payment plan](docs-planning-STRIPE_ASAAS_PAYMENT_PLAN.md), PAY-01/02/21.
 
 PAY-02 froze the local provider contracts in
 [provider admission v1](docs-planning-STRIPE_ASAAS_PROVIDER_ADMISSION.md), with synthetic
-fixtures for [Stripe v87](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bbd96568180563ced975b96f8f89f7a3c242522e/contracts/testdata/payments/stripe-contracts-v1.json)
-and [Asaas v3](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bbd96568180563ced975b96f8f89f7a3c242522e/contracts/testdata/payments/asaas-contracts-v1.json).
+fixtures for [Stripe v87](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/contracts/testdata/payments/stripe-contracts-v1.json)
+and [Asaas v3](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/contracts/testdata/payments/asaas-contracts-v1.json).
 Selected: Stripe Go `v87.0.0`/API `2026-09-30.endive` and an Asaas v3 `net/http`
 client (no vendor Go SDK). No provider account, credential, actual webhook,
 eligibility or live transaction was configured/validated; account-specific proof

@@ -9,7 +9,7 @@ Depends EE-27–29 and existing runbooks, not completed MEX-38.
 
 ## Manifest
 
-[EE-30-MANIFEST.json](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/bbd96568180563ced975b96f8f89f7a3c242522e/docs/backend/evidence/ev-support/EE-30-MANIFEST.json) pins the tested code head
+[EE-30-MANIFEST.json](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/docs/backend/evidence/ev-support/EE-30-MANIFEST.json) pins the tested code head
 `887d5a71`, the current append-only migration `000120`, Room 25, the
 OpenAPI/profile/EV vector hashes, the private prepared-artifact hashes
 and census (OCM 1,298/2,089; PBE 181; enforcement 244,247), feature
