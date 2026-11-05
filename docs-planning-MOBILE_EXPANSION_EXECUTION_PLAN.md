@@ -3,7 +3,7 @@
 **Selected EV amendment, 2026-10-20:** the requested
 [full EV/hybrid extension](docs-planning-EV_FULL_SUPPORT_EXECUTION_PLAN.md) and
 [source qualification research](docs-planning-EV_SOURCE_RESEARCH.md) are part of this combined
-target. Read its section 4 and [dependency map](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/docs/planning/EV_MEX_DEPENDENCIES.json) before
+target. Read its section 4 and [dependency map](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/99f218303462287ad0d2122e065fa9d9759314ee/docs/planning/EV_MEX_DEPENDENCIES.json) before
 vehicle/ledger/sync schema or UI work. Add EE-00–31 without renumbering MEX;
 77 combined execution units include one conditional operator-access unit.
 [EV rules](docs-product-EV_SUPPORT_CONTRACT.md), [combined prompt](docs-planning-EV_SUPPORT_EXECUTION_PROMPT.md).
@@ -703,4 +703,4 @@ Canonical owners:
   [financial method](docs-product-PREMIUM_FINANCIAL_METHOD.md), [source policy](docs-product-PREMIUM_SOURCE_POLICY.md).
 - [FQ plan](docs-planning-FUEL_QUALITY_IMPLEMENTATION_PLAN.md), [E1 read evidence](docs-backend-evidence-fuel-quality-FQ07R6E1_SCOPED_COMPANY_READS.md).
 - [OPT-A](docs-planning-HOME_OFFLINE_EFFICIENCY_PLAN.md), [A–D master](docs-planning-APP_CONSOLIDATION_PLAN.md).
-- [Delivery workflow](docs-planning-DELIVERY_WORKFLOW.md), [test strategy](docs-backend-TEST_STRATEGY.md), [backend commands](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/backend/README.md).
+- [Delivery workflow](docs-planning-DELIVERY_WORKFLOW.md), [test strategy](docs-backend-TEST_STRATEGY.md), [backend commands](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/99f218303462287ad0d2122e065fa9d9759314ee/backend/README.md).

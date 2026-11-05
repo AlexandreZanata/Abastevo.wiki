@@ -11,7 +11,7 @@ Rules B-BR-EV-01/24; journeys BUC-EV-01/12.
 The maintainer selected four next combined units: MEX-03, EE-00, EE-01, EE-02.
 This unit is the scoped source inventory required before EV contracts. No runtime
 mutation, source admission, schema or provider activation follows from inventory.
-Risk: source integrity and duplicate ownership. [Hashes](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/docs/backend/evidence/ev-support/EE-00-inventory.json)
+Risk: source integrity and duplicate ownership. [Hashes](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/99f218303462287ad0d2122e065fa9d9759314ee/docs/backend/evidence/ev-support/EE-00-inventory.json)
 pin12 relevant current files and eight verified ancestor checkpoints. Maintained
 dev remains a2f8925c (retained in this head); primary foreign16 status entries and
 occupied worktrees remain untouched. The independent OPT cache branch is not

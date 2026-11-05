@@ -36,7 +36,7 @@ have a separate batch.
 - Cáceres — 1
 - Barra do Garças — 1
 
-The [reviewed regional data](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/data/src/main/resources/charging/mt-top10-pilot-v1.json)
+The [reviewed regional data](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/99f218303462287ad0d2122e065fa9d9759314ee/data/src/main/resources/charging/mt-top10-pilot-v1.json)
 contains the rank and population, WGS84 facility point, address, source links,
 and the precise population and boundary hashes. Its database offer is
 [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/). It credits

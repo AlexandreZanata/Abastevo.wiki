@@ -14,14 +14,14 @@ At 2026-11-03T12:40:23Z the charging catalog tables contain zero batches,
 zero places/groups and zero active reviewed/unresolved/rejected station links.
 Directory has 48,770 rows: 45,767 with a UF and 3,003 without one; 40,388 have a
 point. These are database station-row units, not a certified ANP or EV census.
-[Per-UF baseline](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/docs/backend/evidence/sna/staging-database-baseline-2026-11-03.json).
+[Per-UF baseline](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/99f218303462287ad0d2122e065fa9d9759314ee/docs/backend/evidence/sna/staging-database-baseline-2026-11-03.json).
 
 At 2026-11-03T13:45:55Z the active map generation is national-20261027,
 profile national-open-map-v1: input/accepted 66/66, no duplicates/quarantine.
 All 66 active assertions are OSM FUEL_STATION. There are zero active
 CHARGING_SITE or COMBINED_SITE overlay assertions and no linked-UF EV rows.
 The preceding 565-row generation is SUPERSEDED. Generation naming does not
-establish national coverage. [Sanitized aggregate receipt](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/docs/backend/evidence/evc/EVC-00-staging-overlays.json).
+establish national coverage. [Sanitized aggregate receipt](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/99f218303462287ad0d2122e065fa9d9759314ee/docs/backend/evidence/evc/EVC-00-staging-overlays.json).
 Native MWM embedded POIs were not counted; these facts describe the separately
 stored charging catalog/map overlay, not every object embedded in a native map.
 

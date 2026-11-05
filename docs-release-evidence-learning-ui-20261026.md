@@ -79,9 +79,9 @@ Publication: STAGING_DONE on 2026-10-26. Source UI commit `3981322e`.
   matches home and its Guias link opens the new hub. An initial cached
   guide response refreshed normally after the existing edge cache expired.
 
-[Guias screenshot](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/docs/release-evidence/learning-ui-20261026/guias-live.png),
-[Como usar screenshot](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/docs/release-evidence/learning-ui-20261026/como-usar-live.png),
-[Footer screenshot](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/docs/release-evidence/learning-ui-20261026/footer-live.png).
+[Guias screenshot](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/99f218303462287ad0d2122e065fa9d9759314ee/docs/release-evidence/learning-ui-20261026/guias-live.png),
+[Como usar screenshot](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/99f218303462287ad0d2122e065fa9d9759314ee/docs/release-evidence/learning-ui-20261026/como-usar-live.png),
+[Footer screenshot](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/99f218303462287ad0d2122e065fa9d9759314ee/docs/release-evidence/learning-ui-20261026/footer-live.png).
 
 The deployment is a static staging update authorized by the owner, not a
 G09 production release or an assertion that PR #155 has merged. Required

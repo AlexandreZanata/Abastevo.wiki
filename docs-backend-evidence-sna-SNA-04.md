@@ -143,7 +143,7 @@ negatives, failed-upgrade recovery and legacy assertion preservation. SQLc
 regeneration/vet, Go vet/staticcheck and API/worker/ops/station-load builds pass.
 Diff/secret review passes. No real station import, backfill or staging mutation.
 
-[Contract and CLI](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/contracts/station-prep/station-addresses-v4.md).
+[Contract and CLI](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/99f218303462287ad0d2122e065fa9d9759314ee/contracts/station-prep/station-addresses-v4.md).
 Next SNA-04C needs actual authorized station-source inputs and independent
 aggregate census verification. No qualifying national station input was found
 in the local checkout. The previous national-run receipts identify existing
@@ -193,7 +193,7 @@ raw `addr:*` components only from unique accepted exact-CNPJ fuel POI matches,
 verifies each CNPJ against the source tags (`ref:vatin`/`ref:CNPJ`), and binds the
 observed match date 2026-10-27. No contact tags, coordinates or raw extracts were
 copied. The 19 qualifying matches yield 17 address rows (two without a street).
-[Transfer receipt and source fingerprints](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/docs/backend/evidence/sna/SNA-04-cache-20261103.json).
+[Transfer receipt and source fingerprints](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/99f218303462287ad0d2122e065fa9d9759314ee/docs/backend/evidence/sna/SNA-04-cache-20261103.json).
 
 **Real result:** 45,688 current distinct stations in all 27 UFs. Before and after
 both have 45,687 ANP addresses and one municipality fallback in TO. All 17 OSM
@@ -203,7 +203,7 @@ from this cached OSM subset. RFB's cached 6,714 minimized records lack explicit
 active status, so none are admitted; CNEFE remains skipped for unverified reuse.
 The data does not establish that those sources cannot fill the remaining gap
 with different admitted inputs. Neither raw source matches nor personal data
-are included in the [national/per-UF census](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/docs/backend/evidence/sna/SNA-04-census-20261103.json).
+are included in the [national/per-UF census](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/99f218303462287ad0d2122e065fa9d9759314ee/docs/backend/evidence/sna/SNA-04-census-20261103.json).
 
 Baseline and enriched manifests are independently pinned in that census. The
 Go validator accepts both real artifacts fully in memory; the Rust preparation

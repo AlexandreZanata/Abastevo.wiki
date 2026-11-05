@@ -19,7 +19,7 @@ the physical Android map.
 The [IBGE estimate revised on 2026-10-29](https://ftp.ibge.gov.br/Estimativas_de_Populacao/Estimativas_2026/POP2026_20261029.pdf)
 has 142 Mato Grosso municipalities. Sort the MT rows by estimated
 population and select positions 11 through 20 after the first regional
-batch. The [versioned manifest](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/data/src/main/resources/charging/mt-next10-pilot-v1.json)
+batch. The [versioned manifest](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/99f218303462287ad0d2122e065fa9d9759314ee/data/src/main/resources/charging/mt-next10-pilot-v1.json)
 pins the population PDF and the municipality mesh and carries exact
 coordinates, reviewed names, addresses, access flags and source links.
 

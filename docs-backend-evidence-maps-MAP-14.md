@@ -5,7 +5,7 @@ Validation: PASS for the accepted local extraction matrix; see the current check
 Integration: NOT_INTEGRATED
 
 Current checkpoint: [MAP-14_ENGINE_GATE](docs-backend-evidence-maps-MAP-14_ENGINE_GATE.md) and its
-[hash-pinned acceptance receipt](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/docs/backend/evidence/maps/map14-final/acceptance.json) supersede the
+[hash-pinned acceptance receipt](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/99f218303462287ad0d2122e065fa9d9759314ee/docs/backend/evidence/maps/map14-final/acceptance.json) supersede the
 PARTIAL/deferred/owner-signoff statuses below. ARM32 acceptance is Vulkan; the
 failed OpenGL emulator configurations remain explicitly unaccepted.
 
@@ -244,12 +244,12 @@ MapProbe: selected=aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa
 ```
 
 The SurfaceFlinger producer queued the map SurfaceView at ~117–120 FPS during
-the interactive checks. Screenshot evidence is in [map14-phone/](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/docs/backend/evidence/maps/map14-phone):
-[render-curitiba.jpg](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/docs/backend/evidence/maps/map14-phone/render-curitiba.jpg),
-[overlay-pan.jpg](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/docs/backend/evidence/maps/map14-phone/overlay-pan.jpg),
-[zoom.jpg](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/docs/backend/evidence/maps/map14-phone/zoom.jpg),
-[landscape.jpg](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/docs/backend/evidence/maps/map14-phone/landscape.jpg) and
-[offline-airplane.jpg](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/docs/backend/evidence/maps/map14-phone/offline-airplane.jpg).
+the interactive checks. Screenshot evidence is in [map14-phone/](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/99f218303462287ad0d2122e065fa9d9759314ee/docs/backend/evidence/maps/map14-phone):
+[render-curitiba.jpg](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/99f218303462287ad0d2122e065fa9d9759314ee/docs/backend/evidence/maps/map14-phone/render-curitiba.jpg),
+[overlay-pan.jpg](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/99f218303462287ad0d2122e065fa9d9759314ee/docs/backend/evidence/maps/map14-phone/overlay-pan.jpg),
+[zoom.jpg](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/99f218303462287ad0d2122e065fa9d9759314ee/docs/backend/evidence/maps/map14-phone/zoom.jpg),
+[landscape.jpg](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/99f218303462287ad0d2122e065fa9d9759314ee/docs/backend/evidence/maps/map14-phone/landscape.jpg) and
+[offline-airplane.jpg](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/99f218303462287ad0d2122e065fa9d9759314ee/docs/backend/evidence/maps/map14-phone/offline-airplane.jpg).
 
 - Pan: a 500 ms swipe changed 61.97% of sampled pixels; both fuel/charging UUID
   labels stayed visible.
@@ -360,7 +360,7 @@ the `Information` symbol and label `ABASTEVO_CLUSTER:c2-1`; the fuel station
 rendered with the orange `Gas` symbol. The charging-only `ChargingStation`
 mapping is asserted by the KML test; it is not visible as an individual pin in
 the fixture capture because that marker is inside a cluster. Evidence image:
-[t06-clusters.jpg](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/docs/backend/evidence/maps/map14-phone/t06-clusters.jpg) (cropped to exclude an
+[t06-clusters.jpg](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/99f218303462287ad0d2122e065fa9d9759314ee/docs/backend/evidence/maps/map14-phone/t06-clusters.jpg) (cropped to exclude an
 unrelated user notification).
 
 Tests: **12** engine JVM tests PASS (KML declaration/escaping, icons/styles,
@@ -373,7 +373,7 @@ icon composition). Gradle's UTP install was blocked by
 `INSTALL_FAILED_USER_RESTRICTED`; the self-instrumenting test APK was installed
 with `adb install` and run with `am instrument`, 3/3 OK in 8.5 s. Clean-location
 cluster tap: `ABASTEVO_CLUSTER:c1-0`, 3 members. Evidence image:
-[t06-clean-cluster.jpg](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/docs/backend/evidence/maps/map14-phone/t06-clean-cluster.jpg).
+[t06-clean-cluster.jpg](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/99f218303462287ad0d2122e065fa9d9759314ee/docs/backend/evidence/maps/map14-phone/t06-clean-cluster.jpg).
 
 Known T06 limits:
 
@@ -446,7 +446,7 @@ Full record: [MAP-14_T07_AUDIT](docs-backend-evidence-maps-MAP-14_T07_AUDIT.md).
   deterministic tar SHA-256
   `c2d84594a4e32bc9f8d8909fc57c908fb8b579500d869a9f616764a491a401a8`) and a
   CycloneDX 1.5 SBOM with 219 components. Durable artifacts are committed under
-  [map14-t07/](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/docs/backend/evidence/maps/map14-t07): `THIRD_PARTY_NOTICES.md`, `sbom.cdx.json`,
+  [map14-t07/](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/99f218303462287ad0d2122e065fa9d9759314ee/docs/backend/evidence/maps/map14-t07): `THIRD_PARTY_NOTICES.md`, `sbom.cdx.json`,
   `audit.json` and `SOURCE_OFFER.md`.
 - Endpoint scan: 30 native URL hosts, **0 unclassified**; 10 upstream service
   hosts are `UPSTREAM_SERVICE_UNUSED`, 12 OSM/data/schema and 8
@@ -460,7 +460,7 @@ Full record: [MAP-14_T07_AUDIT](docs-backend-evidence-maps-MAP-14_T07_AUDIT.md).
   The Abastevo overlay is a separate database, not merged into the OSM data or
   relicensed as ODbL.
 - Patch reapplication/rollback is recorded in
-  [maps/engine/upstream/README.md](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/maps/engine/upstream/README.md);
+  [maps/engine/upstream/README.md](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/99f218303462287ad0d2122e065fa9d9759314ee/maps/engine/upstream/README.md);
   a changed SHA/ABI invalidates this audit and the T08 evidence.
 
 Remaining T07 work: human legal acceptance of the resolved licenses and ODbL

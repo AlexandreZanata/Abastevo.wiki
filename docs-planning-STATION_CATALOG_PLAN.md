@@ -126,7 +126,7 @@ Cost evidence records bytes/storage/CPU/network, allowed provider calls/quotas, 
 
 ## Test and delivery contract
 
-Every task declares B-BR-D/BUC-D, exact changed files, risk and executable commands at opening. Domain RED → GREEN → REFACTOR with fixed clocks/IDs. Critical SQL, jobs, privacy, account proof and lifecycle changes require immediate negative/failure/concurrency/real-PostGIS tests, not just phase exit. Use [TEST_STRATEGY](docs-backend-TEST_STRATEGY.md), [backend invocation/environment](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/backend/README.md), [CI_PLAN](docs-planning-CI_PLAN.md) and [DELIVERY_WORKFLOW](docs-planning-DELIVERY_WORKFLOW.md).
+Every task declares B-BR-D/BUC-D, exact changed files, risk and executable commands at opening. Domain RED → GREEN → REFACTOR with fixed clocks/IDs. Critical SQL, jobs, privacy, account proof and lifecycle changes require immediate negative/failure/concurrency/real-PostGIS tests, not just phase exit. Use [TEST_STRATEGY](docs-backend-TEST_STRATEGY.md), [backend invocation/environment](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/99f218303462287ad0d2122e065fa9d9759314ee/backend/README.md), [CI_PLAN](docs-planning-CI_PLAN.md) and [DELIVERY_WORKFLOW](docs-planning-DELIVERY_WORKFLOW.md).
 
 Existing command building blocks (choose relevant ones; new commands/packages must first be implemented and evidenced):
 

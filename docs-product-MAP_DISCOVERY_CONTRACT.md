@@ -6,10 +6,10 @@ projection. It does not authorize deployment, external feeds or source
 activation.
 
 Companions: [execution plan](docs-planning-MAP_EV_EXECUTION_PLAN.md),
-[phase registry](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/docs/planning/MAP_EV_PHASES.json),
+[phase registry](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/99f218303462287ad0d2122e065fa9d9759314ee/docs/planning/MAP_EV_PHASES.json),
 [source register](docs-planning-MAP_EV_SOURCE_REGISTER.md),
 [ADR-022](docs-adr-022-comaps-derived-native-map-engine.md) and
-[contract fixtures](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/contracts/testdata/map-discovery/cases-v1.json).
+[contract fixtures](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/99f218303462287ad0d2122e065fa9d9759314ee/contracts/testdata/map-discovery/cases-v1.json).
 
 ## Information products
 

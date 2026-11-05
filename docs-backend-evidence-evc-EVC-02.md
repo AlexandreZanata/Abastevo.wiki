@@ -219,8 +219,8 @@ Validation: PASS
 Integration: INTEGRATION_PENDING
 
 Tested parent ccc52734 plus this child. The new private
-[source format](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/contracts/ev/source-site-format-v1.md) and frozen
-[normalization profile](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/contracts/ev/normalization-profile-v1.json)
+[source format](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/99f218303462287ad0d2122e065fa9d9759314ee/contracts/ev/source-site-format-v1.md) and frozen
+[normalization profile](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/99f218303462287ad0d2122e065fa9d9759314ee/contracts/ev/normalization-profile-v1.json)
 bind both source pins, raw file inventory/hashes, resource profile and typed
 records. The native CLI refuses cap/profile overrides and production/staging
 contexts. The owner-only resource wrapper checks exact profile/format/required
@@ -238,7 +238,7 @@ is reproducible and private. No dependency added or lockfile changed. Diff and
 secret checks pass. No Go/SQL/API/UI operation, import/backfill or staging change.
 
 Corrected real preparation processed 363,988,420 PBF elements and all 1,298
-OCM country files. [Independent reconciliation](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/docs/backend/evidence/evc/EVC-02-reconciliation.json):
+OCM country files. [Independent reconciliation](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/99f218303462287ad0d2122e065fa9d9759314ee/docs/backend/evidence/evc/EVC-02-reconciliation.json):
 
 - OCM: 1,259 accepted source sites; 37 private and two planned excluded.
 - OSM: 400 charging + six combined source sites, 64 equipment-only objects;
@@ -254,11 +254,11 @@ OCM country files. [Independent reconciliation](https://github.com/AlexandreZana
   contact/comment/media field scan passes. Raw rows remain outside Git.
 
 Two corrected real executions are byte-identical for all five artifacts;
-[hashes](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/docs/backend/evidence/evc/EVC-02-reproducibility.json), manifest SHA-256
+[hashes](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/99f218303462287ad0d2122e065fa9d9759314ee/docs/backend/evidence/evc/EVC-02-reproducibility.json), manifest SHA-256
 f7b43d21a294d2a7552ac3b8abb2589ca246dd0ff581e4a494db935fea07f560.
-The accepted [replay receipt](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/docs/backend/evidence/evc/EVC-02-execution.json) measures 70.747 s, peak RSS
+The accepted [replay receipt](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/99f218303462287ad0d2122e065fa9d9759314ee/docs/backend/evidence/evc/EVC-02-execution.json) measures 70.747 s, peak RSS
 370,352,128 bytes and owned working disk 2,111,670,020 bytes, within frozen
-budgets. [Per-source/UF census](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/docs/backend/evidence/evc/EVC-02-uf-census.json) includes all 27 UFs and
+budgets. [Per-source/UF census](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/99f218303462287ad0d2122e065fa9d9759314ee/docs/backend/evidence/evc/EVC-02-uf-census.json) includes all 27 UFs and
 UNASSIGNED, with equipment explicitly separate. No cross-source quantity sum.
 
 Next: EVC-03 deterministic conflation, parent containment/aggregation and actual
@@ -295,7 +295,7 @@ new dependent work must bind normalization-profile-v2 / ev-normalization-v2.
 The stream format and input source pins remain compatible. Full Rust gate and
 16 offline Python groups pass; no dependency, SQL/API/staging/import change.
 
-Real [independent reconciliation](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/docs/backend/evidence/evc/EVC-02-v2-reconciliation.json) removed two
+Real [independent reconciliation](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/99f218303462287ad0d2122e065fa9d9759314ee/docs/backend/evidence/evc/EVC-02-v2-reconciliation.json) removed two
 out-of-extent source assertions: OCM 311700 and OSM node 11524381344. It repaired
 neither coordinate. OCM now has 1,258 source sites; OSM 399 charging + six combined
 source sites, 64 separate equipment records. All 1,775 decisions reconcile:
@@ -303,12 +303,12 @@ source sites, 64 separate equipment records. All 1,775 decisions reconcile:
 planned, two outside extent). The full OCM file-ID inventory still matches all
 decisions. All accepted points are inside the independently calculated IBGE
 extent; eleven OCM sites still lack a unique UF polygon match and remain
-UNASSIGNED, not nearest-state guesses. [Per-source UF census](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/docs/backend/evidence/evc/EVC-02-v2-uf-census.json).
+UNASSIGNED, not nearest-state guesses. [Per-source UF census](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/99f218303462287ad0d2122e065fa9d9759314ee/docs/backend/evidence/evc/EVC-02-v2-uf-census.json).
 
-Both corrected v2 real runs are [byte-identical](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/docs/backend/evidence/evc/EVC-02-v2-reproducibility.json)
+Both corrected v2 real runs are [byte-identical](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/99f218303462287ad0d2122e065fa9d9759314ee/docs/backend/evidence/evc/EVC-02-v2-reproducibility.json)
 for all five artifacts, manifest SHA-256
 61a0d64aaf2eda85dae247b3948a9d0df49a49baa1c019a83bab2bca1af4877b.
-Accepted [replay](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/docs/backend/evidence/evc/EVC-02-v2-execution.json): 118.780 s, peak RSS 370,384,896 bytes,
+Accepted [replay](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/99f218303462287ad0d2122e065fa9d9759314ee/docs/backend/evidence/evc/EVC-02-v2-execution.json): 118.780 s, peak RSS 370,384,896 bytes,
 working disk 2,111,667,977 bytes, within unchanged frozen resource limits. Native
 binary SHA and both profile identities are retained. Diff/secret review pass.
 No national raw rows/coordinates were committed. Continue EVC-03A2 from this

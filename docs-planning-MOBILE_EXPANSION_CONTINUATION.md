@@ -59,7 +59,7 @@ This file is continuation guidance, not additional execution authorization.
    be mocked away.
 5. Read the selected unit and linked rules; do not rerun the entire project for
    this audit. Relevant code/config/base changes invalidate affected evidence.
-   The [dependency JSON](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/docs/planning/EV_MEX_DEPENDENCIES.json) has no completion flags.
+   The [dependency JSON](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/99f218303462287ad0d2122e065fa9d9759314ee/docs/planning/EV_MEX_DEPENDENCIES.json) has no completion flags.
 
 ## Reuse and guardrails that must survive the handoff
 

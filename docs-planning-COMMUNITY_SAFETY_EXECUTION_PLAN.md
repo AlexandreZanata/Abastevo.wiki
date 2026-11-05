@@ -898,7 +898,7 @@ edge dependency, coordinated genuine-account behavior and compromised-device ris
 
 ## Test and evidence contract
 
-Use [TEST_STRATEGY](docs-backend-TEST_STRATEGY.md) and [backend commands](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/backend/README.md).
+Use [TEST_STRATEGY](docs-backend-TEST_STRATEGY.md) and [backend commands](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/99f218303462287ad0d2122e065fa9d9759314ee/backend/README.md).
 Select exact owning packages in CS00. Existing command building blocks:
 
 ```sh

@@ -96,7 +96,7 @@ input order, parent-assigned equipment capability, exact per-source quantity/
 power preservation, whole-source address selection, private/inactive refusal
 and a 300+300 sparse dataset with fewer than 3,000 candidate comparisons.
 
-The frozen [conflation profile](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/contracts/ev/conflation-profile-v1.json)
+The frozen [conflation profile](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/99f218303462287ad0d2122e065fa9d9759314ee/contracts/ev/conflation-profile-v1.json)
 records the reported-point haversine metric, numerical boundary tolerance,
 three-dimensional grid/candidate budget, edge ordering, source fields, hierarchy
 bounds and identity seed. Queue counts describe pairs; they are not site totals.
@@ -147,7 +147,7 @@ manifest SHA-256 `d3b5d0ab7b0b0b05933decd285d012a052210391c4f46ea10a93d2befb80f4
 The accepted input is normalized v2 SHA-256
 `61a0d64aaf2eda85dae247b3948a9d0df49a49baa1c019a83bab2bca1af4877b`.
 Replay: 0.311 s, 59,670,528 peak RSS bytes, 9,175,055 working bytes;
-all frozen budgets pass. [Measured receipt](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/docs/backend/evidence/evc/EVC-03-execution-20261103.json).
+all frozen budgets pass. [Measured receipt](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/99f218303462287ad0d2122e065fa9d9759314ee/docs/backend/evidence/evc/EVC-03-execution-20261103.json).
 
 The catalog contains **1,658 sites**: five two-source pairs, 400 OSM-only and
 1,253 OCM-only. There are three probable pairs, 38 socket-conflict pairs and no
@@ -163,9 +163,9 @@ identities and rounded distances match the indexed Rust output. A separate
 ray-crossing polygon implementation on the pinned IBGE malha reproduces every
 catalog per-UF count. All file hashes, unique one-to-one source consumption,
 record partitions and per-UF category sums reconcile.
-[Independent audit](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/docs/backend/evidence/evc/EVC-03-independent-audit-20261103.json).
+[Independent audit](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/99f218303462287ad0d2122e065fa9d9759314ee/docs/backend/evidence/evc/EVC-03-independent-audit-20261103.json).
 
-[Per-UF census](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/docs/backend/evidence/evc/EVC-03-census-20261103.json) covers 25 UFs with admitted sites;
+[Per-UF census](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/99f218303462287ad0d2122e065fa9d9759314ee/docs/backend/evidence/evc/EVC-03-census-20261103.json) covers 25 UFs with admitted sites;
 11 OCM-only sites remain UNASSIGNED. The dated OCM snapshot and missing OSM socket
 tags limit confirmation: 37 of 38 conflicts have no OSM connector groups, while
 one has disagreeing/unknown families. This is source catalog coverage, never a

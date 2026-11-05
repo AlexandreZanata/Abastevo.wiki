@@ -7,7 +7,7 @@ Scope authority: the user requested complete planning and two prepared map picto
 
 [Planning/asset validation](docs-planning-MAP_EV_PLAN_VALIDATION.md) records the checks actually performed.
 
-Canonical companions: [phase registry](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/docs/planning/MAP_EV_PHASES.json), [source register](docs-planning-MAP_EV_SOURCE_REGISTER.md), [execution prompt](docs-planning-MAP_EV_AGENT_PROMPT.md), [icons](docs-assets-map-icons-README.md).
+Canonical companions: [phase registry](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/99f218303462287ad0d2122e065fa9d9759314ee/docs/planning/MAP_EV_PHASES.json), [source register](docs-planning-MAP_EV_SOURCE_REGISTER.md), [execution prompt](docs-planning-MAP_EV_AGENT_PROMPT.md), [icons](docs-assets-map-icons-README.md).
 
 ## Product outcome and delivery boundaries
 

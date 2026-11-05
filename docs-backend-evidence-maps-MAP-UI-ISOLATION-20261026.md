@@ -63,9 +63,9 @@ Date: 2026-10-26
 - Manual phone flow: first Map entry shows the skeleton; ready map keeps the same
   bounds; Explore -> Map at ~0.18 s shows the already-rendered map, no skeleton and
   no previous-page ghost. Screenshots:
-  [skeleton](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/docs/backend/evidence/maps/map-ui-isolation-20261026/map-skeleton.png),
-  [ready](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/docs/backend/evidence/maps/map-ui-isolation-20261026/map-ready.png),
-  [instant return](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/docs/backend/evidence/maps/map-ui-isolation-20261026/map-tab-return.png).
+  [skeleton](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/99f218303462287ad0d2122e065fa9d9759314ee/docs/backend/evidence/maps/map-ui-isolation-20261026/map-skeleton.png),
+  [ready](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/99f218303462287ad0d2122e065fa9d9759314ee/docs/backend/evidence/maps/map-ui-isolation-20261026/map-ready.png),
+  [instant return](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/99f218303462287ad0d2122e065fa9d9759314ee/docs/backend/evidence/maps/map-ui-isolation-20261026/map-tab-return.png).
 
 ## Limits
 

@@ -34,12 +34,12 @@ behind the real phone when the adopted headline changes the desktop row height.
 - Final CSS: styles.b5b44ae8.css; JS: main.37b29769.js; store state: prelaunch.
 - Browser widths 320, 375, 390, 401, 768, 1024 and 1440: zero horizontal overflow,
   header controls inside content padding, phone contained, badges outside phone,
-  exactly one theme action icon. [Measurements](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/docs/assets/landing/sync-20261012/responsive.json).
+  exactly one theme action icon. [Measurements](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/99f218303462287ad0d2122e065fa9d9759314ee/docs/assets/landing/sync-20261012/responsive.json).
 - Desktop copy and stage have identical height at 1024 and 1440 (294.546875px).
 - Actual menu opening and link navigation/closure verified on mobile; Escape
   closure verified on desktop. Console warnings/errors: none.
-- [Desktop dark](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/docs/assets/landing/sync-20261012/desktop-dark.jpg), [desktop light](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/docs/assets/landing/sync-20261012/desktop-light.jpg),
-  [mobile light](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/docs/assets/landing/sync-20261012/mobile-light.jpg). Screenshots are browser previews.
+- [Desktop dark](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/99f218303462287ad0d2122e065fa9d9759314ee/docs/assets/landing/sync-20261012/desktop-dark.jpg), [desktop light](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/99f218303462287ad0d2122e065fa9d9759314ee/docs/assets/landing/sync-20261012/desktop-light.jpg),
+  [mobile light](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/99f218303462287ad0d2122e065fa9d9759314ee/docs/assets/landing/sync-20261012/mobile-light.jpg). Screenshots are browser previews.
 - `git diff --check`, repository secret scan and staged text-surface review: PASS.
 
 ## Delivery

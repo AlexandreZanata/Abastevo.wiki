@@ -40,7 +40,7 @@ The MAP-20 local acceptance downloaded the official ANP registry CSV, the
 2026-10-11..17 station survey XLSX and the Curitiba registry API response, and
 used the admitted OSM Curitiba PBF. Exact URLs, bytes, SHA-256, review method
 and the 62 reviewed/33 priced counts are in the
-[MAP-20 local receipt](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/docs/backend/evidence/maps/MAP-20-minimum-local-20261025/receipt.json).
+[MAP-20 local receipt](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/99f218303462287ad0d2122e065fa9d9759314ee/docs/backend/evidence/maps/MAP-20-minimum-local-20261025/receipt.json).
 This is **local proof only**: it does not admit ANP redistribution, does not
 authorize a public package/data offer and does not change `SRC-ANP` from
 `PENDING` for a production server artifact. The OSM package keeps ODbL-1.0

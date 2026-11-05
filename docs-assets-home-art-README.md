@@ -4,8 +4,8 @@ Generated with built-in ImageGen for the 2026-10-06 user-requested Home redesign
 The supplied Home mockup was a composition reference; the existing abastevo
 logo supplied the blue/emerald palette. No generated logo replaces the original.
 
-[Exact generation prompt](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/docs/assets/home-art/prompt.txt). The final runtime asset is
-[`home_community_hero.webp`](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/app/src/main/res/drawable-nodpi/home_community_hero.webp):
+[Exact generation prompt](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/99f218303462287ad0d2122e065fa9d9759314ee/docs/assets/home-art/prompt.txt). The final runtime asset is
+[`home_community_hero.webp`](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/99f218303462287ad0d2122e065fa9d9759314ee/app/src/main/res/drawable-nodpi/home_community_hero.webp):
 1672 × 941, 58,758 bytes. The generated PNG was encoded as WebP quality 86
 without resizing, cropping, compositing or other visual edits. The original
 generated PNG remains in the default Codex image-generation cache.

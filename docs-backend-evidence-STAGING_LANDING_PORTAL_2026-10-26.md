@@ -11,7 +11,7 @@ admission approved; ANP price/registry search exposed on staging noindex.
 - Source: `main` 4eeccfbf (PR #153 landing) + this branch; final images
   `abastevo-{api,worker}:stg-e3887d5c`. No new migration.
 - Web tier `abastevo-temp-web` (Caddy 2.10.2, NodePort 30251,
-  [`infra/caddy/staging-web.Caddyfile`](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/infra/caddy/staging-web.Caddyfile)):
+  [`infra/caddy/staging-web.Caddyfile`](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/99f218303462287ad0d2122e065fa9d9759314ee/infra/caddy/staging-web.Caddyfile)):
   landing at `/`, portal routes from the worker's verified release.
 - Edge nginx: `/v1/`, `/health/`, `/abastevo-dev-photos/` and the upload regex
   stay on the API; everything else goes to the web tier through a 60 s

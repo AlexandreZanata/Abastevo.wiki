@@ -1,7 +1,38 @@
 # Current execution state
 
+- STOREPRIV, 2026-11-05, LOCAL_DONE / INTEGRATION_PENDING on isolated
+  `codex/store-privacy-policy`, source commit `52fd6fd4` reconciled with main
+  `f7bec13f`. [Policy and store-readiness evidence](docs-release-evidence-STORE_PRIVACY_READINESS.md)
+  covers the canonical static privacy/deletion HTML, confirmed controller and
+  private contact, actual data/SDK/location/financial flows, Android document
+  links and browser-failure recovery. Final combined landing checks (82 tests),
+  Android assembly/lint (zero errors), isolated API-30 device tests (3), mobile
+  static/secret/diff checks pass. No search API or backend retention/auth change.
+  The owner declares Brazil as intended production hosting; providers/DPO,
+  rights-handling and every-copy purge/restore proof, final store declarations
+  and API-36/AAB publication remain release obligations. PR #195 was found
+  already merged remotely during this task; this task did not perform its merge.
+  Review PR and delivery exception are pending while dev carries the forum;
+  no privacy deployment, production certification or iOS implementation claimed.
+
+- ANDREL/Licensing, 2026-11-05, LOCAL_DONE / INTEGRATION_PENDING on isolated
+  `codex/phase-35-android-release-attribution` from main `972df4f4`.
+  [Behavior and acceptance](docs-release-evidence-ANDROID_AUTOMATED_RELEASE_ATTRIBUTION.md)
+  cover automatic signed Android APKs/versioning and Abastevo visible attribution.
+  The maintainer confirmed first-release key creation for GitHub Actions.
+  The key is preserved privately and encrypted in a main-only release environment;
+  20 release-rule tests, 79 landing tests, 50 admin tests, builds/static checks and
+  a signed 75.34-MiB APK smoke check passed. The owner clarified that official
+  distributions must have no creator-credit strip; the draft UI was removed.
+  Downstream visible-credit instructions and the owner exemption are documented.
+  The owner-exempt signed APK passed certificate/package/native/notices/80-MiB
+  checks and emulator startup; the phone was updated without clearing data.
+  Current-main checks are revalidated before signing and publication. Remote
+  PR/CI, protected integration and first GitHub release readback remain pending.
+  iOS remains deferred; internal staging artifacts do not certify production.
+
 - NAT monthly projection reuse, signed landing input and telemetry, 2026-11-05, LOCAL_DONE /
-  INTEGRATION_PENDING. [Runtime finding and regression](docs-backend-evidence-sna-NATIONAL_REFRESH_AND_PORTAL.md#signed-landing-search-input-continuity)
+  INTEGRATED through PR #194 as `972df4f4`. [Runtime finding and regression](docs-backend-evidence-sna-NATIONAL_REFRESH_AND_PORTAL.md#signed-landing-search-input-continuity)
   records the stable signed-build input, concurrent read-only probes and
   exact-RFB/full-CNPJ projection reuse across ANP editions. The DB-free monthly
   oneshot prepares names before completion; daily workers refuse a missing seed.
@@ -16,6 +47,10 @@
   `5bf9d08a`; its signed deployment is confirmed. National publication is pending
   resource-safe execution; interrupted attempts preserved the prior edition.
   Isolated main delivery was explicitly authorized while dev carries the forum.
+  Exact-head four-signal CI and local quick passed; wiki mirrors main as
+  `ecfafa9`. Physical Android confirmed primary trade/secondary legal name.
+  Complete national publication and monthly timer activation remain pending
+  the guarded VPS resource window; the admitted frozen edition is retained.
 
 - NAT national continuity and static fiscal discovery, 2026-11-05,
   LOCAL_DONE / INTEGRATION_PENDING. [Current evidence](docs-backend-evidence-sna-NATIONAL_REFRESH_AND_PORTAL.md)
@@ -195,7 +230,7 @@
 - Admin web visual alignment 2026-11-04: LOCAL_DONE / INTEGRATION_PENDING
   on maintained `dev` from `51638a80`. Login, accounts, contributors, stations,
   audit and the standalone fallback reuse the staging landing CSS, brand and
-  typography. [Presentation contract](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/admin-web/README.md#presentation-contract).
+  typography. [Presentation contract](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/99f218303462287ad0d2122e065fa9d9759314ee/admin-web/README.md#presentation-contract).
   Admin and landing typecheck/build/dist gates pass (50 and 76 tests). Chromium
   with synthetic API data passes at 1440, 390 and 320 px, including wrong-key
   feedback, account search and grant validation, station lookup, navigation and
@@ -514,7 +549,7 @@
   (`f5004a77`), PR stacked on #168. `scripts/tests/test-admin-staging.sh`
   (`set +x`, secrets only in env/memory/piped stdin, PASS-only output) run
   green (exit 0, 16 steps) against the local A4 stack on disposable PostGIS
-  with a memory-only test key. [Evidence](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/backend/evidence/admin/A5A-STAGING-LOCAL.md).
+  with a memory-only test key. [Evidence](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/99f218303462287ad0d2122e065fa9d9759314ee/backend/evidence/admin/A5A-STAGING-LOCAL.md).
   PR #171 with `--base codex/adm-a4-staff-roles`. Next: B2; A5b runs on real
   staging with B3.
 
@@ -526,7 +561,7 @@
   branch head; admin-web gate green (21/21); local integration proven
   against the fixed A4 backend on disposable PostGIS
   (approve/link/hide/assign/revoke/audit/logout, screenshots included).
-  [Evidence](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/backend/evidence/admin/B2-ADMIN-WEB.md). PR #172 with
+  [Evidence](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/99f218303462287ad0d2122e065fa9d9759314ee/backend/evidence/admin/B2-ADMIN-WEB.md). PR #172 with
   `--base codex/adm-b1-admin-web`. Next: B3 after user authorization
   (serving + staging need infra decisions).
 
@@ -538,7 +573,7 @@
   headers. Tested revision: branch head; `npm ci && typecheck && build &&
   check && test` green (17/17); local integration login→search→grant→
   revoke→logout proven against A4 backend on disposable PostGIS with
-  synthetic data and screenshots. [Evidence](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/backend/evidence/admin/B1-ADMIN-WEB.md).
+  synthetic data and screenshots. [Evidence](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/99f218303462287ad0d2122e065fa9d9759314ee/backend/evidence/admin/B1-ADMIN-WEB.md).
   PR #170 to `main`, merges only after #164. A1 reconciliation was published;
   remote integration remains pending.
 
@@ -551,7 +586,7 @@
   revision: branch head before the evidence commit; `go test -race ./...`
   133 ok / 0 fail, PostGIS staff/contributor/admin/entitlement/subscription/
   cmd/api integration 20 ok, `make quick-verify` ok (153s), secret scan clean.
-  [Evidence](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/backend/evidence/admin/A4-STAFF-ROLES.md). PR #168 with
+  [Evidence](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/99f218303462287ad0d2122e065fa9d9759314ee/backend/evidence/admin/A4-STAFF-ROLES.md). PR #168 with
   `--base codex/adm-a3-contributors`. Next: wait for review; A5 staging is
   deferred until the user authorizes staging access.
 
@@ -563,7 +598,7 @@
   trigger. Tested revision: branch head before the evidence commit;
   `go test -race ./...` 131 ok / 0 fail, PostGIS contributor/admin/
   entitlement/subscription/cmd/api integration 17 ok, `make quick-verify` ok
-  (41s), secret scan clean. [Evidence](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/backend/evidence/admin/A3-CONTRIBUTORS.md).
+  (41s), secret scan clean. [Evidence](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/99f218303462287ad0d2122e065fa9d9759314ee/backend/evidence/admin/A3-CONTRIBUTORS.md).
   PR #167 with `--base codex/adm-a2-granted-tiers`. Next: wait for review; do
   not start A4.
 
@@ -576,7 +611,7 @@
   before the evidence commit; `go test -race ./...` 128 ok / 0 fail,
   PostGIS admin+entitlement+subscription+cmd/api integration ok,
   `make quick-verify` ok (43s), secret scan clean.
-  [Evidence](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/backend/evidence/admin/A2-GRANTED-TIERS.md). PR #166 with
+  [Evidence](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/99f218303462287ad0d2122e065fa9d9759314ee/backend/evidence/admin/A2-GRANTED-TIERS.md). PR #166 with
   `--base codex/adm-a1-admin-auth`. Next: wait for review; do not start A3.
 
 - C1 app public contributors list 2026-10-27: LOCAL_DONE /
@@ -587,7 +622,7 @@
   branch head; domain 781 / data 629 / application 484 / app 561 unit
   tests, 0 failures; lint/assemble/androidTest-compile green;
   instrumented tests compile but need a device/CI run (attached device
-  refuses installs). [Evidence](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/backend/evidence/admin/C1-APP-CONTRIBUTORS.md).
+  refuses installs). [Evidence](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/99f218303462287ad0d2122e065fa9d9759314ee/backend/evidence/admin/C1-APP-CONTRIBUTORS.md).
   PR #173 to `main`. Next: C2 landing page, then C3 self-service.
 
 
@@ -598,7 +633,7 @@
   config/ops keygen and OpenAPI routes. Tested revision: branch head before
   the evidence commit; `go test -race ./...` 127 ok / 0 fail, PostGIS
   admin+cmd/api integration ok, `make quick-verify` ok (54s), secret scan
-  clean. [Evidence](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/backend/evidence/admin/A1-ADMIN-AUTH.md). PR #164 to
+  clean. [Evidence](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/99f218303462287ad0d2122e065fa9d9759314ee/backend/evidence/admin/A1-ADMIN-AUTH.md). PR #164 to
   `main`. Next: A2 from this head (stacked because PR #164 is unmerged).
 
 - CD-04 staging k3s executor 2026-10-27: LOCAL_DONE / INTEGRATION_PENDING.
@@ -1042,7 +1077,7 @@
   against the A3 user routes; client validators mirror CTB-03/08, server
   stays authoritative; 401/403/409/429 mapped distinctly; 8 locales.
   Tested revision: branch head; Android gate green, androidTest compiled
-  only (device refuses installs). [Evidence](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/backend/evidence/admin/C3-APP-SELF-SERVICE.md).
+  only (device refuses installs). [Evidence](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/99f218303462287ad0d2122e065fa9d9759314ee/backend/evidence/admin/C3-APP-SELF-SERVICE.md).
   PR #175 stacked on #174. Next: C4 staging check (blocked: staging lacks
   A1–A4).
 
@@ -1051,7 +1086,7 @@
   on C1. Static `/contribuidores/` shell + `contributors.ts` progressive
   enhancement (meta-gated API origin, textContent-only cards, CTB-08 link
   allowlist), per-path CSP, sitemap/llms entries. Tested revision: branch
-  head; landing gate green (69/69). [Evidence](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/backend/evidence/admin/C2-LANDING-CONTRIBUTORS.md).
+  head; landing gate green (69/69). [Evidence](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/99f218303462287ad0d2122e065fa9d9759314ee/backend/evidence/admin/C2-LANDING-CONTRIBUTORS.md).
   PR #174 stacked on #173. Next: C3 self-service.
 
 - CD-02 staging deploy planner 2026-10-27: LOCAL_DONE / INTEGRATION_PENDING.
@@ -1514,8 +1549,8 @@
   Stripe Go `v87.0.0`/API `2026-09-30.endive` (MIT, Go 1.24+, hosted Checkout +
   SDK raw-body webhooks) and an Asaas v3 `net/http` client (no vendor Go SDK;
   `access_token` API header, `asaas-access-token` webhook header). Synthetic
-  [Stripe](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/contracts/testdata/payments/stripe-contracts-v1.json) and
-  [Asaas](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/contracts/testdata/payments/asaas-contracts-v1.json) fixtures cover
+  [Stripe](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/99f218303462287ad0d2122e065fa9d9759314ee/contracts/testdata/payments/stripe-contracts-v1.json) and
+  [Asaas](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/99f218303462287ad0d2122e065fa9d9759314ee/contracts/testdata/payments/asaas-contracts-v1.json) fixtures cover
   endpoints, events, status maps, idempotency limits, Pix QR and provider-owned
   Pix Automático (`SUBSCRIPTION`, retry `NOT_ALLOWED`). No go.mod/go.sum,
   provider/runtime, credential or sale change; SDK installation remains PAY-06
@@ -1528,7 +1563,7 @@
   period, exact amount), refund/dispute/excess/switching rules and the
   provider-owned Pix Automático scheduler. Production prices remain UNRESOLVED
   (`1234` centavos is synthetic only); Enterprise is non-sellable and all three
-  channels stay OFF. [26-case golden fixture](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/contracts/testdata/payments/offer-policy-v1.json)
+  channels stay OFF. [26-case golden fixture](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/99f218303462287ad0d2122e065fa9d9759314ee/contracts/testdata/payments/offer-policy-v1.json)
   and [PAY-01 evidence](docs-backend-evidence-payments-PAY-01.md): period/access/
   refund/dispute/excess/switch/sale recomputation, diff, links and secret scan
   PASS. Additive shared edit to `PREMIUM_PRODUCT_CONTRACT.md`; no provider/
@@ -1824,11 +1859,11 @@
 - Map/EV execution 2026-10-24: MAP-00–07 LOCAL_DONE / INTEGRATION_PENDING;
   MAP-08 IN_PROGRESS/BLOCKED; engine spike PASS but adapter pending. Commits
   `34750fe1..5cf02a73` on maintained dev after `01c1f068`; no PR/merge/wiki.
-  [MAP-00](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/docs/planning/evidence/MAP-00.md), [MAP-01](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/docs/planning/evidence/MAP-01.md),
-  [MAP-02](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/docs/planning/evidence/MAP-02.md), [MAP-03](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/docs/planning/evidence/MAP-03.md),
-  [MAP-04](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/docs/planning/evidence/MAP-04.md), [MAP-05](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/docs/planning/evidence/MAP-05.md),
-  [MAP-06](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/docs/planning/evidence/MAP-06.md), [MAP-07](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/docs/planning/evidence/MAP-07.md),
-  [MAP-08](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/docs/planning/evidence/MAP-08.md), [engine spike](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/docs/planning/MAP-14_SPIKE.md).
+  [MAP-00](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/99f218303462287ad0d2122e065fa9d9759314ee/docs/planning/evidence/MAP-00.md), [MAP-01](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/99f218303462287ad0d2122e065fa9d9759314ee/docs/planning/evidence/MAP-01.md),
+  [MAP-02](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/99f218303462287ad0d2122e065fa9d9759314ee/docs/planning/evidence/MAP-02.md), [MAP-03](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/99f218303462287ad0d2122e065fa9d9759314ee/docs/planning/evidence/MAP-03.md),
+  [MAP-04](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/99f218303462287ad0d2122e065fa9d9759314ee/docs/planning/evidence/MAP-04.md), [MAP-05](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/99f218303462287ad0d2122e065fa9d9759314ee/docs/planning/evidence/MAP-05.md),
+  [MAP-06](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/99f218303462287ad0d2122e065fa9d9759314ee/docs/planning/evidence/MAP-06.md), [MAP-07](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/99f218303462287ad0d2122e065fa9d9759314ee/docs/planning/evidence/MAP-07.md),
+  [MAP-08](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/99f218303462287ad0d2122e065fa9d9759314ee/docs/planning/evidence/MAP-08.md), [engine spike](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/99f218303462287ad0d2122e065fa9d9759314ee/docs/planning/MAP-14_SPIKE.md).
   Contracts/goldens for POI/price/native manifest; OSM PBF nodes/ways/relations;
   exact ANP station facts; admitted OCM/PBE reuse; reviewed charging/station
   links and separate access points; electric handlers/ledger charge fixed.
@@ -1844,7 +1879,7 @@
 - Map minimum local acceptance 2026-10-25: **MINIMUM_MAP_GATE LOCAL_PASS /
   STAGING_PENDING / PRODUCTION_PENDING**, LOCAL_DONE / INTEGRATION_PENDING on
   `codex/map-ev-minimum-gate`. [Evidence](docs-backend-evidence-maps-MAP-20_MINIMUM_LOCAL_20261025.md),
-  [receipt](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/docs/backend/evidence/maps/MAP-20-minimum-local-20261025/receipt.json).
+  [receipt](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/99f218303462287ad0d2122e065fa9d9759314ee/docs/backend/evidence/maps/MAP-20-minimum-local-20261025/receipt.json).
   Real ANP registry (45,706 stations), real 2026-10-11..17 survey facts and the
   ANP Curitiba API were combined with admitted OSM geometry under exact
   address/number + ≤50 m review: 62 reviewed points and 33 exact priced
@@ -1888,7 +1923,7 @@
   **LOCAL_DONE / ENGINE_GATE_PASS / INTEGRATION_PENDING** on
   `codex/map-ev-implementation`, from `8e707b62` plus the checkpoint commit
   containing this record. [Current evidence](docs-backend-evidence-maps-MAP-14_ENGINE_GATE.md),
-  [acceptance receipt](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/docs/backend/evidence/maps/map14-final/acceptance.json),
+  [acceptance receipt](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/99f218303462287ad0d2122e065fa9d9759314ee/docs/backend/evidence/maps/map14-final/acceptance.json),
   [resume](docs-planning-MAP_EV_RESUME.md). MAP-15/16 local records remain; their retained
   integration gaps must be closed as engineering tasks, not owner decisions.
   Both ARM ABIs have byte-identical independent-checkout AAR/classes/core
@@ -1927,7 +1962,7 @@
 
 - Fuel/electric map planning 2026-10-24: PLANNING_LOCAL_DONE /
   IMPLEMENTATION_PLANNED, isolated from occupied checkouts at `b90a0cd1`.
-  [MAP-00–33](docs-planning-MAP_EV_EXECUTION_PLAN.md), [phase registry](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/docs/planning/MAP_EV_PHASES.json),
+  [MAP-00–33](docs-planning-MAP_EV_EXECUTION_PLAN.md), [phase registry](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/99f218303462287ad0d2122e065fa9d9759314ee/docs/planning/MAP_EV_PHASES.json),
   [rights/source register](docs-planning-MAP_EV_SOURCE_REGISTER.md), [agent prompt](docs-planning-MAP_EV_AGENT_PROMPT.md).
   User-requested data-first pipeline, commercial/open-only dependencies, CoMaps
   native proof gate, four-tab minimum map and later offline/EV journeys are scoped.
@@ -2219,7 +2254,7 @@
 
 - EE-04 2026-10-22: LOCAL_DONE / INTEGRATION_PENDING, parentc3de5c03. User-authorized OCM admission (open licenses 1/40/57). [Rust charging-location preparation](docs-backend-evidence-ev-support-EE-04.md): whole-Brazil snapshot (1,298 POIs, pinned commit, blob-verified, 1.8 MB) with license/PII analysis; profile amended to admitted; dependency-free Rust reader (places + connection groups, exact lexemes, frozen enums, assertion digests) plus prepare_charging CLI (4-file batch, deterministic, 0600/0700). Real-file acceptance matches independent oracle (3,387 units, zero PII, unique keys, byte-identical repeats); 174 Rust tests, fmt/clippy green, no new dependency. No vehicle/bridge/storage/activation.
 
-- Recent-main audit 2026-10-23: LOCAL_DONE / INTEGRATION_PENDING. [Independent review](docs-backend-evidence-reviews-RECENT_MAIN_PRS_AUDIT.md) and [acceptance](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/docs/backend/evidence/reviews/RECENT_MAIN_PRS_ACCEPTANCE.json). PR140–146 are actually merged through main `c3de5c03`; older per-phase pending notes below remain historical. Corrected guarded enforcement publication/live company reads, nullable geography, Android revocation/stale/detail/revision/filter handling and seven exact upgrade assertions; delivery guard now rejects enabled failed/incomplete CI even outside the required list. GitHub confirms PR142/145 merged with failed integration signals. Final local union116 Go packages/3287 outcomes, Kotlin644/390/477/410 (two existing data skips), Rust170, whole244247-row/two2443-page source traversal, security/static/build/lint PASS; domain90% gate repaired via behavioral default-event identity/clock tests (90.44%, no weakened gate). Changes isolated on `codex/audit-recent-main-prs`; preserve the other agent's occupied dev and primary changes. Next: reconcile this tested correction into maintained dev when its front is ready, then current-head protected delivery; no merge/deploy/activation/manual or production certification claimed.
+- Recent-main audit 2026-10-23: LOCAL_DONE / INTEGRATION_PENDING. [Independent review](docs-backend-evidence-reviews-RECENT_MAIN_PRS_AUDIT.md) and [acceptance](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/99f218303462287ad0d2122e065fa9d9759314ee/docs/backend/evidence/reviews/RECENT_MAIN_PRS_ACCEPTANCE.json). PR140–146 are actually merged through main `c3de5c03`; older per-phase pending notes below remain historical. Corrected guarded enforcement publication/live company reads, nullable geography, Android revocation/stale/detail/revision/filter handling and seven exact upgrade assertions; delivery guard now rejects enabled failed/incomplete CI even outside the required list. GitHub confirms PR142/145 merged with failed integration signals. Final local union116 Go packages/3287 outcomes, Kotlin644/390/477/410 (two existing data skips), Rust170, whole244247-row/two2443-page source traversal, security/static/build/lint PASS; domain90% gate repaired via behavioral default-event identity/clock tests (90.44%, no weakened gate). Changes isolated on `codex/audit-recent-main-prs`; preserve the other agent's occupied dev and primary changes. Next: reconcile this tested correction into maintained dev when its front is ready, then current-head protected delivery; no merge/deploy/activation/manual or production certification claimed.
 
 - MEX-27 2026-10-22: LOCAL_DONE / INTEGRATION_PENDING, parent69d584bb. User-authorized Android scope. [Station filters and timeline](docs-backend-evidence-mobile-expansion-MEX-27.md): modal filter sheet (UF/segment/kind with clear/apply), company/source-global date-descending timeline sections, preserved filters/pages, every selection hits the wire, no clean-filter inference; six ViewModel tests plus navigation regression PASS; app lint green with eight locales. No backend/Room/activation.
 
@@ -2237,7 +2272,7 @@
 
 - MEX-21 2026-10-22: LOCAL_DONE / INTEGRATION_PENDING, parent08495125. [Revalidation and conservative association](docs-backend-evidence-mobile-expansion-MEX-21.md): enforcement company linkage under the current-company policy reusing exact-CNPJ resolution; admitted records only (source-global records refused, not dropped); revision-scoped association tables (migration 000112, FK'd to enforcement records, sanctions table untouched) with sqlc ports; pure deterministic revalidator flagging unbind on retirement/succession/suspension and review-only rebound, restart-safe, no Directory writes, no fuzzy binding. Five unit tests plus PostGIS staging/withdrawal/Directory-untouched integration PASS; quality module, vet, staticcheck, sqlc vet/diff green. No publication/reads/HTTP, no activation.
 
-- MEX-20f 2026-10-22: LOCAL_DONE / INTEGRATION_PENDING, parent91d86a05. [Whole-source acceptance](docs-backend-evidence-mobile-expansion-MEX-20f.md), [aggregate](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/docs/backend/evidence/mobile-expansion/MEX-20f-acceptance.json): pinned244247 rows through image Rust→Go→worker→PostGIS, native replay and private full-file correction; every public field on two2443-page frozen traversals matches. Fresh independent/native census and whole-artifact privacy PASS; race203.7s and final valid-XML fixture54.4s, targeted runtime/static/secrets PASS. Four authorized units MEX-20c/d/e/f complete; source flags OFF and admission/production/Android obligations remain OWED. dev cumulative PR144 includes20b–f; next delivery current-head remote checks/guarded integration/wiki, no MEX-21 implementation in this batch.
+- MEX-20f 2026-10-22: LOCAL_DONE / INTEGRATION_PENDING, parent91d86a05. [Whole-source acceptance](docs-backend-evidence-mobile-expansion-MEX-20f.md), [aggregate](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/99f218303462287ad0d2122e065fa9d9759314ee/docs/backend/evidence/mobile-expansion/MEX-20f-acceptance.json): pinned244247 rows through image Rust→Go→worker→PostGIS, native replay and private full-file correction; every public field on two2443-page frozen traversals matches. Fresh independent/native census and whole-artifact privacy PASS; race203.7s and final valid-XML fixture54.4s, targeted runtime/static/secrets PASS. Four authorized units MEX-20c/d/e/f complete; source flags OFF and admission/production/Android obligations remain OWED. dev cumulative PR144 includes20b–f; next delivery current-head remote checks/guarded integration/wiki, no MEX-21 implementation in this batch.
 
 - MEX-20e 2026-10-22: LOCAL_DONE / INTEGRATION_PENDING, parente10af8bc. [Bounded native worker](docs-backend-evidence-mobile-expansion-MEX-20e.md): exact HTTPS resource/listing, existing source lease/private fetch, cleanup-before-publication,200MiB writer/bridge ceiling,120s runner, independent default-off flags and reserved queue kinds. Actual Rust/image-preparer→worker→PostGIS correction/replay/ack-loss/cleanup/dead-budget proofs PASS; affected race matrix, Rust170/fmt/clippy, static/vet and nonroot static image smoke PASS. Next MEX-20f full pinned source; no activation.
 

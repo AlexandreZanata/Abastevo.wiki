@@ -760,7 +760,9 @@
 - [docs-product-VEHICLE_REGISTRATION_POLICY](docs-product-VEHICLE_REGISTRATION_POLICY.md)
 - [docs-product-pilot-plan](docs-product-pilot-plan.md)
 - [docs-release-build](docs-release-build.md)
+- [docs-release-evidence-ANDROID_AUTOMATED_RELEASE_ATTRIBUTION](docs-release-evidence-ANDROID_AUTOMATED_RELEASE_ATTRIBUTION.md)
 - [docs-release-evidence-G09](docs-release-evidence-G09.md)
+- [docs-release-evidence-STORE_PRIVACY_READINESS](docs-release-evidence-STORE_PRIVACY_READINESS.md)
 - [docs-release-evidence-batch-p32-p33-closure](docs-release-evidence-batch-p32-p33-closure.md)
 - [docs-release-evidence-g09-historical-4ce5aaf](docs-release-evidence-g09-historical-4ce5aaf.md)
 - [docs-release-evidence-landing-redesign](docs-release-evidence-landing-redesign.md)
@@ -896,4 +898,4 @@
 - [docs-use-cases-uc-015-find-nearest-best-price-station](docs-use-cases-uc-015-find-nearest-best-price-station.md)
 - [docs-user-business-logic](docs-user-business-logic.md)
 
-_Source: AlexandreZanata/brazil-fuel-prices @ 972df4f48fef3c01c1b146e1f0c6e969024ce222_
+_Source: AlexandreZanata/brazil-fuel-prices @ 99f218303462287ad0d2122e065fa9d9759314ee_

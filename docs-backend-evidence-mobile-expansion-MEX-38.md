@@ -10,7 +10,7 @@ Depends MEX-37; owns PRM10/FQ-17 handoff only.
 ## Handoff
 
 The immutable source-ready candidate, config/schema/source/policy/
-license/census manifest is [EE-30-MANIFEST.json](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/docs/backend/evidence/ev-support/EE-30-MANIFEST.json).
+license/census manifest is [EE-30-MANIFEST.json](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/99f218303462287ad0d2122e065fa9d9759314ee/docs/backend/evidence/ev-support/EE-30-MANIFEST.json).
 It is a local acceptance artifact, not a deployment authorization.
 
 - Candidate code head: `887d5a71` (later Markdown-only commits).

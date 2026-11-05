@@ -35,10 +35,10 @@ current-company geography, source clocks/precision, coverage/unknown states,
 identity/counting, filter capabilities, cursor/cache guards and five Android
 journeys with reviewed Portuguese copy. Actual resources/screens remain later.
 
-[Planned schema](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/contracts/openapi/mobile-exploration-planned.json)
+[Planned schema](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/99f218303462287ad0d2122e065fa9d9759314ee/contracts/openapi/mobile-exploration-planned.json)
 has 20 components, zero paths and explicit runtime-pending status; live v1 is
-unchanged. [Shape examples](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/contracts/testdata/mobile-expansion/exploration-v1.json)
-contain 54 cases (26 valid, 28 rejected); [counting examples](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/contracts/testdata/mobile-expansion/counting-v1.json)
+unchanged. [Shape examples](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/99f218303462287ad0d2122e065fa9d9759314ee/contracts/testdata/mobile-expansion/exploration-v1.json)
+contain 54 cases (26 valid, 28 rejected); [counting examples](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/99f218303462287ad0d2122e065fa9d9759314ee/contracts/testdata/mobile-expansion/counting-v1.json)
 contain three cases. They distinguish highest observation/area mean, conditional
 prices, CNG M3/L, unknown fuel/schema, company/site claims, unavailable/null versus
 empty/zero, no-price stations, private-field rejection and actual source clocks.

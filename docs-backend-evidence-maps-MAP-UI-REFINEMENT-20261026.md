@@ -75,7 +75,7 @@ adb -s VKCQGAUCGYAMR4W4 shell am instrument -w \
   dark/200% font fixture cover the compact/expanded controls, source drafts,
   cancellation, icon/selectability of every fuel, all electric controls and
   pinned footer. Existing cluster/charging/source regressions remain intact.
-  [Native runner output](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/docs/backend/evidence/maps/map-ui-refinement-20261026/native-tests.txt).
+  [Native runner output](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/99f218303462287ad0d2122e065fa9d9759314ee/docs/backend/evidence/maps/map-ui-refinement-20261026/native-tests.txt).
 - Initial native run was 8/9: the inherited test tried to scroll the former
   horizontal parent, which is now the vertical scroll node itself. Removed that
   obsolete parent-scroll call; direct scroll-to-option, displayed/selected and
@@ -95,11 +95,11 @@ preferred SORRISO -> return. Community and Diesel S10 remain selected in the
 sheet, with Apply/Cancel still available. No different preferred city was saved.
 The native host remains behind the flow; browsing does not start GPS.
 
-- [Compact native map](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/docs/backend/evidence/maps/map-ui-refinement-20261026/map-compact.png).
-- [Grouped filters and all fuel icons](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/docs/backend/evidence/maps/map-ui-refinement-20261026/filters-dark.png).
-- [Standard state search](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/docs/backend/evidence/maps/map-ui-refinement-20261026/location-state-search.png).
-- [Standard municipality search](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/docs/backend/evidence/maps/map-ui-refinement-20261026/location-city-search.png).
-- [Drafts after returning from city search](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/docs/backend/evidence/maps/map-ui-refinement-20261026/filters-city-return.png).
+- [Compact native map](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/99f218303462287ad0d2122e065fa9d9759314ee/docs/backend/evidence/maps/map-ui-refinement-20261026/map-compact.png).
+- [Grouped filters and all fuel icons](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/99f218303462287ad0d2122e065fa9d9759314ee/docs/backend/evidence/maps/map-ui-refinement-20261026/filters-dark.png).
+- [Standard state search](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/99f218303462287ad0d2122e065fa9d9759314ee/docs/backend/evidence/maps/map-ui-refinement-20261026/location-state-search.png).
+- [Standard municipality search](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/99f218303462287ad0d2122e065fa9d9759314ee/docs/backend/evidence/maps/map-ui-refinement-20261026/location-city-search.png).
+- [Drafts after returning from city search](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/99f218303462287ad0d2122e065fa9d9759314ee/docs/backend/evidence/maps/map-ui-refinement-20261026/filters-city-return.png).
 
 Final debug APK SHA-256:
 `278e1289477de972aad620938b6bbf7a0d0cee14c2e80e8fbb0a708a1c80ea13`.
@@ -184,7 +184,7 @@ adb -s emulator-5556 shell am instrument -w \
   com.anpfuel.app.debug.test/androidx.test.runner.AndroidJUnitRunner
 ```
 
-[Follow-up native runner output](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/docs/backend/evidence/maps/map-ui-refinement-20261026/native-tests-followup.txt).
+[Follow-up native runner output](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/99f218303462287ad0d2122e065fa9d9759314ee/docs/backend/evidence/maps/map-ui-refinement-20261026/native-tests-followup.txt).
 The earlier screenshots document the first checkpoint; the shared selector modal
 supersedes their adjacent fuel chips in this follow-up.
 
@@ -262,10 +262,10 @@ adb -s emulator-5556 shell am instrument -w \
   com.anpfuel.app.debug.test/androidx.test.runner.AndroidJUnitRunner
 ```
 
-[Native result](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/docs/backend/evidence/maps/map-ui-refinement-20261026/native-tests-panel.txt),
-[light panel](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/docs/backend/evidence/maps/map-ui-refinement-20261026/panel/panel-light.png),
-[dark panel](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/docs/backend/evidence/maps/map-ui-refinement-20261026/panel/panel-dark.png),
-[200% font](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/docs/backend/evidence/maps/map-ui-refinement-20261026/panel/panel-large-font.png).
+[Native result](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/99f218303462287ad0d2122e065fa9d9759314ee/docs/backend/evidence/maps/map-ui-refinement-20261026/native-tests-panel.txt),
+[light panel](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/99f218303462287ad0d2122e065fa9d9759314ee/docs/backend/evidence/maps/map-ui-refinement-20261026/panel/panel-light.png),
+[dark panel](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/99f218303462287ad0d2122e065fa9d9759314ee/docs/backend/evidence/maps/map-ui-refinement-20261026/panel/panel-dark.png),
+[200% font](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/99f218303462287ad0d2122e065fa9d9759314ee/docs/backend/evidence/maps/map-ui-refinement-20261026/panel/panel-large-font.png).
 
 Action-panel APK SHA-256:
 `467d75719eb17cb97a05989ec7c20d51947893faa0ae9a59763649cf1cf382c3`.
@@ -336,11 +336,11 @@ adb -s emulator-5556 shell am instrument -w \
   com.anpfuel.app.debug.test/androidx.test.runner.AndroidJUnitRunner
 ```
 
-[Native result](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/docs/backend/evidence/maps/map-ui-refinement-20261026/native-tests-collapse.txt),
-[collapsed](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/docs/backend/evidence/maps/map-ui-refinement-20261026/collapse/collapsed.png),
-[expanded dark](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/docs/backend/evidence/maps/map-ui-refinement-20261026/collapse/expanded-dark.png),
-[expanded light](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/docs/backend/evidence/maps/map-ui-refinement-20261026/collapse/expanded-light.png),
-[200% font](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/docs/backend/evidence/maps/map-ui-refinement-20261026/collapse/expanded-large-font.png).
+[Native result](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/99f218303462287ad0d2122e065fa9d9759314ee/docs/backend/evidence/maps/map-ui-refinement-20261026/native-tests-collapse.txt),
+[collapsed](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/99f218303462287ad0d2122e065fa9d9759314ee/docs/backend/evidence/maps/map-ui-refinement-20261026/collapse/collapsed.png),
+[expanded dark](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/99f218303462287ad0d2122e065fa9d9759314ee/docs/backend/evidence/maps/map-ui-refinement-20261026/collapse/expanded-dark.png),
+[expanded light](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/99f218303462287ad0d2122e065fa9d9759314ee/docs/backend/evidence/maps/map-ui-refinement-20261026/collapse/expanded-light.png),
+[200% font](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/99f218303462287ad0d2122e065fa9d9759314ee/docs/backend/evidence/maps/map-ui-refinement-20261026/collapse/expanded-large-font.png).
 
 Collapse-control APK SHA-256:
 `37601e60b1e5a8e740465324e05e7c3f15d7d267a6ce6bac85f9d733c95382f6`.

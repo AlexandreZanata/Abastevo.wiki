@@ -53,9 +53,9 @@ committed durable artifacts are:
 
 - [THIRD_PARTY_NOTICES.md](docs-backend-evidence-maps-map14-t07-THIRD_PARTY_NOTICES.md), SHA-256
   `b8c837e4e7ecb2d960a1f52a1a29e0c3068f2479145309f7dd09cceee9ad1294`;
-- [sbom.cdx.json](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/docs/backend/evidence/maps/map14-t07/sbom.cdx.json), CycloneDX 1.5, 219 components,
+- [sbom.cdx.json](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/99f218303462287ad0d2122e065fa9d9759314ee/docs/backend/evidence/maps/map14-t07/sbom.cdx.json), CycloneDX 1.5, 219 components,
   SHA-256 `63d468c4de8306e9838fab8a0b8da25f25b924411b54d986b52da7d880596f08`;
-- [audit.json](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/docs/backend/evidence/maps/map14-t07/audit.json), SHA-256
+- [audit.json](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/99f218303462287ad0d2122e065fa9d9759314ee/docs/backend/evidence/maps/map14-t07/audit.json), SHA-256
   `91a8247621679aa25a79204f8b2b71f885249ed01c3594a9a6b6c80846d0bd60`;
 - [SOURCE_OFFER.md](docs-backend-evidence-maps-map14-t07-SOURCE_OFFER.md), SHA-256
   `1c9b4ee84bfa8d6e739bc4b6fa4652e8de26dbdc344baf967b860cccb07e5cdf`.

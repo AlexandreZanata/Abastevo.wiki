@@ -23,7 +23,7 @@ licensed source evidence.
 
 The ANP registry edition dated 2026-11-03 and the ANP API response retrieved on
 2026-11-04 agreed on all 1,179 establishment CNPJs. The
-[municipality census and input hashes](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/docs/backend/evidence/mt-station-catalog-20261104.json)
+[municipality census and input hashes](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/99f218303462287ad0d2122e065fa9d9759314ee/docs/backend/evidence/mt-station-catalog-20261104.json)
 record counts across all 142 IBGE municipalities. The ANP source writes
 “Santo Antônio do Leverger”; the [IBGE municipality 5107800](https://www.ibge.gov.br/cidades-e-estados/mt/santo-antonio-de-leverger.html)
 is “Santo Antônio de Leverger.” Matching these names by the official code

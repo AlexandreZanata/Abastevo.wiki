@@ -47,14 +47,14 @@ format/diff/secrets. No migration, new dependency or public API required.
   reused it in the same adapter. Kotlin now has the equivalent pure value
   calculation; adapter method/unit/timezone/period checks stay in place.
   No new report endpoint or runtime billing/EV method is implied.
-- [36 executable financial vectors](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/contracts/testdata/premium/financial-execution-v1.csv)
+- [36 executable financial vectors](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/99f218303462287ad0d2122e065fa9d9759314ee/contracts/testdata/premium/financial-execution-v1.csv)
   run the same inputs and exact output strings/integers in Go and Kotlin.
   Coverage includes all fifteen unchanged financial-v1 examples, both missing
   anchors, anchor mismatch, invalid unit, large scaling, checked sums, gap/reset,
   GNV UNKNOWN, unmatched month, dedup/window boundaries and positive/negative/
   incomplete/zero-base comparison. The Go frozen-vector guard verifies every
   original expected value; month/comparison are no longer silently omitted.
-- [22 shared raw-value vectors](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/contracts/testdata/premium/financial-wire-v1.csv)
+- [22 shared raw-value vectors](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/99f218303462287ad0d2122e065fa9d9759314ee/contracts/testdata/premium/financial-wire-v1.csv)
   exercise actual Go Refuel JSON round trips/normalization and Kotlin's frozen
   enums/bounds. Kotlin fuel values now carry their existing L/M3 pairing and
   the engine reuses it. CNG/M3 remains accepted raw data with an unsupported
