@@ -8,7 +8,7 @@ Planning revision: 2026-10-05; [commercial community plan](docs-planning-COMMERC
 
 ## How to execute
 
-Read [AGENTS](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/AGENTS.md), [FAST_EXECUTION](docs-planning-FAST_EXECUTION.md), current [PROGRESS](docs-planning-PROGRESS.md) and the selected task. [DELIVERY_WORKFLOW](docs-planning-DELIVERY_WORKFLOW.md) and [CI_PLAN](docs-planning-CI_PLAN.md) govern one issue/atomic commit per task and one milestone/isolated branch per phase, local checkpoints and one cumulative final project batch PR under ADR-018. Helpers and required Quick verification are active; protection was reverified on 2026-09-30. Historical task labels remain as original estimates where not individually reconciled; Git and linked evidence determine actual state.
+Read [AGENTS](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/AGENTS.md), [FAST_EXECUTION](docs-planning-FAST_EXECUTION.md), current [PROGRESS](docs-planning-PROGRESS.md) and the selected task. [DELIVERY_WORKFLOW](docs-planning-DELIVERY_WORKFLOW.md) and [CI_PLAN](docs-planning-CI_PLAN.md) govern one issue/atomic commit per task and one milestone/isolated branch per phase, local checkpoints and one cumulative final project batch PR under ADR-018. Helpers and required Quick verification are active; protection was reverified on 2026-09-30. Historical task labels remain as original estimates where not individually reconciled; Git and linked evidence determine actual state.
 
 [Functional multiplatform delivery](docs-planning-MOBILE_DELIVERY_PLAN.md) is the new plan. **G09 is a deferred real-production RELEASE after G24-ANDROID-COMMERCIAL for Android/backend scope, not an app-entry blocker (ADR-016).** Historical full G18 remains unaccepted; iOS is archived until a new explicit user request. App work requires **G09-LOCAL**: the locally validated corrections integrated with current-head required CI. Free email-code/Google/Apple accounts and 280-character comments are user-confirmed; future functionality is NOT IMPLEMENTED merely by this plan. Existing Android regression remains allowed at any time.
 
@@ -91,7 +91,7 @@ No deployment or remote delivery is inferred from these local checks.
 adds BEV/PHEV/non-plug-in hybrid data support to MEX without renumbering existing
 owners. [Source research](docs-planning-EV_SOURCE_RESEARCH.md),
 [EV rules](docs-product-EV_SUPPORT_CONTRACT.md),
-[combined dependencies](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/docs/planning/EV_MEX_DEPENDENCIES.json) and
+[combined dependencies](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/docs/planning/EV_MEX_DEPENDENCIES.json) and
 [agent prompt](docs-planning-EV_SUPPORT_EXECUTION_PROMPT.md) govern initial source
 qualification, Rust batches, Go contracts, community prices, Room/offline and
 private EV ledger/report/sync. Planning only; 77 combined execution units include
@@ -3551,7 +3551,7 @@ Current authority: local planning only (specification revision 2, including the 
 
 ### P25-T01 — Landing content, visual and decision contract
 
-- **ID / priority / status:** P25-T01 / MUST / LOCAL_DONE (2026-10-05, issue #106) — APPROVED. Output: [content contract](docs-product-LANDING_CONTENT_CONTRACT.md), [375 px](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/docs/assets/landing/wireframe-375.svg) and [1280 px](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/docs/assets/landing/wireframe-1280.svg) wireframes.
+- **ID / priority / status:** P25-T01 / MUST / LOCAL_DONE (2026-10-05, issue #106) — APPROVED. Output: [content contract](docs-product-LANDING_CONTENT_CONTRACT.md), [375 px](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/docs/assets/landing/wireframe-375.svg) and [1280 px](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/docs/assets/landing/wireframe-1280.svg) wireframes.
 - **Goal:** Freeze a clear Portuguese product explanation, calm section layout, approved visual contract, legal-destination requirements, owner-decision status and truthful prelaunch/published-store states.
 - **Inputs / rules:** [Landing specification](docs-planning-STATIC_LANDING_PLAN.md), B-BR-L01–L07, BUC-L01–L05; approved brand, [security/privacy plan](docs-security-SECURITY_PRIVACY.md) and current owning product/release evidence. Zaflas is a read-only design/SEO reference.
 - **Dependencies:** Existing G09-LOCAL integration and approved identity; no public Play Store listing needed to plan the prelaunch state.
@@ -3752,7 +3752,7 @@ Google Play is LATER. Reuse PRM subscription/account/jobs; no Stage D team/tenan
 expansion.
 
 Canonical [plan](docs-planning-STRIPE_ASAAS_PAYMENT_PLAN.md),
-[phase checklist](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/docs/planning/STRIPE_ASAAS_PAYMENT_PHASES.json),
+[phase checklist](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/docs/planning/STRIPE_ASAAS_PAYMENT_PHASES.json),
 [provider register](docs-planning-STRIPE_ASAAS_PROVIDER_REGISTER.md),
 [provider admission v1](docs-planning-STRIPE_ASAAS_PROVIDER_ADMISSION.md),
 [rules/use cases](docs-product-STRIPE_ASAAS_PAYMENT_CONTRACT.md) and
@@ -3760,34 +3760,34 @@ Canonical [plan](docs-planning-STRIPE_ASAAS_PAYMENT_PLAN.md),
 PAY-00 [baseline/ownership evidence](docs-backend-evidence-payments-PAY-00.md) and
 [versioned threat matrix](docs-backend-evidence-payments-PAY_THREAT_MATRIX.md),
 PAY-01 [offer/lifecycle policy](docs-product-STRIPE_ASAAS_OFFER_POLICY.md) with
-its [golden fixture](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/contracts/testdata/payments/offer-policy-v1.json), and PAY-03
-[pure billing/access domain](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/backend/internal/modules/payments/domain) with
+its [golden fixture](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/contracts/testdata/payments/offer-policy-v1.json), and PAY-03
+[pure billing/access domain](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/backend/internal/modules/payments/domain) with
 [evidence](docs-backend-evidence-payments-PAY-03.md), and PAY-04
-[persistence/store](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/backend/internal/modules/payments/adapters) with
+[persistence/store](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/backend/internal/modules/payments/adapters) with
 [evidence](docs-backend-evidence-payments-PAY-04.md), and PAY-05
-[provider configuration](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/backend/internal/platform/config/payments.go) with
+[provider configuration](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/backend/internal/platform/config/payments.go) with
 [evidence](docs-backend-evidence-payments-PAY-05.md), and PAY-06
-[Stripe checkout use case](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/backend/internal/modules/payments/application) with
+[Stripe checkout use case](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/backend/internal/modules/payments/application) with
 [evidence](docs-backend-evidence-payments-PAY-06.md), and PAY-07
-[conventional Pix use case/adapter](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/backend/internal/modules/payments/application/pix.go)
+[conventional Pix use case/adapter](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/backend/internal/modules/payments/application/pix.go)
 with [evidence](docs-backend-evidence-payments-PAY-07.md), and PAY-08
-[Stripe webhook inbox](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/backend/internal/modules/payments/adapters/http/stripe_webhook.go)
+[Stripe webhook inbox](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/backend/internal/modules/payments/adapters/http/stripe_webhook.go)
 with [evidence](docs-backend-evidence-payments-PAY-08.md), and PAY-09
-[Asaas webhook inbox](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/backend/internal/modules/payments/adapters/http/asaas_webhook.go)
+[Asaas webhook inbox](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/backend/internal/modules/payments/adapters/http/asaas_webhook.go)
 with [evidence](docs-backend-evidence-payments-PAY-09.md), and PAY-10
-[settlement/access projection](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/backend/internal/modules/payments/application/settlement.go)
+[settlement/access projection](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/backend/internal/modules/payments/application/settlement.go)
 with [evidence](docs-backend-evidence-payments-PAY-10.md), and PAY-11
-[Stripe lifecycle/portal](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/backend/internal/modules/payments/application/lifecycle.go)
+[Stripe lifecycle/portal](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/backend/internal/modules/payments/application/lifecycle.go)
 with [evidence](docs-backend-evidence-payments-PAY-11.md), and PAY-12
-[Pix Automático](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/backend/internal/modules/payments/application/pix_auto.go)
+[Pix Automático](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/backend/internal/modules/payments/application/pix_auto.go)
 with [evidence](docs-backend-evidence-payments-PAY-12.md), and PAY-13
-[provider-owned cycles](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/backend/internal/modules/payments/application/pix_auto_cycles.go)
+[provider-owned cycles](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/backend/internal/modules/payments/application/pix_auto_cycles.go)
 with [evidence](docs-backend-evidence-payments-PAY-13.md), and PAY-14
-[cross-provider switch fence](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/backend/internal/modules/payments/application/switch.go)
+[cross-provider switch fence](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/backend/internal/modules/payments/application/switch.go)
 with [evidence](docs-backend-evidence-payments-PAY-14.md), and PAY-15
-[billing exits](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/backend/internal/modules/payments/application/billing_exit.go)
+[billing exits](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/backend/internal/modules/payments/application/billing_exit.go)
 with [evidence](docs-backend-evidence-payments-PAY-15.md), and PAY-16
-[refunds/disputes](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/backend/internal/modules/payments/application/refund.go)
+[refunds/disputes](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/backend/internal/modules/payments/application/refund.go)
 with [evidence](docs-backend-evidence-payments-PAY-16.md), are local only. The
 checklist owns dependencies, steps, risk checks, shared-path coordination,
 evidence and commit topic.

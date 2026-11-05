@@ -19,7 +19,7 @@ ANDROID_HOME=/data/dev/android/sdk/Sdk \
 
 Official system image: `system-images;android-30;google_apis;x86_64`.
 Owned AVD: `abastevo-map14-api30-x64`. Official emulator 37.2.12 download,
-size and hashes are in [test-emulator.json](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/docs/backend/evidence/maps/map14-final/test-emulator.json). Its isolated
+size and hashes are in [test-emulator.json](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/docs/backend/evidence/maps/map14-final/test-emulator.json). Its isolated
 installation was `/tmp/map14-gate-sdk-tools/emulator/`; restore it from that
 verified official archive if the temporary tool directory is absent.
 
@@ -45,7 +45,7 @@ com.anpfuel.app.mapprobe cp ...`. Original local sources were:
 - `/data/dev/src/comaps-4587b8ad/data/world_mwm/261004/World.mwm`;
 - `/data/dev/src/comaps-4587b8ad/data/world_mwm/261004/WorldCoasts.mwm`.
 
-Their exact hashes are in [runtime-map-inputs.json](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/docs/backend/evidence/maps/map14-final/runtime-map-inputs.json).
+Their exact hashes are in [runtime-map-inputs.json](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/docs/backend/evidence/maps/map14-final/runtime-map-inputs.json).
 These are local proof inputs, not permission to use an upstream CDN for product
 distribution. Set the probe's `files/settings.ini` before first launch:
 

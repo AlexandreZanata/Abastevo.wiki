@@ -13,7 +13,7 @@ physical Android map after loading the updated staging snapshot.
 
 ## Reviewed on 2026-11-04
 
-The [Cuiabá manifest](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/data/src/main/resources/charging/cuiaba-supplement-v1.json)
+The [Cuiabá manifest](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/data/src/main/resources/charging/cuiaba-supplement-v1.json)
 records 30 additional facilities alongside the nine original Cuiabá
 records. It includes per-place source links, access flags, approximate
 WGS84 coordinates and dates of successful public check-ins when available.

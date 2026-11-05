@@ -113,7 +113,7 @@ an explicit copy button alongside the existing navigation action. Both
 new labels are present in all eight locales. The debug app and Android
 test APKs compiled with the installed SDK and JDK 21. Both Compose tests
 passed on the disposable Android 35 emulator. The
-[light](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/docs/backend/evidence/sna/screenshots/SNA-05-light.png) and [dark](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/docs/backend/evidence/sna/screenshots/SNA-05-dark.png)
+[light](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/docs/backend/evidence/sna/screenshots/SNA-05-light.png) and [dark](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/docs/backend/evidence/sna/screenshots/SNA-05-dark.png)
 screenshots use synthetic fixtures and were inspected at full size.
 
 ## Main reconciliation

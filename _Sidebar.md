@@ -896,4 +896,4 @@
 - [docs-use-cases-uc-015-find-nearest-best-price-station](docs-use-cases-uc-015-find-nearest-best-price-station.md)
 - [docs-user-business-logic](docs-user-business-logic.md)
 
-_Source: AlexandreZanata/brazil-fuel-prices @ 5bf9d08a70dff6deaddbcdf4972bca387217caf5_
+_Source: AlexandreZanata/brazil-fuel-prices @ 972df4f48fef3c01c1b146e1f0c6e969024ce222_

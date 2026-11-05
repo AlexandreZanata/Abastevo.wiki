@@ -2,7 +2,7 @@
 
 Checkpoint review: 2026-10-25. **ENGINE_GATE PASS / LOCAL_DONE / INTEGRATION_PENDING** for
 [the accepted extraction matrix](docs-backend-evidence-maps-MAP-14_ENGINE_GATE.md).
-The [receipt](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/docs/backend/evidence/maps/map14-final/acceptance.json) pins exact
+The [receipt](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/docs/backend/evidence/maps/map14-final/acceptance.json) pins exact
 artifacts, source files, tests and runtime qualifications. Earlier PARTIAL/owner
 requests are preserved in [history](docs-planning-history-MAP_EV_RESUME_BEFORE_ENGINE_ACCEPTANCE_20261024.md).
 
@@ -40,7 +40,7 @@ Pass its absolute path as `-PcomapsSdkDir=...`. The SDK BuildConfig stays intact
 never substitute debug classes, remove it, copy raw unadmitted SDK assets or
 edit generated Ninja files. Both advertised APK ABIs must contain the core.
 
-Rebuild only when needed using [the builder recipe](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/maps/engine/upstream/README.md).
+Rebuild only when needed using [the builder recipe](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/maps/engine/upstream/README.md).
 Pinned source is `/data/dev/src/comaps-4587b8ad`; a second independent source
 checkout and prepared-input hashes are documented in the evidence. Changes to
 SDK pin/patch/native ABI/resources invalidate affected artifact acceptance;

@@ -19,8 +19,8 @@ Both candidates were built by `scripts/maps/build-comaps-aar.sh` from the exact
 pin and verified with `verify-comaps-aar.py` (minSdk 26, release BuildConfig,
 no debug/Qt, stripped, 64-bit LOAD >= 16 KB; the armv7 verifier does not require
 16 KB but the library is 0x4000 aligned). Machine-readable reports:
-[arm64-build.json](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/docs/backend/evidence/maps/map14-multi-abi/arm64-build.json),
-[armv7-build.json](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/docs/backend/evidence/maps/map14-multi-abi/armv7-build.json).
+[arm64-build.json](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/docs/backend/evidence/maps/map14-multi-abi/arm64-build.json),
+[armv7-build.json](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/docs/backend/evidence/maps/map14-multi-abi/armv7-build.json).
 
 ## Combined candidate and release APK
 
@@ -37,7 +37,7 @@ no debug/Qt, stripped, 64-bit LOAD >= 16 KB; the armv7 verifier does not require
   leaving 3,478,274 bytes (~3.32 MiB) headroom.
 - `zipalign -c -P 16 4` PASS; both cores have 0x4000 LOAD alignment.
 - Machine-readable combined report:
-  [multi-build.json](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/docs/backend/evidence/maps/map14-multi-abi/multi-build.json).
+  [multi-build.json](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/docs/backend/evidence/maps/map14-multi-abi/multi-build.json).
 
 This rebuild also includes the two T06 accessible-list drawables
 (`ic_map_station_combustion`/`ic_map_station_electric`), a 6,736-byte increase

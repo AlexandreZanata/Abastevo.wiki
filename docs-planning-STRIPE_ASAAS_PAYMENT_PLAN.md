@@ -4,7 +4,7 @@ Status: PLANNING_LOCAL_DONE / IMPLEMENTATION_PLANNED / LOCAL_ONLY.
 Date: 2026-10-24. Tasks: PAY-00–PAY-23, all PLANNED.
 Rules: [B-BR-PAY-01–24 and BUC-PAY-01–10](docs-product-STRIPE_ASAAS_PAYMENT_CONTRACT.md).
 Sources: [provider register](docs-planning-STRIPE_ASAAS_PROVIDER_REGISTER.md).
-Executable work breakdown: [phase registry](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/docs/planning/STRIPE_ASAAS_PAYMENT_PHASES.json).
+Executable work breakdown: [phase registry](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/docs/planning/STRIPE_ASAAS_PAYMENT_PHASES.json).
 Agent handoff: [implementation prompt](docs-planning-STRIPE_ASAAS_PAYMENT_PROMPT.md).
 
 ## Human selection and scope
@@ -311,7 +311,7 @@ rollback without disabling authentication or dropping historical work.
 
 ## Ordered phases and gates
 
-The [JSON registry](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/docs/planning/STRIPE_ASAAS_PAYMENT_PHASES.json) is the detailed checklist
+The [JSON registry](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/docs/planning/STRIPE_ASAAS_PAYMENT_PHASES.json) is the detailed checklist
 for a less capable agent: dependencies, owned/shared areas, steps, meaningful
 tests, evidence and commit topic. All tasks are PLANNED. Introduce exact real
 test commands at phase opening from current code; registry prose is not a claim
@@ -470,7 +470,7 @@ pattern checks. The 23 external source links were counted structurally, not
 certified as live account/API contracts. `git diff --check` passed. Actual provider
 research limitations remain in the admission register; no runtime tests ran.
 
-Future runtime commands must come from [backend README](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/backend/README.md),
+Future runtime commands must come from [backend README](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/backend/README.md),
 [test strategy](docs-backend-TEST_STRATEGY.md), current source and [CI cadence](docs-planning-CI_PLAN.md).
 Existing examples from backend/: `go test -race ./internal/modules/subscription/...`
 and the corresponding `-tags=integration` suite after disposable DB setup. New

@@ -10,7 +10,7 @@ matrix still has owed external/device/DB/frame/network items listed below. This 
 national capacity, commercial SLA, physical-battery or release certification.
 
 Contract written before measurement: [MAP_29_PERFORMANCE_CONTRACT](docs-product-MAP_29_PERFORMANCE_CONTRACT.md).
-Raw sanitized samples: [raw-perf.txt](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/docs/backend/evidence/maps/map29/raw-perf.txt). Static receipt: [static.txt](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/docs/backend/evidence/maps/map29/static.txt).
+Raw sanitized samples: [raw-perf.txt](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/docs/backend/evidence/maps/map29/raw-perf.txt). Static receipt: [static.txt](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/docs/backend/evidence/maps/map29/static.txt).
 Reproduction recipe: `scripts/maps/measure-map29.sh`.
 
 ## Environment
@@ -69,7 +69,7 @@ admitted regional fixture and no network provider:
 | Cancel | 0, 0, 0 ms; 0 callbacks | ≤ 1,000 ms | PASS |
 | Cold app launch | 1250, 1210, 1125 ms | ≤ 4,000 ms | PASS |
 
-Raw: [raw-phone-perf.txt](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/docs/backend/evidence/maps/map29/raw-phone-perf.txt). This is a **4 KB physical profile**, not a
+Raw: [raw-phone-perf.txt](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/docs/backend/evidence/maps/map29/raw-phone-perf.txt). This is a **4 KB physical profile**, not a
 16 KB runtime proof; the emulator S2 remains the 16 KB profile. It also does not establish
 frame pacing, battery/GPS autonomy or low-end/national coverage.
 

@@ -15,7 +15,7 @@ charging-only card while the ANP price tab is selected.
 
 ## Reviewed on 2026-11-04
 
-The [versioned manifest](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/data/src/main/resources/charging/sorriso-supplement-v1.json)
+The [versioned manifest](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/data/src/main/resources/charging/sorriso-supplement-v1.json)
 contains four additional facilities. Google Maps helped locate candidate
 businesses. The [Google Travel listing for Hotel Uipi](https://www.google.com/travel/hotels/entity/ChkIgKCU5K-4xeNbGg0vZy8xMW55dHR3X3pxEAE)
 corroborated that property's charging amenity. Names and addresses were

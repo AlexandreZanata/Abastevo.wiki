@@ -21,7 +21,7 @@ The already approved OSM and OCM replay yielded 1,658 canonical sites.
 The IBGE model assigned 1,647 of them to 567 municipality codes in 25
 UFs. Eleven sites have no UF or municipality classification. AC and AP
 have zero catalog sites. Zero denotes an absence in this catalog.
-The [UF census](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/docs/backend/evidence/evc/EVC-09-uf-census.json) agrees with the independent Go
+The [UF census](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/docs/backend/evidence/evc/EVC-09-uf-census.json) agrees with the independent Go
 import plan. The complete municipality report SHA-256 is
 `28fbf748f8cf4fd20c31f2f76d202ab61f4dadeee4b13d2bb2de5bced7648de2`.
 

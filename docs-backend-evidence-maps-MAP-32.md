@@ -5,7 +5,7 @@ Validation: PASS for the local runbook and restore rehearsal
 Integration: INTEGRATION_PENDING
 Gate: no staging PASS; production/G09 is not authorized
 
-Runbook: [MAP_ACCEPTANCE_RUNBOOK](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/docs/backend/operations/MAP_ACCEPTANCE_RUNBOOK.md).
+Runbook: [MAP_ACCEPTANCE_RUNBOOK](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/docs/backend/operations/MAP_ACCEPTANCE_RUNBOOK.md).
 
 ## Delivered
 

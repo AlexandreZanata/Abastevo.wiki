@@ -21,7 +21,7 @@ completeness claim. MEX-20 still owns the real enforcement ingestion pipeline.
 
 ## Verified 2026-10-22
 
-[Machine inventory](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/docs/backend/evidence/mobile-expansion/MEX-17-source-inventory.json) pins all selected resource
+[Machine inventory](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/docs/backend/evidence/mobile-expansion/MEX-17-source-inventory.json) pins all selected resource
 URLs/bytes/hashes/header order/codecs/source clocks, supported/unsupported filters,
 unknown segment handling and explicit uncovered editions. Actual ANP pages were
 re-fetched; seven fine CSV resources (one named XLSX) retain their previous hashes.

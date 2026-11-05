@@ -98,13 +98,13 @@ and do not invent a tested commit SHA.
   arm64-v8a and armeabi-v7a: APK 80,407,806 bytes (76.68 MB), SHA
   `b2ede0a6…`, both cores 0x4000-aligned, zipalign/80 MiB gate PASS (~3.32 MiB
   headroom); armv7 runtime is not executed. See
-  [MAP-14 evidence](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/docs/planning/backend/evidence/maps/MAP-14.md) and
-  [multi-ABI evidence](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/docs/planning/backend/evidence/maps/MAP-14_MULTI_ABI.md).
+  [MAP-14 evidence](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/docs/planning/backend/evidence/maps/MAP-14.md) and
+  [multi-ABI evidence](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/docs/planning/backend/evidence/maps/MAP-14_MULTI_ABI.md).
 - T01/T03 clean-build double-build PASS: generated `android/sdk/build` and
   `.cxx` removed, arm64 AAR rebuilt; AAR `1fe196f9…`, `classes.jar`
   `074122f4…` and core `08342926…` byte-identical (`cmp` 0, 4m 1s). A
   fresh-checkout clone comparison remains. See
-  [reproducibility evidence](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/docs/planning/backend/evidence/maps/MAP-14_REPRODUCIBILITY.md).
+  [reproducibility evidence](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/docs/planning/backend/evidence/maps/MAP-14_REPRODUCIBILITY.md).
 - T06 LOCAL_DONE / INTEGRATION_PENDING: canonical UUID dedupe, fuel/charging,
   location quality, 60 m
   clustering, native Gas/ChargingStation/Information symbols and the 48 dp

@@ -44,7 +44,7 @@ build, affected vet, domain guard, sqlc vet/diff, formatting, diff-check and
 secret review PASS. No national fetch, import or staging mutation.
 
 The owner-approved read-only baseline is preserved in
-[staging-database-baseline-2026-11-03.json](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/docs/backend/evidence/sna/staging-database-baseline-2026-11-03.json).
+[staging-database-baseline-2026-11-03.json](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/docs/backend/evidence/sna/staging-database-baseline-2026-11-03.json).
 It counts database station rows and charging tables only; it is not an OSM
 extract/device map-package inventory or a nationwide charging coverage claim.
 

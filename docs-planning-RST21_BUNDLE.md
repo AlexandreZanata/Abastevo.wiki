@@ -40,8 +40,8 @@ change needed: loader resume/reap, retention strategy,
 
 [Operational corrections and bounded live evidence](docs-backend-RST_VPS_HARDENING.md)
 supersede earlier aggregate/checkpoint/API-layer claims. The selected
-[machine-readable report](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/docs/backend/evidence/rst-hardening-20261010/summary.json)
-and [private archive manifest](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/docs/backend/evidence/rst-hardening-20261010/bundle.json)
+[machine-readable report](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/docs/backend/evidence/rst-hardening-20261010/summary.json)
+and [private archive manifest](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/docs/backend/evidence/rst-hardening-20261010/bundle.json)
 cover actual45,617 ANP stations/profile publication, five preparation repetitions,
 a single300s HTTPS window and the subsequent host-reserve stop. All six failed or
 successful HTTP campaigns are retained. Zero replicated capacity campaigns were

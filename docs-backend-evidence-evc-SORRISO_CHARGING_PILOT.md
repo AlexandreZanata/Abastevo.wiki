@@ -48,7 +48,7 @@ claims. The source links are retained here for future verification.
 
 ## Load and verify
 
-Run [the reviewed seed](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/backend/db/seeds/sorriso_charging_pilot.sql)
+Run [the reviewed seed](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/backend/db/seeds/sorriso_charging_pilot.sql)
 with `psql -v ON_ERROR_STOP=1` on disposable PostGIS or the staging database,
 after setting `abastevo.sorriso_pilot_target` to `test` or `staging` for the
 session. Use the authorized namespace connection when publishing to staging.

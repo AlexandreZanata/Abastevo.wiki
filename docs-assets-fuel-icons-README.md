@@ -65,6 +65,6 @@ settings are recorded directly in the script; raw source and prompts permit
 reproduction without calling the image generator again. Model generation itself
 is nondeterministic; do not claim a seed or exact regeneration guarantee.
 
-Final measured metadata: [provenance](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/docs/assets/fuel-icons/ic_fuel_gasoline_premium_grade.provenance.json).
+Final measured metadata: [provenance](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/docs/assets/fuel-icons/ic_fuel_gasoline_premium_grade.provenance.json).
 The normalized master is the final one-ink PNG; the untouched generated PNG
 preserves model output for future investigation.

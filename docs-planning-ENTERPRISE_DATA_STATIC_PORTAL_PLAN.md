@@ -453,8 +453,8 @@ and credential-pattern inspection. `git diff --check` passed. No remote checks,
 source-schema revalidation, runtime tests or capacity measurements were executed.
 
 Future task command building blocks (existing commands, selected by changed
-scope after reading [backend README](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/backend/README.md),
-[test strategy](docs-backend-TEST_STRATEGY.md) and [landing README](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/landing/README.md)):
+scope after reading [backend README](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/backend/README.md),
+[test strategy](docs-backend-TEST_STRATEGY.md) and [landing README](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/landing/README.md)):
 
 ```sh
 # From backend/, with the documented disposable environment for integration:

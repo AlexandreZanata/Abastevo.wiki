@@ -159,8 +159,8 @@ Integration: INTEGRATION_PENDING
 
 Owner-approved private acquisition/preparation is complete. The owner explicitly
 selected the dated OCM fallback after being told the API key was unavailable.
-[Source pins](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/docs/backend/evidence/evc/EVC-01-source-pins.json) and the new immutable
-[national source profile](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/contracts/ev/national-source-pins-20261103-v1.json)
+[Source pins](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/docs/backend/evidence/evc/EVC-01-source-pins.json) and the new immutable
+[national source profile](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/contracts/ev/national-source-pins-20261103-v1.json)
 record the OSM daily file, IBGE malha and April OCM snapshot separately. The old
 OCM preparation profile/artifacts remain unchanged; the new profile corrects
 provider 57's exact license digest and remains PRIVATE_PREPARATION. Public
@@ -179,16 +179,16 @@ The frozen OSM profile processed 363,988,420 elements (below the 400M cap),
 28,987 candidates: 28,986 prepared and one quarantined (`tag out of bounds`).
 Raw object totals: 28,579 fuel, 407 charging, zero combined. Of these, 128 fuel
 and one charging object have no unique IBGE polygon match and remain UNASSIGNED.
-[All 27 UF buckets](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/docs/backend/evidence/evc/EVC-01-OSM-uf-census.json) include zeros and the unassigned
+[All 27 UF buckets](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/docs/backend/evidence/evc/EVC-01-OSM-uf-census.json) include zeros and the unassigned
 bucket; coordinates were not turned into an address. Counts are raw source
 objects, not eligible public sites, connectors or complete Brazil coverage.
 
 Two real national outputs are byte-identical for all four artifacts, with
-[hashes](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/docs/backend/evidence/evc/EVC-01-reproducibility.json). The first wrapper was interrupted after
+[hashes](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/docs/backend/evidence/evc/EVC-01-reproducibility.json). The first wrapper was interrupted after
 artifact production and has no accepted execution receipt. A fresh replay
 completed normally: 109.163 s wall time, peak RSS 926,662,656 bytes, owned working
 disk 2,125,409,654 bytes, all below frozen budgets. Its
-[measured receipt](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/docs/backend/evidence/evc/EVC-01-OSM-execution.json) binds the exact profile/PBF/manifest.
+[measured receipt](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/docs/backend/evidence/evc/EVC-01-OSM-execution.json) binds the exact profile/PBF/manifest.
 
 Actual checks: the 4a0937d3 Rust fast gate remains valid (no Rust changes in
 this child); fourteen offline Python groups now pass, including complete pinned

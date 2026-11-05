@@ -19,7 +19,7 @@ benchmark artifacts only, never product data. One local checkpoint, no publicati
 
 ## Measurements and limits
 
-[Host report](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/5bf9d08a70dff6deaddbcdf4972bca387217caf5/docs/backend/evidence/mobile-expansion/MEX-03-host.json) pins asset/Room16/DAO hashes, Python3.12.2,
+[Host report](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/972df4f48fef3c01c1b146e1f0c6e969024ce222/docs/backend/evidence/mobile-expansion/MEX-03-host.json) pins asset/Room16/DAO hashes, Python3.12.2,
 SQLite3.45.1, parent5cb8e660. Actual full catalog:5,571 rows,27 states.
 31 warm samples per SQL query; reopened connection is not a cold OS cache.
 Full catalog scan p95=5.5413ms/343,872 JSON-array bytes; FTS SAO prefix
