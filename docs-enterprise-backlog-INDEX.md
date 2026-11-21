@@ -1,0 +1,42 @@
+# Enterprise backlog (open tasks)
+
+Open Abastevo Empresas tasks only; finished tasks were removed (git history keeps them).
+Each task block lists objective, rules, dependencies, scope, acceptance and negative cases.
+Identifiers and templates follow [conventions](docs-enterprise-conventions.md). The summary of what remains
+is in [ROADMAP.md](Roadmap.md).
+
+| Phase | Open tasks |
+|---|---|
+| F0 | 8 |
+| F1 | 12 |
+| F2 | 15 |
+| F3 | 43 |
+| F4 | 1 |
+| F5 | 0 |
+| F6 | 0 |
+| F7 | 26 |
+| F8 | 29 |
+
+| Epic | File | Open tasks |
+|---|---|---|
+| EP00 — Governance, decisions and discovery | [ep00-governance.md](docs-enterprise-backlog-ep00-governance.md) | 8 |
+| EP01 — Platform foundations and privacy | [ep01-platform.md](docs-enterprise-backlog-ep01-platform.md) | 1 |
+| EP02 — Organizations | [ep02-organizations.md](docs-enterprise-backlog-ep02-organizations.md) | 3 |
+| EP03 — Identity, employee accounts and authorization | [ep03-identity-access.md](docs-enterprise-backlog-ep03-identity-access.md) | 6 |
+| EP04 — Offline synchronization | [ep04-sync.md](docs-enterprise-backlog-ep04-sync.md) | 3 |
+| EP05 — Fleet, assets and meters | [ep05-fleet-meters.md](docs-enterprise-backlog-ep05-fleet-meters.md) | 5 |
+| EP06 — Operations, trips and logbook | [ep06-trips.md](docs-enterprise-backlog-ep06-trips.md) | 1 |
+| EP07 — Tracking, routes and navigation | [ep07-gps-navigation.md](docs-enterprise-backlog-ep07-gps-navigation.md) | 0 |
+| EP08 — Fuelings and consumption | [ep08-fuelings.md](docs-enterprise-backlog-ep08-fuelings.md) | 10 |
+| EP09 — Receipts, fiscal documents and attachments | [ep09-documents.md](docs-enterprise-backlog-ep09-documents.md) | 8 |
+| EP10 — Expenses, approvals, budgets and operational finance | [ep10-expenses-finance.md](docs-enterprise-backlog-ep10-expenses-finance.md) | 17 |
+| EP11 — Maintenance, checklists and complementary fleet controls | [ep11-maintenance.md](docs-enterprise-backlog-ep11-maintenance.md) | 0 |
+| EP12 — Internal fuel stock | [ep12-fuel-stock.md](docs-enterprise-backlog-ep12-fuel-stock.md) | 0 |
+| EP13 — Intelligence, findings and reports | [ep13-intelligence.md](docs-enterprise-backlog-ep13-intelligence.md) | 0 |
+| EP14 — Station claims and representation | [ep14-station-claims.md](docs-enterprise-backlog-ep14-station-claims.md) | 13 |
+| EP15 — Station commerce and agreements | [ep15-station-commerce.md](docs-enterprise-backlog-ep15-station-commerce.md) | 9 |
+| EP16 — Subscriptions, entitlements and public products | [ep16-subscriptions.md](docs-enterprise-backlog-ep16-subscriptions.md) | 13 |
+| EP17 — Abastevo Data | [ep17-data.md](docs-enterprise-backlog-ep17-data.md) | 8 |
+| EP18 — Imports, notifications and integrations | [ep18-imports-notifications-integrations.md](docs-enterprise-backlog-ep18-imports-notifications-integrations.md) | 16 |
+| EP19 — Internal administration and support | [ep19-back-office.md](docs-enterprise-backlog-ep19-back-office.md) | 6 |
+| EP20 — Release gates and validation | [ep20-release.md](docs-enterprise-backlog-ep20-release.md) | 7 |

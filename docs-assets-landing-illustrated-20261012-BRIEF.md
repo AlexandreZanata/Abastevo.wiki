@@ -1,6 +1,6 @@
 # LH05 — full-viewport illustrated landing
 
-Status: LOCAL_DONE / INTEGRATION_PENDING. Branch `codex/landing-hero-art`; construction base `c126127`. Scope is the user-authorized landing presentation and reusable art only.
+Scope is the user-authorized landing presentation and reusable art only.
 
 ## Result
 
@@ -17,8 +17,8 @@ OpenCode reference `landing-refresh` at `41d1372` was read without modification.
 - `npm --prefix landing run check`: PASS.
 - `npm --prefix landing test`: 45/45 PASS; existing progressive-enhancement, store-state and content tests retained.
 - Final CSS `styles.41a6f810.css`, JS `main.37b29769.js`.
-- Browser widths 320, 375, 390, 401, 768, 1024, 1280, 1440 and 1920 in both themes: no horizontal overflow; header contained; background edge to edge; phone contained; source badges outside phone; exactly one visible theme icon. Desktop hero reaches the first viewport bottom. [Measurements](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/99f218303462287ad0d2122e065fa9d9759314ee/docs/assets/landing/illustrated-20261012/responsive-checks.json).
-- Browser console warnings/errors: none. [Desktop light](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/99f218303462287ad0d2122e065fa9d9759314ee/docs/assets/landing/illustrated-20261012/desktop-light.jpg), [desktop dark](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/99f218303462287ad0d2122e065fa9d9759314ee/docs/assets/landing/illustrated-20261012/desktop-dark.jpg), [mobile light](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/99f218303462287ad0d2122e065fa9d9759314ee/docs/assets/landing/illustrated-20261012/mobile-light.jpg), [mobile dark](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/99f218303462287ad0d2122e065fa9d9759314ee/docs/assets/landing/illustrated-20261012/mobile-dark.jpg), [six scenes](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/99f218303462287ad0d2122e065fa9d9759314ee/docs/assets/landing/illustrated-20261012/six-scenes.jpg).
+- Browser widths 320, 375, 390, 401, 768, 1024, 1280, 1440 and 1920 in both themes: no horizontal overflow; header contained; background edge to edge; phone contained; source badges outside phone; exactly one visible theme icon. Desktop hero reaches the first viewport bottom. [Measurements](https://github.com/AlexandreZanata/Abastevo/blob/e4a67580fc368a59bc1c0f1e0466fc011313f330/docs/assets/landing/illustrated-20261012/responsive-checks.json).
+- Browser console warnings/errors: none. [Desktop light](https://github.com/AlexandreZanata/Abastevo/blob/e4a67580fc368a59bc1c0f1e0466fc011313f330/docs/assets/landing/illustrated-20261012/desktop-light.jpg), [desktop dark](https://github.com/AlexandreZanata/Abastevo/blob/e4a67580fc368a59bc1c0f1e0466fc011313f330/docs/assets/landing/illustrated-20261012/desktop-dark.jpg), [mobile light](https://github.com/AlexandreZanata/Abastevo/blob/e4a67580fc368a59bc1c0f1e0466fc011313f330/docs/assets/landing/illustrated-20261012/mobile-light.jpg), [mobile dark](https://github.com/AlexandreZanata/Abastevo/blob/e4a67580fc368a59bc1c0f1e0466fc011313f330/docs/assets/landing/illustrated-20261012/mobile-dark.jpg), [six scenes](https://github.com/AlexandreZanata/Abastevo/blob/e4a67580fc368a59bc1c0f1e0466fc011313f330/docs/assets/landing/illustrated-20261012/six-scenes.jpg).
 - `git diff --check`, repository secret scan and staged text-surface review: PASS.
 
 ## Next action

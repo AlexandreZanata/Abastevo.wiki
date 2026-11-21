@@ -3,7 +3,7 @@
 The premium gasoline icon was generated with the built-in image generation tool
 on 2026-10-09, using the existing additived-gasoline PNG as a style reference.
 This is original generic pump artwork, not a Petrobras/Podium logo. See the
-[premium category contract](docs-mobile-premium-fuel-category.md).
+premium category contract.
 
 ## Repeatable workflow
 
@@ -65,6 +65,6 @@ settings are recorded directly in the script; raw source and prompts permit
 reproduction without calling the image generator again. Model generation itself
 is nondeterministic; do not claim a seed or exact regeneration guarantee.
 
-Final measured metadata: [provenance](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/99f218303462287ad0d2122e065fa9d9759314ee/docs/assets/fuel-icons/ic_fuel_gasoline_premium_grade.provenance.json).
+Final measured metadata: [provenance](https://github.com/AlexandreZanata/Abastevo/blob/e4a67580fc368a59bc1c0f1e0466fc011313f330/docs/assets/fuel-icons/ic_fuel_gasoline_premium_grade.provenance.json).
 The normalized master is the final one-ink PNG; the untouched generated PNG
 preserves model output for future investigation.
