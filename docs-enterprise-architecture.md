@@ -63,7 +63,7 @@ Registering a new backend module touches these places, found in the current tree
 ### 2.1 Private organization repository contract
 
 EMP-PLAT-001 implements `kernel.OrgID` and `kernel.OrgScope` in the
-[shared kernel](https://github.com/AlexandreZanata/Abastevo/blob/e4a67580fc368a59bc1c0f1e0466fc011313f330/backend/internal/modules/kernel/org_scope.go).
+[shared kernel](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/e77339125a71f07c3fbcdaed6a087a53ceff04f4/backend/internal/modules/kernel/org_scope.go).
 `OrgID` parses a non-nil, dashed UUID and stores its lowercase canonical
 form. `NewOrgScope` requires a valid ID. The application resolves current
 actor, membership, role and capability before constructing the scope.
@@ -166,7 +166,7 @@ for synthetic foundation validation. The sealed adapter and its actual
 acceptance are described below; backup rules and host tests alone are not
 device protection proof.
 
-See [adapter contract and commands](https://github.com/AlexandreZanata/Abastevo/blob/e4a67580fc368a59bc1c0f1e0466fc011313f330/data/src/main/kotlin/com/anpfuel/data/enterprise/README.md)
+See [adapter contract and commands](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/e77339125a71f07c3fbcdaed6a087a53ceff04f4/data/src/main/kotlin/com/anpfuel/data/enterprise/README.md)
 and local evidence. Host SQLite
 persistence/SQL evidence is separate from deferred native Room/Keystore tests.
 
@@ -397,7 +397,7 @@ budget violations. Quick verification also follows landing asset changes.
 Company HTML/error pages are no-store/noETag with no-referrer, noindex and
 strict CSP; conditional HTML requests cannot return stale 304 responses.
 Static asset caching stays independent from private API responses.
-[Integration contract](https://github.com/AlexandreZanata/Abastevo/blob/e4a67580fc368a59bc1c0f1e0466fc011313f330/business-web/README.md) and
+[Integration contract](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/e77339125a71f07c3fbcdaed6a087a53ceff04f4/business-web/README.md) and
 local evidence.
 
 ### 3.3 Implemented scoped rate admission
@@ -524,7 +524,7 @@ X-CSRF: …
 
 ### 4.1 Implemented HTTP boundary
 
-[orgapi](https://github.com/AlexandreZanata/Abastevo/blob/e4a67580fc368a59bc1c0f1e0466fc011313f330/backend/internal/platform/orgapi/gateway.go) registers typed
+[orgapi](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/e77339125a71f07c3fbcdaed6a087a53ceff04f4/backend/internal/platform/orgapi/gateway.go) registers typed
 POST handlers under `/v1/orgs/{org_id}/`. Request DTOs embed `Session`,
 `Command` or `Page` by value and declare the module's full JSON fields.
 The entry rejects unknown/duplicate fields, noncanonical top-level names,
@@ -558,7 +558,7 @@ normalize page fields and compute canonical business-command digests
 without transport credentials. Device proof still covers the complete
 transmitted request.
 
-[ValidateOrganizationRoutes](https://github.com/AlexandreZanata/Abastevo/blob/e4a67580fc368a59bc1c0f1e0466fc011313f330/backend/internal/platform/apicontract/organization.go)
+[ValidateOrganizationRoutes](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/e77339125a71f07c3fbcdaed6a087a53ceff04f4/backend/internal/platform/apicontract/organization.go)
 checks actual chi paths/methods, guarded entry descriptors, authority
 metadata, request bodies, path scope, success/error responses and private
 cache policy in both directions. Module composition tests call this gate
@@ -600,7 +600,7 @@ cover large intermediates, reordered lines, input preservation, processing
 bounds and unknown-versus-zero. These scalar value operations carry no
 organization authority and perform no I/O; owning private use cases still
 resolve OrgScope and apply permission/revision/audit policies.
-[Oracle contract](https://github.com/AlexandreZanata/Abastevo/blob/e4a67580fc368a59bc1c0f1e0466fc011313f330/contracts/testdata/enterprise/README.md) and
+[Oracle contract](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/e77339125a71f07c3fbcdaed6a087a53ceff04f4/contracts/testdata/enterprise/README.md) and
 local evidence.
 
 ## 5. Persistence and transactions
@@ -615,7 +615,7 @@ local evidence.
 
 ### 5.1 Implemented organization database foundation
 
-Private adapters call [database.WithOrgTx](https://github.com/AlexandreZanata/Abastevo/blob/e4a67580fc368a59bc1c0f1e0466fc011313f330/backend/internal/platform/database/org_scope.go)
+Private adapters call [database.WithOrgTx](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/e77339125a71f07c3fbcdaed6a087a53ceff04f4/backend/internal/platform/database/org_scope.go)
 with an explicit `kernel.OrgScope` and perform all work through its
 `pgx.Tx` callback. The helper validates scope before pool access, refuses
 unsafe runtime roles, and parameterizes `set_config('anpfuel.org_id', $1, true)`.
@@ -627,7 +627,7 @@ superuser, BYPASSRLS or CREATEROLE privileges, and membership in an RLS
 table's owner role. Use a dedicated runtime login with schema USAGE and
 only the required table DML grants. The migrator owns the schema and tables.
 
-The [executable migration template](https://github.com/AlexandreZanata/Abastevo/blob/e4a67580fc368a59bc1c0f1e0466fc011313f330/backend/db/templates/organization_private.sql)
+The [executable migration template](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/e77339125a71f07c3fbcdaed6a087a53ceff04f4/backend/db/templates/organization_private.sql)
 defines organization-first primary and unique keys, a composite foreign
 reference and its index, and ENABLE/FORCE RLS with both USING and WITH CHECK.
 Missing or empty scope matches no rows. Malformed settings fail UUID
@@ -636,7 +636,7 @@ numbered migration and adds its FK to the organization root introduced by
 EMP-ORG-002. The template now includes that root FK and stays outside the
 applied migration chain.
 
-The integration-only [orgtest fixture](https://github.com/AlexandreZanata/Abastevo/blob/e4a67580fc368a59bc1c0f1e0466fc011313f330/backend/internal/platform/orgtest/fixture.go)
+The integration-only [orgtest fixture](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/e77339125a71f07c3fbcdaed6a087a53ceff04f4/backend/internal/platform/orgtest/fixture.go)
 creates a fresh fully migrated PostGIS database and a separate ordinary
 login. It loads the shared two-organization fixture and cleans up only its
 own database and role. Adapter tests grant that login access only to their
@@ -713,7 +713,7 @@ Persistence and failure evidence.
 
 ### 5.2 Organization audit runner
 
-EMP-PLAT-003 implements [orgaudit](https://github.com/AlexandreZanata/Abastevo/blob/e4a67580fc368a59bc1c0f1e0466fc011313f330/backend/internal/modules/orgaudit/adapters/store.go).
+EMP-PLAT-003 implements [orgaudit](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/e77339125a71f07c3fbcdaed6a087a53ceff04f4/backend/internal/modules/orgaudit/adapters/store.go).
 Feature commands resolve current write authority and call the
 `application.Runner` port with explicit scope, verified actor account,
 optional delegation, target references and the digest of the complete
@@ -728,7 +728,7 @@ commit/rollback to the runner. A matching replay skips the callback.
 Changed digest or metadata returns `ErrReused`. Business, audit and deferred
 commit failures roll back both the change and event.
 
-[Migration 000165](https://github.com/AlexandreZanata/Abastevo/blob/e4a67580fc368a59bc1c0f1e0466fc011313f330/backend/db/migrations/000165_org_audit_events.sql)
+[Migration 000165](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/e77339125a71f07c3fbcdaed6a087a53ceff04f4/backend/db/migrations/000165_org_audit_events.sql)
 adds organization-scoped keys, forced RLS, a keyset index and statement
 triggers blocking UPDATE, DELETE and TRUNCATE. The runtime role receives
 SELECT and INSERT only. Root and membership schemas are introduced by their
@@ -736,7 +736,7 @@ own tasks. EMP-ORG-002 adds the root reference in migration 000169.
 Actor references remain historical through offboarding.
 
 Sensitive reads (EMP-PRIV-005) record through `orgaudit` `AccessRecorder`/`AccessLog`.
-[Migration 000202](https://github.com/AlexandreZanata/Abastevo/blob/e4a67580fc368a59bc1c0f1e0466fc011313f330/backend/db/migrations/000202_org_sensitive_access_events.sql)
+[Migration 000202](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/e77339125a71f07c3fbcdaed6a087a53ceff04f4/backend/db/migrations/000202_org_sensitive_access_events.sql)
 adds `org_sensitive_access_events`, one append-only detail row per sensitive
 audit event (category, stage, membership, grant), written in the same runner
 transaction, with forced RLS, a guard that matches the event's action and
@@ -794,7 +794,7 @@ Sync-only codes are in [10-offline-sync](docs-enterprise-offline-sync.md) §10.2
 
 ### 7.1 Implemented transactional event foundation
 
-EMP-PLAT-010 implements [orgevent](https://github.com/AlexandreZanata/Abastevo/blob/e4a67580fc368a59bc1c0f1e0466fc011313f330/backend/internal/modules/orgevent/application/service.go).
+EMP-PLAT-010 implements [orgevent](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/e77339125a71f07c3fbcdaed6a087a53ceff04f4/backend/internal/modules/orgevent/application/service.go).
 Its default-off producer borrows the existing audit transaction. Source-owned
 catalogs define event names, target types and consumers; the caller resolves
 current authority and supplies only record references and a positive revision.
@@ -803,7 +803,7 @@ command, organization, event metadata and sorted consumer set. An identical
 command replay skips both the source callback and fan-out; changed intent
 cannot reuse an operation or adopt a pre-existing queue dedupe row.
 
-Migration [000168](https://github.com/AlexandreZanata/Abastevo/blob/e4a67580fc368a59bc1c0f1e0466fc011313f330/backend/db/migrations/000168_org_event_deliveries.sql)
+Migration [000168](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/e77339125a71f07c3fbcdaed6a087a53ceff04f4/backend/db/migrations/000168_org_event_deliveries.sql)
 adds append-only forced-RLS org_event_intents and org_event_receipts.
 Intent references the original organization audit and exact job ID.
 The existing queue carries a flat version-1 reference-only envelope with

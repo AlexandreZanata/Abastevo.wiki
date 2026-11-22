@@ -81,6 +81,8 @@
 - [docs-decisions-023-admin-suite-granted-tiers-contributors](docs-decisions-023-admin-suite-granted-tiers-contributors.md)
 - [docs-decisions-025-private-abastevo-empresas-organization-boundary](docs-decisions-025-private-abastevo-empresas-organization-boundary.md)
 - [docs-decisions-026-multilingual-public-site](docs-decisions-026-multilingual-public-site.md)
+- [docs-decisions-027-ai-reviewed-landing-translations](docs-decisions-027-ai-reviewed-landing-translations.md)
+- [docs-decisions-028-ai-reviewed-portal-translations](docs-decisions-028-ai-reviewed-portal-translations.md)
 - [docs-decisions-README](docs-decisions-README.md)
 - [docs-enterprise-README](docs-enterprise-README.md)
 - [docs-enterprise-architecture](docs-enterprise-architecture.md)
@@ -152,6 +154,7 @@
 - [docs-operations-moderation-profiles](docs-operations-moderation-profiles.md)
 - [docs-operations-monitoring](docs-operations-monitoring.md)
 - [docs-operations-operator-access](docs-operations-operator-access.md)
+- [docs-operations-payment-providers-guide](docs-operations-payment-providers-guide.md)
 - [docs-operations-payments](docs-operations-payments.md)
 - [docs-operations-premium-billing](docs-operations-premium-billing.md)
 - [docs-operations-recovery](docs-operations-recovery.md)
@@ -193,6 +196,7 @@
 - [docs-product-landing-content](docs-product-landing-content.md)
 - [docs-product-landing-guides](docs-product-landing-guides.md)
 - [docs-product-landing-organic-growth-i18n-plan](docs-product-landing-organic-growth-i18n-plan.md)
+- [docs-product-landing-organic-traffic-expansion-plan](docs-product-landing-organic-traffic-expansion-plan.md)
 - [docs-product-licensing](docs-product-licensing.md)
 - [docs-product-map-discovery](docs-product-map-discovery.md)
 - [docs-product-map-favorites-and-trips](docs-product-map-favorites-and-trips.md)
@@ -229,4 +233,4 @@
 - [docs-store-play-store-listing](docs-store-play-store-listing.md)
 - [docs-store-ugc-safety](docs-store-ugc-safety.md)
 
-_Source: AlexandreZanata/Abastevo @ e4a67580fc368a59bc1c0f1e0466fc011313f330_
+_Source: AlexandreZanata/brazil-fuel-prices @ e77339125a71f07c3fbcdaed6a087a53ceff04f4_

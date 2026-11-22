@@ -28,7 +28,7 @@ HTTP codes only.
 The deploy agent sets only images, pull policy, strategy and annotations, and
 its `rollout undo` targets the revision it recorded before its own image
 change, so the hand-set entries survive later releases. The desired state is
-recorded in [api-deployment.yaml](https://github.com/AlexandreZanata/Abastevo/blob/e4a67580fc368a59bc1c0f1e0466fc011313f330/infra/k8s/staging/api-deployment.yaml).
+recorded in [api-deployment.yaml](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/e77339125a71f07c3fbcdaed6a087a53ceff04f4/infra/k8s/staging/api-deployment.yaml).
 
 ## Stop conditions
 

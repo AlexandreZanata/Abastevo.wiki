@@ -4,26 +4,26 @@ The [product contract](docs-product-forum-contract.md) owns behavior. Preserve c
 
 ## Verified integration seams
 
-- [CommunityScreen](https://github.com/AlexandreZanata/Abastevo/blob/e4a67580fc368a59bc1c0f1e0466fc011313f330/app/src/main/kotlin/com/anpfuel/app/ui/community/CommunityScreen.kt)
+- [CommunityScreen](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/e77339125a71f07c3fbcdaed6a087a53ceff04f4/app/src/main/kotlin/com/anpfuel/app/ui/community/CommunityScreen.kt)
   renders a LazyColumn: city → contribution card → price activity → filters →
   existing station price rows. Insert exactly one Forum item between the first
   two existing items. Do not replace `FeedPriceCard` or its actions.
-- [CommunityFeedViewModel](https://github.com/AlexandreZanata/Abastevo/blob/e4a67580fc368a59bc1c0f1e0466fc011313f330/app/src/main/kotlin/com/anpfuel/app/ui/community/CommunityFeedViewModel.kt)
+- [CommunityFeedViewModel](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/e77339125a71f07c3fbcdaed6a087a53ceff04f4/app/src/main/kotlin/com/anpfuel/app/ui/community/CommunityFeedViewModel.kt)
   owns city/fuel/sort, foreground refresh and cancellation. It remains the price
   feed owner; Forum gets separate ViewModels and no price refresh loop.
-- [Routes](https://github.com/AlexandreZanata/Abastevo/blob/e4a67580fc368a59bc1c0f1e0466fc011313f330/app/src/main/kotlin/com/anpfuel/app/navigation/Routes.kt) and
-  [AnpNavGraph](https://github.com/AlexandreZanata/Abastevo/blob/e4a67580fc368a59bc1c0f1e0466fc011313f330/app/src/main/kotlin/com/anpfuel/app/navigation/AnpNavGraph.kt)
+- [Routes](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/e77339125a71f07c3fbcdaed6a087a53ceff04f4/app/src/main/kotlin/com/anpfuel/app/navigation/Routes.kt) and
+  [AnpNavGraph](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/e77339125a71f07c3fbcdaed6a087a53ceff04f4/app/src/main/kotlin/com/anpfuel/app/navigation/AnpNavGraph.kt)
   own navigation. The graph already renders a common bottom bar on ordinary
   child destinations; Forum must not mount a second bar or Scaffold inset stack.
-- [AbastevoBottomBar](https://github.com/AlexandreZanata/Abastevo/blob/e4a67580fc368a59bc1c0f1e0466fc011313f330/app/src/main/kotlin/com/anpfuel/app/navigation/AbastevoBottomBar.kt)
+- [AbastevoBottomBar](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/e77339125a71f07c3fbcdaed6a087a53ceff04f4/app/src/main/kotlin/com/anpfuel/app/navigation/AbastevoBottomBar.kt)
   owns exactly Explore, Community, Map and Profile. Its route classifier may
   require a minimal `forum/` → COMMUNITY mapping to keep selection correct on
   children; do not add/reorder tabs, change icons or alter tab-base behavior.
-- [ActionCardButton](https://github.com/AlexandreZanata/Abastevo/blob/e4a67580fc368a59bc1c0f1e0466fc011313f330/app/src/main/kotlin/com/anpfuel/app/ui/components/ActionCardButton.kt),
-  [Theme](https://github.com/AlexandreZanata/Abastevo/blob/e4a67580fc368a59bc1c0f1e0466fc011313f330/app/src/main/kotlin/com/anpfuel/app/ui/theme/Theme.kt) and
+- [ActionCardButton](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/e77339125a71f07c3fbcdaed6a087a53ceff04f4/app/src/main/kotlin/com/anpfuel/app/ui/components/ActionCardButton.kt),
+  [Theme](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/e77339125a71f07c3fbcdaed6a087a53ceff04f4/app/src/main/kotlin/com/anpfuel/app/ui/theme/Theme.kt) and
   [container guidelines](docs-android-ui-containers.md) supply current controls,
   active app theme (Energia brand palette or opt-in dynamic colors) and shared `AnpContainerDefaults` border/shape.
-- [AnpFuelDatabase](https://github.com/AlexandreZanata/Abastevo/blob/e4a67580fc368a59bc1c0f1e0466fc011313f330/data/src/main/kotlin/com/anpfuel/data/local/AnpFuelDatabase.kt)
+- [AnpFuelDatabase](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/e77339125a71f07c3fbcdaed6a087a53ceff04f4/data/src/main/kotlin/com/anpfuel/data/local/AnpFuelDatabase.kt)
   is version 36 at inspection; allocate next Room version on current main,
   update explicit migrations/schema export without destructive fallback.
 - Existing `domain`, `application`, `data`, `app` modules remain the dependency

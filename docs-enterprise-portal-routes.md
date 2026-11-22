@@ -15,6 +15,9 @@ labelled synthetic data and is not part of the landing build or `dist/`.
 | `/postos/{uuid}/` | Canonical station detail and dated history | indexable only with an official ANP price in the 8 most recent survey weeks and a complete address (D-SEO-02); otherwise `noindex,follow` | Directory + Official |
 | `/precos/` | National overview and links to fuel, state and municipality summaries | indexable | Official current revisions |
 | `/precos/{fuel-slug}/` | Fuel hub: national summary, table by state, cities with that fuel (SEO-07) | indexable when the current survey has the fuel | Official current revisions |
+| `/precos/etanol-ou-gasolina/` | Ratio between the sample means of hydrous ethanol and regular gasoline for Brazil, each state and each city, beside the general 70% reference (B-BR-SEO-12) | indexable; the page exists only when the national ratio exists | Official current revisions |
+| `/precos/{fuel-slug}/{uf}/` | One fuel in one state: summary, comparison with the previous survey, history by survey week, cities and the state ranking for that fuel (B-BR-SEO-11) | indexable; the page exists only when the state has that fuel in the current survey | Official revisions in the export window |
+| `/precos/{fuel-slug}/{uf}/{cidade-slug}/` | One fuel in one city: summary, comparison, every station with that fuel in the current survey (with its bairro and collection date), history by survey week, and the same fuel in the state and in Brazil (B-BR-SEO-11) | indexable; the page exists only when the city has at least 5 stations with that fuel in the current survey | Official revisions in the export window |
 | `/precos/{uf}/` | State summary and municipalities (lowercase UF, D-SEO-01) | indexable when the state has observations in the current survey; otherwise honest no-data page `noindex,follow` | Official current revisions + Directory geography |
 | `/precos/{uf}/{cidade-slug}/` | Municipality summary and cheapest-in-sample list (D-SEO-01) | indexable when the municipality has observations in the current survey (small samples keep the no-ranking state); otherwise honest no-data page `noindex,follow` | Official current revisions + Directory geography |
 | `/fiscalizacao/` | Source-reported official events, event-level | first page indexable when the official slice is present; pagination self-canonical `noindex,follow`; record pages always `noindex,follow` (D-SEO-03) | FQ-07/FQ-08 frozen export; FQ-06 still gated |
@@ -34,6 +37,22 @@ operator's prices or official records.
 Search URLs (`/consultar/?q=...`, `?uf=...`) are not indexable variants and
 carry a canonical link to `/consultar/`. Empty search queries and filter
 combinations are not generated as indexable pages.
+
+### Localized routes
+
+English and Spanish variants use the price hub, fuel, state, fuel-by-state,
+methodology, download and insights paths in the
+[shared route contract](docs-product-landing-organic-growth-i18n-plan.md#61-locale-registry-and-routes).
+Prices start at `/en/fuel-prices/` and `/es/precios/`. Fuel slugs come from the
+locale registry, and UF and city slugs are shared. The city allowlist contains
+the 27 capitals and 33 selected border twin cities. Eligibility still depends
+on a Portuguese counterpart in the same snapshot. City pages can link to
+Portuguese station details. Stations, fuel-by-city pages, the ethanol-to-
+gasoline ratio, enforcement, the forum and search remain Portuguese.
+
+Localized price pages link to ANP as their source and show the survey period.
+Prices use BRL and the canonical survey unit. The English and Spanish
+catalogs provide the page copy and the AI review disclosure.
 
 ### Official records
 
@@ -94,7 +113,9 @@ as follows; tests in `portalgen` prove each rule on fixtures.
   sitemap read that same decision: indexable pages are `index,follow` and in a
   sitemap; gated pages are `noindex,follow` and in no sitemap. A build with the
   global indexable switch off is `noindex,nofollow` everywhere, has no sitemap
-  and a disallowing `robots.txt`.
+  and a disallowing `robots.txt`. Enabled locales with reviewed catalogs can
+  emit permitted translations. Hreflang uses the same decision, with the
+  Portuguese page as the default. See [ADR-028](docs-decisions-028-ai-reviewed-portal-translations.md).
 - **B-BR-SEO-02 Station gate.** A station page is indexable only when the
   station has a valid official ANP price (BRL, canonical unit, collected inside
   its survey week) in one of the 8 most recent distinct survey weeks of the
@@ -107,27 +128,46 @@ as follows; tests in `portalgen` prove each rule on fixtures.
   source; slugs are unique per UF over the full IBGE table (tested). A code
   outside the IBGE table, or a slug that collides inside a build, gets the
   `-{ibge}` suffix. No page links to the retired `/precos/uf/` routes.
-- **B-BR-SEO-04 Sitemap index.** `sitemap.xml` is a `<sitemapindex>` of
-  `sitemaps/portal-{family}-{n}.xml` files (families `hubs`, `precos`,
-  `postos`, `forum`), each at most 45,000 URLs and 50 MB. Per-URL `lastmod` is the date
+- **B-BR-SEO-04 Sitemap index.** Portal output `sitemap.xml` is a
+  `<sitemapindex>` of `sitemaps/portal-{family}-{locale}-{n}.xml` files
+  (families `hubs`, `precos`, `postos`, `forum`), each at most 45,000 URLs and
+  50 MB. Each file contains the indexable pages of its family and locale. The
+  web tier exposes the portal index at `/sitemap-portal.xml` and the landing
+  sitemap at `/sitemap.xml`. Per-URL `lastmod` is the date
   the page data last changed: the current revision publication date for price
   pages and hubs derived from it, the latest valid observation date for a
   station, the official edition publication for `/fiscalizacao/`, and the build
-  date only for pages without a data date. No `priority` or `changefreq`.
+  date only for pages without a data date. Translations share the data date
+  of the Portuguese source page. No `priority` or `changefreq`.
+  The same-origin web tier serves both the landing and portal sitemap URLs in
+  its robots response, which mirrors the rendered landing robots file. Every
+  crawler group that allows crawling also disallows the admin, company, and
+  search shard paths.
 - **B-BR-SEO-05 Head contract.** Every page with a configured site URL carries
   an absolute self `<link rel="canonical">` (trailing slash), Open Graph and
-  Twitter tags (`og:site_name` `abastevo`, `og:locale` `pt_BR`, landing image
-  `/assets/brand/og-image-v1.png`). Titles use the survey end date
-  (`dd/mm/aaaa`), never “hoje”; descriptions are 120–160 characters, carry only
+  Twitter tags (`og:site_name` `abastevo`, `og:locale` from the locale
+  registry, landing image `/assets/brand/og-image-v1.png`). Titles use the
+  survey end date in the locale's format when it fits. Weekly price pages
+  use dated survey language. Descriptions are 120–160 characters, carry only
   figures shown on the page and are unique per indexable page. ALL-CAPS
   registry names are shown in Portuguese title case in the title/H1 while the
-  registry and legal names stay visible.
+  registry and legal names stay visible. A price or station page title has at
+  most 65 characters: each page lists candidates from the most to the least
+  specific and uses the first that fits, so a long place name drops the survey
+  date before it drops the place. Pages show units in words (`litro`, `m³`,
+  `botijão de 13 kg`), never the unit code; downloads and search shards keep
+  the codes. A fuel hub names the fuel's everyday synonym once, in its
+  description and lead (`álcool`, `gás de cozinha`, `gás natural veicular`).
+  Indexable members of a translation group carry the same reciprocal
+  hreflang set plus `x-default` to the Portuguese page. The canonical points
+  to the page itself.
 - **B-BR-SEO-06 Structured data.** Inline JSON-LD describes only visible facts:
   `BreadcrumbList` mirroring the visible breadcrumb (Início › Preços › UF ›
   Cidade › Posto), `CollectionPage` + `ItemList` on hubs, fuel, state and city
   pages, `GasStation` with `PostalAddress` (no ratings or offers) on stations
   and `Dataset` with `DataDownload` files, the license text shown on `/dados/`
-  and temporal/spatial coverage on `/dados/`.
+  and temporal/spatial coverage on `/dados/`. Each JSON-LD page declaration
+  uses that page's locale as `inLanguage`.
 - **B-BR-SEO-07 Linking.** City pages link nearby cities (k=8, centroid of the
   city's own station coordinates; omitted when no coordinates exist), other
   cities of the UF, the city's stations, fuel hubs and the related landing
@@ -187,12 +227,77 @@ as follows; tests in `portalgen` prove each rule on fixtures.
     posts of its UF); `/precos/` lists the 3 latest posts and their
     categories; the portal hubs, header and footer link `/forum/`. Official-
     only builds have no forum.
+  - *Feed.* An indexable build with a forum writes `/forum/feed.xml`, an Atom
+    1.0 feed of the 20 newest posts: title, the page's meta description as
+    summary, publication and update instants, author and category. The feed
+    date is the newest entry's update instant, never the build time. Only the
+    forum hub, category and post pages advertise it in their head. A build
+    without a forum, or with the global switch off, has no feed.
   - *Withdrawal and latency.* A hidden, removed or rejected post, or one whose
     source loses rights, leaves the next export, so the next release has no
     page (404) and no sitemap entry. The export reconcile job (every 6 h)
     compares a fingerprint of the exported fields with the export state and
     enqueues a build; the build enqueues a portal refresh. Worst-case latency
     is about 6 h plus build and generation time.
+- **B-BR-SEO-09 Dated answers.** A title or meta description of a price page
+  never contains the word “hoje”. The fuel hub, the fuel by area pages and the
+  city page carry a visible “Perguntas frequentes” block, and the first three
+  also carry a one-paragraph reading of the survey. Every sentence is a fixed
+  template over figures the page already shows, built without a language
+  model, and a sentence whose condition fails is left out. A “today” question
+  is answered only with the survey period, the statement that the site has no
+  live price, and the warning that the price may differ today. No page names a
+  cheapest station or uses “mais barato”, “preço atual” or “tempo real”: the
+  lowest-price question speaks of the lowest price found in a dated sample.
+  The block is visible content only; no `FAQPage` or `HowTo` markup is
+  emitted.
+- **B-BR-SEO-10 Sample mean and comparison.** The mean of a summary is the sum
+  of the latest price of each station divided by the station count, in
+  milli-BRL, rounded half up (`(2 × sum + n) ÷ (2 × n)` in integers). It is
+  shown only for a sample of at least 5 stations, the same minimum as the
+  municipal ranking. Its label is “média da amostra”, and the page says it is
+  an Abastevo calculation, never an ANP statistic. Fuel hub, state and city
+  pages compare each fuel with the previous survey: a movement of the minimum,
+  maximum and mean appears only when `analytics.CompareSummaries` reports the
+  two station samples as the same; otherwise the row says the sample changed
+  and shows the previous figures without a variation. A fuel with no summary
+  in the previous survey has no row, and a page with no row has no block.
+- **B-BR-SEO-11 Fuel by area pages.** `/precos/{fuel}/{uf}/` exists when the
+  state has a summary for that fuel, in the fuel's canonical unit, in the
+  current survey. `/precos/{fuel}/{uf}/{cidade}/` exists when the municipality
+  summary for that fuel has at least 5 stations, the municipal minimum below
+  which the portal shows no ranking and no mean; its city slug is the one of
+  the city page. A page that fails its rule is not emitted, and an emitted
+  page is indexable under the global switch. Fuel slugs have at least three
+  characters and state codes have two, so the first segment under `/precos/`
+  tells the two families apart. The page shows one fuel only: its summary row
+  and mean (B-BR-SEO-10), the comparison block, one history row per survey
+  week of the snapshot (newest first, from the first observation; a week
+  without an observation is a gap, never a zero), the cities of the state
+  with that fuel and the state ranking. The fuel hub's state table, the state
+  page's summary and each city page link it, so every page has at least the
+  three inbound links B-BR-SEO-07 asks for. The city variant lists every
+  station of the sample by price, then name, with its bairro and collection
+  date, cut at 200 rows plus ties at the cutoff, and places the city next to
+  its state and Brazil. The fuel hub's city table, the fuel by state page and
+  the city page's summary link it. One query has one page: the fuel by city
+  page owns “preço {do combustível} em {cidade}”, so the city page's title
+  names all fuels and the stations (“Preços dos combustíveis e postos em
+  {Cidade} ({UF})”) and never one fuel.
+- **B-BR-SEO-12 Ethanol to gasoline ratio.** The ratio is the sample mean of
+  hydrous ethanol divided by the sample mean of regular gasoline, both per
+  litre, for the same area and survey. It exists only when each fuel has at
+  least 5 stations in that area. It is computed as one exact fraction,
+  `(sumE × nG) ÷ (sumG × nE)`, and shown as a percentage with one decimal,
+  rounded half up, beside the general 70% reference (“abaixo de 70%”, “em
+  70%” or “acima de 70%”). `/precos/etanol-ou-gasolina/` lists Brazil, the
+  states and the cities that have a ratio, and exists only when the national
+  ratio does; the slug is reserved and is neither a fuel slug nor a state
+  code. State and city pages with a ratio show it in one line that links the
+  page, and `/precos/` and the two fuel hubs link it. The page states a
+  relation between two means: it says the general rule and that each car's
+  break-even differs, links the calculator and the guide of the landing, and
+  never says “compensa”, “hoje” or “esta semana”.
 
 ## Page fields (public allowlist)
 
@@ -279,9 +384,11 @@ as follows; tests in `portalgen` prove each rule on fixtures.
 
 ## Source and publication gates
 
-- Prices/registry: rights `RIGHTS_PENDING` (ESP-01) and the real weekly edition
-  is `BLOCKED_OVER_PRECISION` (ESP-07). Real price pages cannot be published
-  until a recorded monetary-precision policy and rights decision exist.
+- Prices/registry: attributed reuse is admitted by the owner decision EDR-394
+  (ESP-01), with the ANP attribution, source link and survey period on every
+  page. The real weekly edition is `BLOCKED_OVER_PRECISION` (ESP-07). Real
+  price pages cannot be published until a recorded monetary-precision policy
+  exists.
 - `/fiscalizacao/` stays gated until FQ-06/07 live runtime, safe station links
   and the selected official-record acceptance exist.
 - PMQC/curiosidades/downloads are optional later slices (ESP-11/12).

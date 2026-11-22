@@ -1,6 +1,6 @@
 # Stripe and Asaas provider admission v1
 
-PROVIDER_CONTRACTS_ADMITTED / ACCOUNT_PROOF_OWED / SALES_DISABLED. Owner: payment plan. Sources: [provider register](docs-backend-payments-provider-register.md). Fixtures: [Stripe v87](https://github.com/AlexandreZanata/Abastevo/blob/e4a67580fc368a59bc1c0f1e0466fc011313f330/contracts/testdata/payments/stripe-contracts-v1.json), [Asaas v3](https://github.com/AlexandreZanata/Abastevo/blob/e4a67580fc368a59bc1c0f1e0466fc011313f330/contracts/testdata/payments/asaas-contracts-v1.json).
+PROVIDER_CONTRACTS_ADMITTED / ACCOUNT_PROOF_OWED / SALES_DISABLED. Owner: payment plan. Sources: [provider register](docs-backend-payments-provider-register.md). Fixtures: [Stripe v87](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/e77339125a71f07c3fbcdaed6a087a53ceff04f4/contracts/testdata/payments/stripe-contracts-v1.json), [Asaas v3](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/e77339125a71f07c3fbcdaed6a087a53ceff04f4/contracts/testdata/payments/asaas-contracts-v1.json).
 
 This record admits the exact provider contracts, pinned client versions, auth
 rules, event/status mappings and retry limitations used by local implementation.

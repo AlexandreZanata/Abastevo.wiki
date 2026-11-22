@@ -1,6 +1,6 @@
 # Stripe/Asaas offer and lifecycle policy
 
-Owner: payment plan. Rules: [B-BR-PAY-01–24 and BUC-PAY-01–10](docs-product-payments-README.md). Golden cases: [offer-policy-v1.json](https://github.com/AlexandreZanata/Abastevo/blob/e4a67580fc368a59bc1c0f1e0466fc011313f330/contracts/testdata/payments/offer-policy-v1.json).
+Owner: payment plan. Rules: [B-BR-PAY-01–24 and BUC-PAY-01–10](docs-product-payments-README.md). Golden cases: [offer-policy-v1.json](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/e77339125a71f07c3fbcdaed6a087a53ceff04f4/contracts/testdata/payments/offer-policy-v1.json).
 
 This policy freezes the technical offer and paid-through envelope needed by the
 payment implementation. It does **not** approve a commercial price, tax/fiscal
@@ -61,8 +61,9 @@ for a versioned regional fuel-price brief derived from admitted public data.
 | Production amount | **UNRESOLVED** |
 | Sale | **DISABLED** |
 
-The candidate remains blocked by: deliverable not implemented, source
-rights/redistribution pending, demand unvalidated, price/term unresolved and
+The candidate remains blocked by: deliverable not implemented, source-digest
+approvals not recorded (the owner admitted attributed ANP reuse in EDR-394),
+demand unvalidated, price/term unresolved and
 fiscal workflow unresolved. Enterprise payment must never create organization
 membership, team access, station representation/management, a private portal or
 cross-account capability. Premium and Enterprise remain independent.
@@ -196,7 +197,7 @@ alone closes these gates.
 
 ## Golden acceptance cases
 
-[offer-policy-v1.json](https://github.com/AlexandreZanata/Abastevo/blob/e4a67580fc368a59bc1c0f1e0466fc011313f330/contracts/testdata/payments/offer-policy-v1.json)
+[offer-policy-v1.json](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/e77339125a71f07c3fbcdaed6a087a53ceff04f4/contracts/testdata/payments/offer-policy-v1.json)
 contains synthetic, versioned cases for: month-end/leap anchors, early and late
 renewal, zero grace boundaries, partial/cumulative/full refunds, pending dispute
 vs confirmed chargeback, duplicate/excess settlement, amount mismatch, method
@@ -221,3 +222,27 @@ evidence.
 
 Until all applicable inputs and the phase-specific provider proofs exist, the
 catalog remains `PRODUCTION_SALES_DISABLED`.
+
+## Organization billing envelope (EMP-GOV-009, EMP-SUBS-004)
+
+Abastevo Empresas has a separate catalog and company management surface.
+An approved organization offer binds a plan revision to a channel, merchant,
+environment, exact BRL amount and explicit provider offer reference. The
+offer and the payer agreement require recorded commercial and fiscal review.
+The company offer never enters the personal account catalog, and its
+entitlements still require the organization's membership and role gates.
+Android remains a consumption surface for this plan.
+
+Stripe card and the Asaas Pix channels use their existing provider proof
+boundaries. A verified webhook is an intake receipt. The processor retrieves
+the canonical resource before accepting a settlement. Stripe subscription
+creation does not establish that an invoice was paid. Asaas distinguishes
+a confirmed payment from funds received. Each channel must record the admitted
+settlement states and pass sandbox acceptance before sale. An unsupported
+event stays outside the subscription lifecycle. A future paid term starts at
+its recorded boundary.
+
+Reference: [Stripe subscription events](https://docs.stripe.com/billing/subscriptions/webhooks),
+[Stripe webhook verification and retries](https://docs.stripe.com/webhooks),
+[Asaas payment events](https://docs.asaas.com/docs/payment-events), and
+[Asaas webhook identity and delivery](https://docs.asaas.com/docs/receive-asaas-events-at-your-webhook-endpoint).

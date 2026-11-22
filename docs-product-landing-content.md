@@ -89,7 +89,8 @@ Frozen strings for the home page. Section order matches the [wireframes](#visual
 
 **Title** (50 characters): `abastevo | Preços de combustíveis com a comunidade`
 **Meta description** (146 characters): `Projeto de código aberto para consultar preços de combustíveis com fonte e data visíveis, separando observações da comunidade e referências da ANP.`
-**H1 (owner-approved SEO-21):** `Preços de combustíveis por estado e cidade, com dados da ANP` with the slogan `Mais informação para quem vive na estrada.` retained below it as `<p class="lp-slogan">` (strings loaded per locale from `landing/content/i18n/{locale}.json` under `home.hero`).
+**H1 (owner-approved):** `Mais informação para quem vive na estrada.` The visible heading comes from `home.hero.title` in each locale dictionary. The page title metadata retains the descriptive fuel-price wording.
+**Language picker:** The shared header marks the current language and offers plain links to published translations, falling back to the corresponding locale home. Draft languages are omitted.
 **Lead:** `Encontre preços de combustíveis, veja dados da ANP e conte com a comunidade de motoristas.`
 **Status line:** `Em desenvolvimento. O aplicativo para Android ainda não foi publicado.`
 **Hero buttons:** `Ver no GitHub` (open-source project, official CC0 GitHub mark, new tab) + `Em breve no Google Play` (honest non-link pill in prelaunch with official CC0 Play mark; verified store link only when published, new tab). No cheapest/savings/coverage/ranking promises anywhere: "melhor preço", "pagando menos", station counts, live maps and ratings are forbidden. Illustrated scenery and map lights are decorative, never station coordinates or coverage evidence.
@@ -144,7 +145,7 @@ Evaluate the chosen host against these before publication (document the verifica
 
 ## Visual contract
 
-Maintainer-reviewable static artifacts: [375 px wireframe](https://github.com/AlexandreZanata/Abastevo/blob/e4a67580fc368a59bc1c0f1e0466fc011313f330/docs/assets/landing/wireframe-375.svg) and [1280 px wireframe](https://github.com/AlexandreZanata/Abastevo/blob/e4a67580fc368a59bc1c0f1e0466fc011313f330/docs/assets/landing/wireframe-1280.svg). They are low-fidelity (structure, hierarchy, copy), generated as plain SVG with no script, font file, image or external reference, and are **not** the final visual style. Layout decisions captured there:
+Maintainer-reviewable static artifacts: [375 px wireframe](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/e77339125a71f07c3fbcdaed6a087a53ceff04f4/docs/assets/landing/wireframe-375.svg) and [1280 px wireframe](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/e77339125a71f07c3fbcdaed6a087a53ceff04f4/docs/assets/landing/wireframe-1280.svg). They are low-fidelity (structure, hierarchy, copy), generated as plain SVG with no script, font file, image or external reference, and are **not** the final visual style. Layout decisions captured there:
 
 - Mobile: one column; header logo plus three anchor links in a row (no JS); hero, comparison cards stacked, three step cards stacked, optional profiles as a list, project block with privacy summary card, app card, FAQ as full-width disclosures, quiet footer.
 - Desktop: content width about 60 rem (960 px); hero with the illustrative comparison beside the introduction; three columns for “Como funciona” and “Para quem é”; project block as two columns; app and FAQ side by side.
@@ -224,7 +225,7 @@ the approved low-fi structure; this revision changes style tokens, not layout.
 
 ## Identity assets
 
-Use only approved sources under `docs/assets/brand/`: [logo SVG](https://github.com/AlexandreZanata/Abastevo/blob/e4a67580fc368a59bc1c0f1e0466fc011313f330/docs/assets/brand/abastevo-logo.svg), [wordmark SVG](https://github.com/AlexandreZanata/Abastevo/blob/e4a67580fc368a59bc1c0f1e0466fc011313f330/docs/assets/brand/abastevo-wordmark.svg), [app icon SVG](https://github.com/AlexandreZanata/Abastevo/blob/e4a67580fc368a59bc1c0f1e0466fc011313f330/docs/assets/brand/abastevo-app-icon.svg) and [1024 px icon PNG](https://github.com/AlexandreZanata/Abastevo/blob/e4a67580fc368a59bc1c0f1e0466fc011313f330/docs/assets/brand/abastevo-app-icon-1024.png). T04 derives the favicon set (SVG, ICO, 180, 192, 512), `site.webmanifest` icons and the 1200×630 social image from them with recorded provenance; no new logo, lettering or illustration is created.
+Use only approved sources under `docs/assets/brand/`: [logo SVG](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/e77339125a71f07c3fbcdaed6a087a53ceff04f4/docs/assets/brand/abastevo-logo.svg), [wordmark SVG](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/e77339125a71f07c3fbcdaed6a087a53ceff04f4/docs/assets/brand/abastevo-wordmark.svg), [app icon SVG](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/e77339125a71f07c3fbcdaed6a087a53ceff04f4/docs/assets/brand/abastevo-app-icon.svg) and [1024 px icon PNG](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/e77339125a71f07c3fbcdaed6a087a53ceff04f4/docs/assets/brand/abastevo-app-icon-1024.png). T04 derives the favicon set (SVG, ICO, 180, 192, 512), `site.webmanifest` icons and the 1200×630 social image from them with recorded provenance; no new logo, lettering or illustration is created.
 
 ## Approvals and open inputs
 

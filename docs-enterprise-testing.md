@@ -20,7 +20,7 @@ Validation is layered. A rule is proven at the lowest level that can prove it, a
 Practice reused from the repository, unchanged:
 
 - **Targeted tests per task.** Every task runs its own meaningful tests, the affected compilation, formatting and static checks, `git diff --check` and a secret-surface review when it is done (AGENTS rule 5). Critical authorization, money, privacy, SQL, migration and job changes get their negative, failure and concurrency tests in the same task. A gate adds no behaviour and never stands in for a missing task test.
-- **Real PostGIS for SQL.** Schema, queries, row-level security, exclusion constraints and races are proven only by integration tests against real PostGIS (`go test -race -count=1 -tags=integration ./...` after `go run ./cmd/migrate`, as documented in [backend/README.md](https://github.com/AlexandreZanata/Abastevo/blob/e4a67580fc368a59bc1c0f1e0466fc011313f330/backend/README.md)), on a disposable database, never a persistent one.
+- **Real PostGIS for SQL.** Schema, queries, row-level security, exclusion constraints and races are proven only by integration tests against real PostGIS (`go test -race -count=1 -tags=integration ./...` after `go run ./cmd/migrate`, as documented in [backend/README.md](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/e77339125a71f07c3fbcdaed6a087a53ceff04f4/backend/README.md)), on a disposable database, never a persistent one.
 - **No compile-only evidence.** A build, or `go test -run '^$'`, shows that code compiles. It is never recorded as behaviour evidence.
 - **Instrumented Android tests on an emulator only.** The command is the existing `./gradlew :data:connectedDebugAndroidTest :app:connectedDebugAndroidTest` ([TEST_STRATEGY](docs-backend-testing.md)). No task installs or runs anything on the owner's device. What only a real device can show is listed as owed evidence in §7.
 - **Synthetic data and a controlled clock.** Every test uses the fixture of §3 or its own synthetic data, an injected clock, and fake adapters for providers. No test calls a third-party service.
@@ -52,8 +52,8 @@ Two cases named by the request have no row of their own and are covered directly
 
 One synthetic fixture with two fleet organizations is reused by every scenario, so that isolation is tested everywhere and numbers can be compared between tests. All names, numbers and values are invented. No real company, person, plate, CNPJ or private place appears. Vehicles are identified by fleet number; plates are left empty on purpose.
 
-The [version 1 organization fixture](https://github.com/AlexandreZanata/Abastevo/blob/e4a67580fc368a59bc1c0f1e0466fc011313f330/contracts/testdata/enterprise/fixture-two-orgs-v1.json)
-and the [Go PostGIS harness](https://github.com/AlexandreZanata/Abastevo/blob/e4a67580fc368a59bc1c0f1e0466fc011313f330/backend/internal/platform/orgtest/fixture.go)
+The [version 1 organization fixture](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/e77339125a71f07c3fbcdaed6a087a53ceff04f4/contracts/testdata/enterprise/fixture-two-orgs-v1.json)
+and the [Go PostGIS harness](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/e77339125a71f07c3fbcdaed6a087a53ceff04f4/backend/internal/platform/orgtest/fixture.go)
 exist through EMP-PLAT-002. This first fixture contains organizations A and B
 and deliberately colliding record identifiers and numbers. The people,
 assets, operational records, station organizations and Kotlin consumers
@@ -244,6 +244,18 @@ Every scenario is written as Given, When, Then. Amounts are integer centavos, qu
 - **Then** the subscription moves to `ACTIVE` once; the state history has one transition and the audit trail one event; the second and third deliveries return the stored result; no capability, limit or period is applied twice; no role assignment changes.
 - **Proves** BR-AUTH-009, EDR-024, the billing-event constraint of [06-domain-model](docs-enterprise-domain-model.md) §5 · **Profiles** `V-IDEM`, `V-JOB`, `V-SQL` · **Run by** EMP-REL-009.
 
+#### Company provider sandbox evidence
+
+Rehearse each reviewed channel separately with disposable local PostGIS and
+an existing synthetic paid charge from the approved Stripe or Asaas sandbox.
+Under B-BR-EMP-604 and BUC-EMP-315, the expected organization, subscription,
+resource, customer, contract, offer, amount and term come from the independent
+fixture review. The validation reads provider evidence through the same
+settlement processor as the worker and verifies one settlement, one active
+term and one inbox job under duplicate delivery. It does not exercise remote
+webhook delivery or create provider resources. The reproducible command and
+private fixture format are recorded in the [subscription module](docs-enterprise-modules-subscriptions.md).
+
 ### VAL-19 — Amendment of an approved fueling in a locked period
 
 - **Given** the approved fueling of FR-001 (unit `Sul`, `America/Sao_Paulo`) with `occurred_at = 2026-11-01T02:30:00Z`, 150 000 mL and 97 350 centavos. Its local time is 2026-10-31 23:30, so its reporting day is 2026-10-31 and it belongs to October 2026, which is `LOCKED`.
@@ -390,9 +402,9 @@ The matrix of [07-permissions](docs-enterprise-permissions.md) §7.3 is not samp
 
 **From the matrix to tests.**
 
-1. The role catalog `org-roles-v1` and permission registry `org-permissions-v5` are frozen source data. The independent [authorization-catalog-v5.psv](https://github.com/AlexandreZanata/Abastevo/blob/e4a67580fc368a59bc1c0f1e0466fc011313f330/contracts/testdata/enterprise/authorization-catalog-v5.psv) records each permission/role cell, coverage (`O`, `S` or `-`) and footnote conditions. Tests consume the literal fixture; expected decisions are never exported from the catalog being tested.
+1. The role catalog `org-roles-v1` and permission registry `org-permissions-v5` are frozen source data. The independent [authorization-catalog-v5.psv](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/e77339125a71f07c3fbcdaed6a087a53ceff04f4/contracts/testdata/enterprise/authorization-catalog-v5.psv) records each permission/role cell, coverage (`O`, `S` or `-`) and footnote conditions. Tests consume the literal fixture; expected decisions are never exported from the catalog being tested.
 2. Current v4 has 85 registered keys × 13 roles = 1,105 descriptor cells: 215 `O`, 54 `S` and 836 denied. This includes explicit catalog amendments in 07-permissions and registered-but-unassigned keys; the two human presentation tables are not the complete cross-product. A fixture/catalog/documentation mismatch blocks the gate. Historical catalog versions retain their original evidence.
-3. Every ordinary organization route declares its permission and complete current-authority descriptor. The full production-router gate checks registrations and OpenAPI in both directions; scoped session/bootstrap/self/device entries have their separate explicit boundaries. The independent [authorization-routes-v1.json](https://github.com/AlexandreZanata/Abastevo/blob/e4a67580fc368a59bc1c0f1e0466fc011313f330/contracts/testdata/enterprise/authorization-routes-v1.json) inventories every current route, one real representative per routed permission and every not-yet-routed obligation. Adding a route even under an existing permission requires an explicit fixture/test update. Unguarded, undocumented or incomplete-authority registrations fail before matrix execution ([09-architecture](docs-enterprise-architecture.md) §13).
+3. Every ordinary organization route declares its permission and complete current-authority descriptor. The full production-router gate checks registrations and OpenAPI in both directions; scoped session/bootstrap/self/device entries have their separate explicit boundaries. The independent [authorization-routes-v1.json](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/e77339125a71f07c3fbcdaed6a087a53ceff04f4/contracts/testdata/enterprise/authorization-routes-v1.json) inventories every current route, one real representative per routed permission and every not-yet-routed obligation. Adding a route even under an existing permission requires an explicit fixture/test update. Unguarded, undocumented or incomplete-authority registrations fail before matrix execution ([09-architecture](docs-enterprise-architecture.md) §13).
 4. For each cell the generator builds a member of organization A with exactly that role and runs these cases against a route of that permission:
 
 | Case | Setup | Expected |
@@ -459,8 +471,8 @@ These items stay owed after every local gate. A gate record lists them as owed; 
 | Provider | Object storage behaviour of the real provider (the repository already holds that emulation is insufficient evidence for storage) | Local S3-compatible storage is an emulation | One staging run per storage change |
 | Provider | Billing events from a provider's test mode; e-mail and push delivery; tile hosting for the panel map | No provider is configured for the suite | EMP-GOV-009, EMP-GOV-014, EMP-GOV-007 decide; the adapter tasks then record a test-mode run |
 | Provider | Fiscal document consultation with a real certificate | Needs an organization's own certificate | EMP-GOV-011 decides; EMP-INTEG-004 records it |
-| Legal | Answers to LV-01 to LV-13, the retention schedule, the employee notice, the processing terms and the labour boundary | Engineering cannot declare compliance | A qualified reviewer chosen by the owner, through EMP-GOV-005 |
-| Legal | Redistribution rights for public sources | Depends on the source owners | EMP-GOV-016 |
+| Legal | Answers to LV-01 to LV-12, the retention schedule, the employee notice, the processing terms and the labour boundary | Engineering cannot declare compliance | A qualified reviewer chosen by the owner, through EMP-GOV-005 |
+| Owner | ANP service-reuse decision and risk acceptance (LV-13) | EDR-394, recorded 2026-11-21; non-ANP sources require their own decision | EMP-GOV-016 |
 | Owner | Acceptance of each decision in [16-decisions](docs-enterprise-decisions.md); sequencing against the existing roadmap | Only the owner decides | EMP-GOV-001 to EMP-GOV-016 |
 | Owner | Real-production certification (the project's G09), Play distribution status and target API level (OQ-16) | Production and store accounts are outside local validation | The project's existing gates |
 | Owner | Staffing evidence for station review and support (AS-11); named pilot organizations and their consent | People, not code | EMP-GOV-010, EMP-GOV-015 |
@@ -481,4 +493,4 @@ A milestone is reached when its gate task records every listed scenario as passe
 | M5 The company sees operations as they happen | EMP-REL-006 | VAL-16, VAL-29, VAL-30 | Map decision recorded (EMP-GOV-007); list views work without the map (local F5 gate recorded in EDR-374) |
 | M6 The company understands and controls its fleet | EMP-REL-007, with EMP-REL-010 | VAL-10, VAL-11, VAL-15, VAL-20, VAL-31, VAL-32, VAL-37, VAL-38 | Indicator vectors shared by Go and Kotlin; findings lifecycle; synthetic capacity benchmark & local M6 gate recorded in EDR-384/385; M4 device matrix, VPS activation & G09 remain owed |
 | M7 Stations take part as businesses | EMP-REL-008 | VAL-17, VAL-33, VAL-34 | Stage D override recorded (EMP-GOV-015); staffing evidence recorded or the station front stays off |
-| M8 The suite is sold and connected | EMP-REL-009 | VAL-18, VAL-35, VAL-36 | Billing and rights decisions recorded (EMP-GOV-009, EMP-GOV-016); no Data sale for a source without recorded rights |
+| M8 The suite is sold and connected | EMP-REL-009 | VAL-18, VAL-35, VAL-36 | Billing decision and provider acceptance (EMP-GOV-009); EDR-394 guardrails verified across surfaces and exact input digests approved before Data activation; keep sales disabled until M8 passes |

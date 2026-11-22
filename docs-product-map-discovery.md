@@ -9,7 +9,7 @@ Companions: execution plan,
 phase registry,
 [source register](docs-architecture-sources-register.md),
 [ADR-022](docs-decisions-022-comaps-derived-native-map-engine.md) and
-[contract fixtures](https://github.com/AlexandreZanata/Abastevo/blob/e4a67580fc368a59bc1c0f1e0466fc011313f330/contracts/testdata/map-discovery/cases-v1.json).
+[contract fixtures](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/e77339125a71f07c3fbcdaed6a087a53ceff04f4/contracts/testdata/map-discovery/cases-v1.json).
 
 ## Information products
 

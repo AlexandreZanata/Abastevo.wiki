@@ -1,4 +1,4 @@
-![Abastevo](https://raw.githubusercontent.com/AlexandreZanata/Abastevo/e4a67580fc368a59bc1c0f1e0466fc011313f330/docs/assets/brand/abastevo-readme-banner-v2.svg)
+![Abastevo](https://raw.githubusercontent.com/AlexandreZanata/brazil-fuel-prices/e77339125a71f07c3fbcdaed6a087a53ceff04f4/docs/assets/brand/abastevo-readme-banner-v2.svg)
 
 # Abastevo
 
@@ -61,8 +61,8 @@ flowchart LR
 - **Infrastructure** (`infra`): k3s on a VPS behind Caddy and Cloudflare; a
   deploy agent applies signed releases built from `main`.
 
-More in [docs/architecture/](https://github.com/AlexandreZanata/Abastevo/blob/e4a67580fc368a59bc1c0f1e0466fc011313f330/docs/architecture) and the agent guide in
-[AGENTS.md](https://github.com/AlexandreZanata/Abastevo/blob/e4a67580fc368a59bc1c0f1e0466fc011313f330/AGENTS.md).
+More in [docs/architecture/](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/e77339125a71f07c3fbcdaed6a087a53ceff04f4/docs/architecture) and the agent guide in
+[AGENTS.md](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/e77339125a71f07c3fbcdaed6a087a53ceff04f4/AGENTS.md).
 
 ## Getting started
 
@@ -76,15 +76,15 @@ make quick-verify                               # the change-aware gate CI runs
 ```
 
 Backend integration tests need a disposable PostGIS; see
-[backend/README.md](https://github.com/AlexandreZanata/Abastevo/blob/e4a67580fc368a59bc1c0f1e0466fc011313f330/backend/README.md). Local Android setup, signing and the
-map engine are covered in [docs/android/](https://github.com/AlexandreZanata/Abastevo/blob/e4a67580fc368a59bc1c0f1e0466fc011313f330/docs/android).
+[backend/README.md](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/e77339125a71f07c3fbcdaed6a087a53ceff04f4/backend/README.md). Local Android setup, signing and the
+map engine are covered in [docs/android/](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/e77339125a71f07c3fbcdaed6a087a53ceff04f4/docs/android).
 
 ## Documentation
 
 - [docs/README.md](docs-README.md): documentation index.
-- [AGENTS.md](https://github.com/AlexandreZanata/Abastevo/blob/e4a67580fc368a59bc1c0f1e0466fc011313f330/AGENTS.md): how to work in this repository (humans and agents).
+- [AGENTS.md](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/e77339125a71f07c3fbcdaed6a087a53ceff04f4/AGENTS.md): how to work in this repository (humans and agents).
 - [ROADMAP.md](Roadmap.md): what is planned and not done yet.
-- [CONTRIBUTING.md](https://github.com/AlexandreZanata/Abastevo/blob/e4a67580fc368a59bc1c0f1e0466fc011313f330/CONTRIBUTING.md): contribution workflow.
+- [CONTRIBUTING.md](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/e77339125a71f07c3fbcdaed6a087a53ceff04f4/CONTRIBUTING.md): contribution workflow.
 
 ## Status
 
@@ -97,12 +97,12 @@ map engine are covered in [docs/android/](https://github.com/AlexandreZanata/Aba
 ## License and attribution
 
 Material the owner can license is under the
-[Abastevo Visible Attribution License 1.0](https://github.com/AlexandreZanata/Abastevo/blob/e4a67580fc368a59bc1c0f1e0466fc011313f330/LICENSE). Third-party use, including
+[Abastevo Visible Attribution License 1.0](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/e77339125a71f07c3fbcdaed6a087a53ceff04f4/LICENSE). Third-party use, including
 commercial use, must keep a readable credit visible during normal use:
 **Abastevo** with a link to this repository and **Alexandre Zanata
 (@AlexandreZanata)** with a link to the creator, plus LICENSE and the
-third-party notices. Original MIT notices are kept in [LICENSES/](https://github.com/AlexandreZanata/Abastevo/blob/e4a67580fc368a59bc1c0f1e0466fc011313f330/LICENSES);
-third-party components are listed in [THIRD_PARTY_NOTICES.md](https://github.com/AlexandreZanata/Abastevo/blob/e4a67580fc368a59bc1c0f1e0466fc011313f330/THIRD_PARTY_NOTICES.md).
+third-party notices. Original MIT notices are kept in [LICENSES/](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/e77339125a71f07c3fbcdaed6a087a53ceff04f4/LICENSES);
+third-party components are listed in [THIRD_PARTY_NOTICES.md](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/e77339125a71f07c3fbcdaed6a087a53ceff04f4/THIRD_PARTY_NOTICES.md).
 
 Fuel price data is published by [ANP](https://www.gov.br/anp) as open
 government data. Abastevo started from

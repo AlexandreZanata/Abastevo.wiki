@@ -12,12 +12,15 @@
   storage deployment, both inside the namespace.
 - **Releases:** merge to `main` → CI → `release-staging` publishes a signed
   manifest `ghcr.io/alexandrezanata/abastevo-release:staging` (image digests,
-  landing bundle, schema range) only when every main workflow passed. The
+  landing bundle, schema range) only when every main workflow passed. A
+  merge that lands while the previous commit is still in CI cancels that
+  commit's runs: the release gate stays closed for it without failing, and
+  the newer commit carries its changes. The
   `abastevo-deploy-agent` timer on the VPS (every 2 minutes) verifies the
   signature, checks the schema gate, takes a verified backup, runs the migrate
   Job, rolls out images, switches the landing and smoke-tests, writing a receipt.
-  Code: [`infra/deploy/agent`](https://github.com/AlexandreZanata/Abastevo/blob/e4a67580fc368a59bc1c0f1e0466fc011313f330/infra/deploy/agent), manifests:
-  [`infra/k8s/staging`](https://github.com/AlexandreZanata/Abastevo/blob/e4a67580fc368a59bc1c0f1e0466fc011313f330/infra/k8s/staging).
+  Code: [`infra/deploy/agent`](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/e77339125a71f07c3fbcdaed6a087a53ceff04f4/infra/deploy/agent), manifests:
+  [`infra/k8s/staging`](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/e77339125a71f07c3fbcdaed6a087a53ceff04f4/infra/k8s/staging).
 - **Not managed by the agent:** worker environment variables set by hand, the
   web Caddy ConfigMap (`infra/k8s/staging/web-caddy-configmap.yaml`, applied
   manually) and the registry-sync tool releases on the host.
@@ -36,7 +39,7 @@
 | Daily station registry sync | [registry-daily-sync.md](docs-operations-registry-daily-sync.md), [registry-runs.md](docs-operations-registry-runs.md), [dou-editions.md](docs-operations-dou-editions.md) |
 | Moderation | [moderation-feedback.md](docs-operations-moderation-feedback.md), [moderation-profiles.md](docs-operations-moderation-profiles.md) |
 | Static map overlay | [map-static-overlay.md](docs-operations-map-static-overlay.md) |
-| Payments (sales off) | [payments.md](docs-operations-payments.md), [premium-billing.md](docs-operations-premium-billing.md) |
+| Payments (sales off) | [payments.md](docs-operations-payments.md), [payment-providers-guide.md](docs-operations-payment-providers-guide.md), [premium-billing.md](docs-operations-premium-billing.md) |
 | Abastevo Empresas activation | [enterprise-activation.md](docs-operations-enterprise-activation.md) |
 
 ## Rules

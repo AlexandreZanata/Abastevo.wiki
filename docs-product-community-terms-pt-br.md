@@ -2,7 +2,7 @@
 
 
 Runtime consent amendment, 2026-10-12: the app bundles the complete, scoped
-[optional consent text](https://github.com/AlexandreZanata/Abastevo/blob/e4a67580fc368a59bc1c0f1e0466fc011313f330/backend/internal/platform/legalterms/text/training-consent-pt-BR.txt).
+[optional consent text](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/e77339125a71f07c3fbcdaed6a087a53ceff04f4/backend/internal/platform/legalterms/text/training-consent-pt-BR.txt).
 `GET /v1/privacy/training-terms` publishes those exact bytes with their SHA-256;
 configuration refuses a different digest. The runtime text uses the supplied
 company identity and postal address, does not assert a verified digital contact,

@@ -439,7 +439,7 @@ under current proof; new grants/changes do not.
 Authorization-conformance checkpoint (EMP-AUTH-009, EDR-063): the
 independent v4 fixture covered85 keys × 13 roles (1,105 descriptor cells); the
 current v5 fixture keeps that shape. The
-[route inventory](https://github.com/AlexandreZanata/Abastevo/blob/e4a67580fc368a59bc1c0f1e0466fc011313f330/contracts/testdata/enterprise/authorization-routes-v1.json)
+[route inventory](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/e77339125a71f07c3fbcdaed6a087a53ceff04f4/contracts/testdata/enterprise/authorization-routes-v1.json)
 and [current acceptance profile](docs-enterprise-testing.md#5-authorization-sampling)
 distinguish current-source request coverage from future permissions/scopes.
 The complete production-router gate already exists in cmd/api; this checkpoint
@@ -498,3 +498,7 @@ coverage yields `44` routed permissions (`440` role cells: `174` allowed, `266`
 denied) across `195` routed endpoints (`37` `AUDITOR` positive, `158` denied
 `FORBIDDEN`).
 Evidence
+
+The F8 lifecycle amendment (`org-permissions-v8`) adds organization-wide
+`org.lifecycle.manage` for `OWNER` with fresh company authentication. The
+other permissions and the 13 fixed roles retain the v7 definitions.

@@ -1,27 +1,27 @@
 {
   "pages": {
     "Home.md": {
-      "sha256": "763f0e5b18798a762cb9b2c785ae82ef01c6e1db72d008b984fd3c831cb02443",
+      "sha256": "1a11c10e83811317c159b5b48d6598e3f4a87afbb4161afa8c7649cd5452813a",
       "source": "README.md"
     },
     "Roadmap.md": {
-      "sha256": "7e5835ab5590444939bb9c0453a5084ea95544418b0351c889c62bd89b67c632",
+      "sha256": "00614db602331e5384634fb3ce3c52a2cce0cc66a52e9bc0069787a7e56f2b38",
       "source": "ROADMAP.md"
     },
     "Trademarks.md": {
-      "sha256": "1c4661f63cf5990e7d4b1ae1a58a79227dff316567e0086ada4a5adc43419f4f",
+      "sha256": "eb6f67fadfa1a93774fb11df0e42be3fd22350b5026734ba3d7e97c7bf8547c7",
       "source": "TRADEMARKS.md"
     },
     "_Sidebar.md": {
-      "sha256": "0d441d7bad47bb86d60bde18f18d5bf7d30ca01533717205a15345db15dd024b",
+      "sha256": "7aaf637cf54b23f4aa9cf1935ac9ab59483cc57e50c8c0351d9d0a958df0209f",
       "source": "generated:_Sidebar"
     },
     "docs-README.md": {
-      "sha256": "6b872a3559cc5154e31d47c79bbd1684296987f7b0b1e4f9c46dccb3c40780ea",
+      "sha256": "a01a6a5d56a7b4746805783053fc45513a76239d7dcc5a3eee0d6f92368db8b2",
       "source": "docs/README.md"
     },
     "docs-android-build.md": {
-      "sha256": "36786b834322cfabc512fe962b83fa7a797c5f44fa4c384056cc33ab53e3f89e",
+      "sha256": "df8f6ecb06b5251ce9490d4cb605832fb79f36ab6f6beeaeeb8603a883e82936",
       "source": "docs/android/build.md"
     },
     "docs-android-design-system.md": {
@@ -29,7 +29,7 @@
       "source": "docs/android/design-system.md"
     },
     "docs-android-forum.md": {
-      "sha256": "41c9331c2d393d1b19701820dfc24eb8980f0316d5b7d7c64c9769b69326f987",
+      "sha256": "9cb1175691958fcff75bd778c713ac6092b34977bea4e98e5f0a87fcf75730c2",
       "source": "docs/android/forum.md"
     },
     "docs-android-games.md": {
@@ -37,7 +37,7 @@
       "source": "docs/android/games.md"
     },
     "docs-android-map-engine.md": {
-      "sha256": "28fb8e8c889292de91d8c87e12d33aa039583ec89bbd7900d9102fad03adab70",
+      "sha256": "1524cdb1ded2cd980f2b81bef9831e557bbda1b3374f94d9730cffbff5dac35a",
       "source": "docs/android/map-engine.md"
     },
     "docs-android-navigation.md": {
@@ -61,7 +61,7 @@
       "source": "docs/android/premium-integration.md"
     },
     "docs-android-release.md": {
-      "sha256": "0702d909beb0920babe3ee1b0824cb9e1e7e0a2bc93d1dfaf28cf122abefc0a5",
+      "sha256": "c39d7dc9ffda5037f36f5b13e7ad37cbed5e180a4fc9e551c7c75baa3967ff77",
       "source": "docs/android/release.md"
     },
     "docs-android-ui-containers.md": {
@@ -69,11 +69,11 @@
       "source": "docs/android/ui-containers.md"
     },
     "docs-architecture-android-stack.md": {
-      "sha256": "8ebeccc2248a214e4697db4d417ceba551ef5ff79d407f41f150503baf3cfa3d",
+      "sha256": "5092cf5487ddb3cacca3479f79d1941efc465bd06769245512eddbc9728b0fb2",
       "source": "docs/architecture/android-stack.md"
     },
     "docs-architecture-android.md": {
-      "sha256": "b6e05adc62f45d44e072befed27c5de03ce816819474ecd3b761a5886a7e62ae",
+      "sha256": "09b6b2e510efefddc4c8f504258f9773111871567623692ac6ae403d450a5606",
       "source": "docs/architecture/android.md"
     },
     "docs-architecture-backend.md": {
@@ -81,11 +81,11 @@
       "source": "docs/architecture/backend.md"
     },
     "docs-architecture-data-sources.md": {
-      "sha256": "065c1799ecb68d3bc1c461022cea7588264f602749bd4c9d060c96d7ca790c64",
+      "sha256": "b89fa9c7b00f2b33ca3126f0ee31579f1d4f50628f11d886cc678e475508a5b9",
       "source": "docs/architecture/data-sources.md"
     },
     "docs-architecture-overview.md": {
-      "sha256": "69d244150feb90cf6f14a61e18a40ef2518a5d872c867428a2c1cbc00ee8fae8",
+      "sha256": "b6a01a55cc78c0f08520ebb5681c88c62680b2488ffe67b36b7073746bff36ad",
       "source": "docs/architecture/overview.md"
     },
     "docs-architecture-sources-ev-research.md": {
@@ -101,11 +101,11 @@
       "source": "docs/architecture/sources/national-stations.md"
     },
     "docs-architecture-sources-register.md": {
-      "sha256": "6b75d85ddd5d655848034ea4bf655675786fb54909d92a5ef342909c4c0565d5",
+      "sha256": "e2b6304ee2ff737f611e9d1eaa4f78c19a5b212b3f4aff2a108f1f31c453ebc4",
       "source": "docs/architecture/sources/register.md"
     },
     "docs-assets-app-tutorial-CAPTURE_CONTRACT.md": {
-      "sha256": "eb7597c7d645699deb06d6be262e3cdb92d1c2f1d64ffd9f2dc6ecb98925f709",
+      "sha256": "f3ea362b8ef5ab8700f874dbda6cb75bd7a546c03094485a8ed1d7e7237c26c4",
       "source": "docs/assets/app-tutorial/CAPTURE_CONTRACT.md"
     },
     "docs-assets-app-tutorial-FABLE_LANDING_POLISH_PROMPT.md": {
@@ -113,7 +113,7 @@
       "source": "docs/assets/app-tutorial/FABLE_LANDING_POLISH_PROMPT.md"
     },
     "docs-assets-app-tutorial-README.md": {
-      "sha256": "6a75abf216fcd00388fd7ec2eff1ee6371583f8f319d43e3adef0a8442ed7131",
+      "sha256": "62651868d87d983c3929447b1a64ed7d1d14ea02049ec30558ab347b9f30bc83",
       "source": "docs/assets/app-tutorial/README.md"
     },
     "docs-assets-attribution.md": {
@@ -121,7 +121,7 @@
       "source": "docs/assets/attribution.md"
     },
     "docs-assets-brand-README.md": {
-      "sha256": "2d5b51afa5741a0c24dba646cd093843074c8d23e25036c2ef174b2f9c0707e5",
+      "sha256": "e0928e04ef7d5dc47838cdee02325248d340952c34e6c514118ae813b67a2322",
       "source": "docs/assets/brand/README.md"
     },
     "docs-assets-flags-ATTRIBUTION.md": {
@@ -129,27 +129,27 @@
       "source": "docs/assets/flags/ATTRIBUTION.md"
     },
     "docs-assets-fuel-icons-README.md": {
-      "sha256": "c57bc4c9f0609c77041d3f02e5339a4ae08f24642326a2178a59de3a13a42afd",
+      "sha256": "304178fc1290de5232732b1d2acff964fd5836afd6099b3b8908490a68b859eb",
       "source": "docs/assets/fuel-icons/README.md"
     },
     "docs-assets-games-fuel-v1-README.md": {
-      "sha256": "c83a3169debcebc96dc2a448e28a2868c145190d69337aa1406eb20ef93d8e94",
+      "sha256": "e5a428d9f9584feba60441f8bb6017c53bb3c19a97c71772d04f7cbafc28870b",
       "source": "docs/assets/games/fuel-v1/README.md"
     },
     "docs-assets-home-icons-README.md": {
-      "sha256": "0ef53f5a722a8d1d15ace785b2d8221f6dc06e4f9e00c4898b4ff0601d83ef4c",
+      "sha256": "36bf1b024244f6385b620ea3a8f5aabfda1521188bf05cfc063c0b9074915c79",
       "source": "docs/assets/home-icons/README.md"
     },
     "docs-assets-landing-fleet-android-20261012-BRIEF.md": {
-      "sha256": "eb921c0ff34c55022aedeeddd5f82861f9ad3f452c95ce9b25a6eb704d0a0622",
+      "sha256": "2e68e4cd61d945908239b275ba5046e2d137c6fcd7259da4e717b1ab9aab5732",
       "source": "docs/assets/landing/fleet-android-20261012/BRIEF.md"
     },
     "docs-assets-landing-hero-20261011-BRIEF.md": {
-      "sha256": "8fa7ac03080f0f057b402d8af3b2a6be10d8f48eb752686abe579efdbfb85f90",
+      "sha256": "a945b66e04eb95650116e8764ca988ec527b1022caeabb0e79278dda4e9f67ab",
       "source": "docs/assets/landing/hero-20261011/BRIEF.md"
     },
     "docs-assets-landing-illustrated-20261012-BRIEF.md": {
-      "sha256": "c20f1e922abde943b729eb0bf674d8ac746744ce99c265481549be13142059f3",
+      "sha256": "8bcf6c37ba0d6b5ac15fee9c3741e2ac281a32b27bbce08ab398d4457a35f64a",
       "source": "docs/assets/landing/illustrated-20261012/BRIEF.md"
     },
     "docs-assets-landing-illustrated-20261012-README.md": {
@@ -157,7 +157,7 @@
       "source": "docs/assets/landing/illustrated-20261012/README.md"
     },
     "docs-assets-landing-minimal-20261012-BRIEF.md": {
-      "sha256": "bbe6e1cb4b4dd51da02786421cefebe080ff8e6906136c0cc750ad4f7cc69d8e",
+      "sha256": "179ee751163186fefdc39c2fb69e9b9b8ae32c696a14cef5cdc8e2d59f22ef33",
       "source": "docs/assets/landing/minimal-20261012/BRIEF.md"
     },
     "docs-assets-landing-open-data-20261026-BRIEF.md": {
@@ -169,7 +169,7 @@
       "source": "docs/assets/landing/redesign-20261011/PREPARATION_EVIDENCE.md"
     },
     "docs-assets-landing-redesign-20261011-README.md": {
-      "sha256": "a82ba7ce9b7aa144569e605b76ae09395bcf6ccef4d408cc6e68928c4bd539e1",
+      "sha256": "bc13d392e25412c26ea94836b64f7616f83eaa27fa72a81743a52bd21633bbc6",
       "source": "docs/assets/landing/redesign-20261011/README.md"
     },
     "docs-assets-landing-redesign-20261011-REFERENCE_BRIEF.md": {
@@ -177,7 +177,7 @@
       "source": "docs/assets/landing/redesign-20261011/REFERENCE_BRIEF.md"
     },
     "docs-assets-landing-sync-20261012-BRIEF.md": {
-      "sha256": "686d51dfd6a1bbf6c68354dd426825d4093d347abe499d7c4d3ef116f305bf06",
+      "sha256": "24c017f8da136d8d6f3a67c56654cb43ec14a8b3446e3ec4036e9c5752e283c5",
       "source": "docs/assets/landing/sync-20261012/BRIEF.md"
     },
     "docs-assets-map-icons-README.md": {
@@ -189,7 +189,7 @@
       "source": "docs/backend/anp-ingestion.md"
     },
     "docs-backend-api.md": {
-      "sha256": "8048ee7ce893073dbc4a6ec94660343509402edfe5730bc489684ca4a7b07504",
+      "sha256": "aba3568d9c1686a95cea9331fad0bbc917972efa444183a91a36dcf72dcbce3e",
       "source": "docs/backend/api.md"
     },
     "docs-backend-community-pricing.md": {
@@ -221,11 +221,11 @@
       "source": "docs/backend/forum/sources.md"
     },
     "docs-backend-payments-provider-admission.md": {
-      "sha256": "cfe6b0ac8dfb99123075a9e13b2514635eb03196210460e7ac6153abc90a3a44",
+      "sha256": "256e5fbe0324e01a8c193ce59e4026e2d346773d261628f990af2c194afd7c9f",
       "source": "docs/backend/payments/provider-admission.md"
     },
     "docs-backend-payments-provider-register.md": {
-      "sha256": "e2ae240c40d3081d985ad96367bb7838b4c36e5583473580926635faac748f0e",
+      "sha256": "242ab3843ee4c7b6f1fc9f493299b2a1b40808b8fde2cc44e2fe5bc2ce1f8a21",
       "source": "docs/backend/payments/provider-register.md"
     },
     "docs-backend-photos-capture.md": {
@@ -245,7 +245,7 @@
       "source": "docs/backend/premium/cloud-protocol.md"
     },
     "docs-backend-testing.md": {
-      "sha256": "2b7cdd9ce0022b22dcfa328a42f059d012c82698dabb4b6c89bd969e8f3c6735",
+      "sha256": "d684675ce052ba7f41accfbe7abc9457e6cc99fedba5ee947227640473516456",
       "source": "docs/backend/testing.md"
     },
     "docs-backend-toolchain.md": {
@@ -253,15 +253,15 @@
       "source": "docs/backend/toolchain.md"
     },
     "docs-brand-app-icons.md": {
-      "sha256": "bd880d5433da93c0e215f385e329a9c8fab3709d75304ee343fc0c5ccd602ef2",
+      "sha256": "5ec4da3ead8e0c024c0a292bce2bbb34a5228a044430c951c092005f2a673f8a",
       "source": "docs/brand/app-icons.md"
     },
     "docs-brand-identity.md": {
-      "sha256": "476d0b69851e6bb44c0fd5cc43d6942c8669c45052744e8d6ced699e3f2133c4",
+      "sha256": "f8b0a4ff4ea7f499d31006d10205dc042c3d37480b2c34343fc9137552e820b3",
       "source": "docs/brand/identity.md"
     },
     "docs-decisions-001-kotlin-compose-stack.md": {
-      "sha256": "66206776716453f22f9ce0e9e96d737c0d43ff4a68d252ab1fa18a156f36bc8e",
+      "sha256": "038cbb14307176eda567e9c390713114b283445f3d37f87acdbdcc09d86b5c44",
       "source": "docs/decisions/001-kotlin-compose-stack.md"
     },
     "docs-decisions-002-price-import-immutability.md": {
@@ -329,11 +329,19 @@
       "source": "docs/decisions/025-private-abastevo-empresas-organization-boundary.md"
     },
     "docs-decisions-026-multilingual-public-site.md": {
-      "sha256": "d7de46389d281faf2dd1aa90527b96cb5b7f25918c45994b5efa710f34c490d1",
+      "sha256": "92052810e8b1f7a905441db5375e8b6a5a8aa3337f1cfbe14a8729dd5732f5d4",
       "source": "docs/decisions/026-multilingual-public-site.md"
     },
+    "docs-decisions-027-ai-reviewed-landing-translations.md": {
+      "sha256": "066c62da8c10322a194fbc443131e0cdef9f03bc8c8e63f8a550058832efd8a1",
+      "source": "docs/decisions/027-ai-reviewed-landing-translations.md"
+    },
+    "docs-decisions-028-ai-reviewed-portal-translations.md": {
+      "sha256": "7706b869abaefe98d155b68ec4debb5928d73ba44001a6b79db43b40b2f1dbd8",
+      "source": "docs/decisions/028-ai-reviewed-portal-translations.md"
+    },
     "docs-decisions-README.md": {
-      "sha256": "84b6256938a31e56ac354318df08bce39c1963fedd7195b4d9622934f8069536",
+      "sha256": "de12f36ca5d7d70fb2d7b7fc2653f062d57fea2bdc853e54c8b43eca129d4b65",
       "source": "docs/decisions/README.md"
     },
     "docs-enterprise-README.md": {
@@ -341,15 +349,15 @@
       "source": "docs/enterprise/README.md"
     },
     "docs-enterprise-architecture.md": {
-      "sha256": "19cd516b83ffebf01ba9bb958c3a95a98d051df9c26b49948fbe6151ec548c12",
+      "sha256": "87e4d65170319042328d454f33f7104b5e211bd16f8ec43b6f404d344ff97a9e",
       "source": "docs/enterprise/architecture.md"
     },
     "docs-enterprise-backlog-INDEX.md": {
-      "sha256": "ac3bc5ccb8aeca54f2b2498ed07cb067b85172a340a3158b3430b4b211f10cbd",
+      "sha256": "cde34a07f245c8d4867b49ac1ef5e590ffccac0cde3b7e3298e240548ff5fb30",
       "source": "docs/enterprise/backlog/INDEX.md"
     },
     "docs-enterprise-backlog-ep00-governance.md": {
-      "sha256": "7b21f5ae2211cc138e71ba1c17fd5ece7b5d4da2f905de973892130fa4e05af9",
+      "sha256": "7d1c2ddc5cfe71b683e0230f9a652ba0d943f5c936ebfbb7c83f2a7a06050b83",
       "source": "docs/enterprise/backlog/ep00-governance.md"
     },
     "docs-enterprise-backlog-ep01-platform.md": {
@@ -417,7 +425,7 @@
       "source": "docs/enterprise/backlog/ep16-subscriptions.md"
     },
     "docs-enterprise-backlog-ep17-data.md": {
-      "sha256": "396e3237d0c5b76c3ccf78b0904ae59f2c1c6f646623eadb6afa13d60abd858b",
+      "sha256": "75c6707fb656553235375bb95d90f4b5d51d1b6db231038d22f97b6769de7ab0",
       "source": "docs/enterprise/backlog/ep17-data.md"
     },
     "docs-enterprise-backlog-ep18-imports-notifications-integrations.md": {
@@ -429,7 +437,7 @@
       "source": "docs/enterprise/backlog/ep19-back-office.md"
     },
     "docs-enterprise-backlog-ep20-release.md": {
-      "sha256": "09597424bb17266d986dad3da3a7ceea7fea32d23303bf8d52df73a3a659af82",
+      "sha256": "c8e1820781bc1cfc7ba7ca7c70e21c5fa26b8540d6a8cd438da549ca71acfa82",
       "source": "docs/enterprise/backlog/ep20-release.md"
     },
     "docs-enterprise-business-rules.md": {
@@ -437,19 +445,19 @@
       "source": "docs/enterprise/business-rules.md"
     },
     "docs-enterprise-contract.md": {
-      "sha256": "2010c4a6d6ef939f35ecca8455846d7e7ab11714dcc22efc1813f75574741920",
+      "sha256": "3d86d43263cdd0ac7489f63e701ac86101cb71f87423d34a2287dea41b5c1868",
       "source": "docs/enterprise/contract.md"
     },
     "docs-enterprise-conventions.md": {
-      "sha256": "de7bb69169197f8d154ba2440feb983b654e1983a2b6eef90cba2fb4a208a195",
+      "sha256": "575c87420d9102d947d41155f5150452efca02552bb380cf6af0fe1ae8937b25",
       "source": "docs/enterprise/conventions.md"
     },
     "docs-enterprise-data-offering.md": {
-      "sha256": "f51ca268b8904932d662cbe0a9c1ca614e392e0471d6c68f800ea08cf65707bb",
+      "sha256": "ba241578ef5809a0052e03a08462a55ea1775d789f58b346a3295b1bc0f56dcd",
       "source": "docs/enterprise/data-offering.md"
     },
     "docs-enterprise-decisions.md": {
-      "sha256": "113727d18b5102e263746bb2a1f53979a3de651035e6b963accb8927d0c560e7",
+      "sha256": "643de47f4217cb0fe3382a3fdb90ffa1f5a7375d8f42040e857e5b706794b129",
       "source": "docs/enterprise/decisions.md"
     },
     "docs-enterprise-domain-model.md": {
@@ -465,15 +473,15 @@
       "source": "docs/enterprise/journeys.md"
     },
     "docs-enterprise-modules-back-office.md": {
-      "sha256": "a9b42186b29c588d90d7aa4d882caf1e22a352503127057b180b23694e610b0f",
+      "sha256": "1490a016d46e1ff662c85a001ca141571b335d5a372e71e53e39ece3a36e7711",
       "source": "docs/enterprise/modules/back-office.md"
     },
     "docs-enterprise-modules-data.md": {
-      "sha256": "3bc9321a14d3a5cd4b4c14d15173965b965fe2b31d514e9274ba72d17eaaf9b4",
+      "sha256": "110939e4d03edeeb6069eb656cb24a82ae406a7088ae6cbccc480ac81338a70b",
       "source": "docs/enterprise/modules/data.md"
     },
     "docs-enterprise-modules-documents.md": {
-      "sha256": "de52dce6d8748c4d4d8621aacff8b2bb76a0d0082002719687354571b1af7d58",
+      "sha256": "17d79b7b50b249cf5450462f9e351dbf54977b704818874fe8156c9d523125e5",
       "source": "docs/enterprise/modules/documents.md"
     },
     "docs-enterprise-modules-expenses-finance.md": {
@@ -489,11 +497,11 @@
       "source": "docs/enterprise/modules/fuel-stock.md"
     },
     "docs-enterprise-modules-fuelings.md": {
-      "sha256": "424d2e20fceeb181c6731f2c9e3339de797a2a653751c1935c2206c9c6e95d15",
+      "sha256": "ee8fcf663bfe8ec486820efa059e03f17ca6341419e0add4022925b1182cf2fe",
       "source": "docs/enterprise/modules/fuelings.md"
     },
     "docs-enterprise-modules-gps-navigation.md": {
-      "sha256": "f51503445d7f39b92b5de8a5cc0a2b8e96056a73e25fc67b072195160b354a8a",
+      "sha256": "77e8332cafc2cd3427a2b4303b927e9a1e82e1f344da7a763bbb812c5f578c86",
       "source": "docs/enterprise/modules/gps-navigation.md"
     },
     "docs-enterprise-modules-identity.md": {
@@ -501,7 +509,7 @@
       "source": "docs/enterprise/modules/identity.md"
     },
     "docs-enterprise-modules-imports-notifications-integrations.md": {
-      "sha256": "8a444c187bbadcb6fb219e647cce997176dcb1d54037aab3d905305e28b77fb7",
+      "sha256": "1f4a9280d571e2edeeb316697c79372a325dbbdb17efed47457fbda14cf6e940",
       "source": "docs/enterprise/modules/imports-notifications-integrations.md"
     },
     "docs-enterprise-modules-intelligence.md": {
@@ -513,7 +521,7 @@
       "source": "docs/enterprise/modules/maintenance.md"
     },
     "docs-enterprise-modules-organizations.md": {
-      "sha256": "c53772a56ee1eb94d44fc70e94988c41b866a9345a66bace777823dc53ec589c",
+      "sha256": "fda33c5aca9b9603f8ee21a3839354450e8b512d95efdee716f926b7c8d9ba0a",
       "source": "docs/enterprise/modules/organizations.md"
     },
     "docs-enterprise-modules-station-claims.md": {
@@ -525,7 +533,7 @@
       "source": "docs/enterprise/modules/station-commerce.md"
     },
     "docs-enterprise-modules-subscriptions.md": {
-      "sha256": "caedaf73ff08e112f595e075ff455cbfefd6d0f97680b71a9d74ae1f07e4df30",
+      "sha256": "dadbbbdcfffcafed1b5fb51657f89cb3129f9add07bad513ebec17383b0093f7",
       "source": "docs/enterprise/modules/subscriptions.md"
     },
     "docs-enterprise-modules-trips.md": {
@@ -533,27 +541,27 @@
       "source": "docs/enterprise/modules/trips.md"
     },
     "docs-enterprise-offline-sync.md": {
-      "sha256": "2d4b4e34f513342e654834767999cf24f3c2eed7cbf0a9f44b372b9cccdf3ffe",
+      "sha256": "0d007d90ae476acd3991d478f5ac831f0900d322f77a2b047e5547070ce9e5a7",
       "source": "docs/enterprise/offline-sync.md"
     },
     "docs-enterprise-permissions.md": {
-      "sha256": "fdf3db056da0804fa8802993fc18e57995a35a94a351359730c1316d62346db9",
+      "sha256": "ea06962b2e0125d20bd284bf26c251ba42f283154525b8e761ad0f2eacab6eeb",
       "source": "docs/enterprise/permissions.md"
     },
     "docs-enterprise-portal-routes.md": {
-      "sha256": "1f0291549bf986f3d398e733c1b9fd18009845fcd31a044fb82ca0833948c650",
+      "sha256": "751889d7d523d93f8bc095125e4dfc744e5782289fe41eb687361f36fd4dfc62",
       "source": "docs/enterprise/portal-routes.md"
     },
     "docs-enterprise-privacy-security.md": {
-      "sha256": "1972c5d2a8c2deab3a474d89e67bb2f8dde0557f339b9d7b3f890b68bca73341",
+      "sha256": "10cd85947f0c99ac2ea49e6401230082cf49d87a2d70c6c26dbcc2f0dbd22d95",
       "source": "docs/enterprise/privacy-security.md"
     },
     "docs-enterprise-product-vision.md": {
-      "sha256": "ef8694f5f0ae3bbd8beb71985108e92b8f3510bfc9481179dc970335e3f1f2b8",
+      "sha256": "c72e62e179377e4085688234387b72b51e82f3ac473b5152cef473421fb5066b",
       "source": "docs/enterprise/product-vision.md"
     },
     "docs-enterprise-source-admission.md": {
-      "sha256": "b16f46618e9b94c4bab20220331466dae4ed74140c4eb92c430a4efc88fc52f5",
+      "sha256": "ab549d04ad511730cc5482934876d247d55b6261442ea942415774c22d81d3de",
       "source": "docs/enterprise/source-admission.md"
     },
     "docs-enterprise-state-model.md": {
@@ -561,7 +569,7 @@
       "source": "docs/enterprise/state-model.md"
     },
     "docs-enterprise-testing.md": {
-      "sha256": "e8929fbeba150743bdd1a95df19084d6baafdacd51af0dea7c4aaa57c46c2628",
+      "sha256": "2fe0e116a85a69a8cbc3d060adb60ebc6080998b585ffb3431c9162fc46ef392",
       "source": "docs/enterprise/testing.md"
     },
     "docs-enterprise-ux-app.md": {
@@ -573,7 +581,7 @@
       "source": "docs/enterprise/ux-web.md"
     },
     "docs-operations-README.md": {
-      "sha256": "554eebf2178c343e1f8ded61df51a48b7b45d20e21e93563d8865b16a5e57d52",
+      "sha256": "55bf0ed90166263f73adc035a03fbb7d94828c50323bec69d4a6d8ad2d90c68b",
       "source": "docs/operations/README.md"
     },
     "docs-operations-backup.md": {
@@ -581,7 +589,7 @@
       "source": "docs/operations/backup.md"
     },
     "docs-operations-deploy-agent.md": {
-      "sha256": "c9d6628c13c04d7b1e69222ccbe5a3356e4276409df385fec604cc5f22fab03d",
+      "sha256": "e6f795c6630fd0ab44a777f2d1ae5cb50ae5aad24be9512b206a4c7da64360c6",
       "source": "docs/operations/deploy-agent.md"
     },
     "docs-operations-dou-editions.md": {
@@ -593,7 +601,7 @@
       "source": "docs/operations/edge-cache.md"
     },
     "docs-operations-enterprise-activation.md": {
-      "sha256": "5825596cb50657dae784c5cc09b29c2f2ecdfa79ed467143f0e46a1a5a0d2cc4",
+      "sha256": "1788be6f4cafa248cfc42b9aa985659fe9afe1dd379367b888deddf2a7e539d9",
       "source": "docs/operations/enterprise-activation.md"
     },
     "docs-operations-map-static-overlay.md": {
@@ -616,8 +624,12 @@
       "sha256": "67de19c22d5aaf19a1e979dd15c71f51b30f83b056d9e80da826a3c3df171f26",
       "source": "docs/operations/operator-access.md"
     },
+    "docs-operations-payment-providers-guide.md": {
+      "sha256": "f1b36883d02557044e46a6086ebed4e245564382ee857cf11f357c8c511422d9",
+      "source": "docs/operations/payment-providers-guide.md"
+    },
     "docs-operations-payments.md": {
-      "sha256": "22b22511d26972938d188cfa18978562b6549527895be8596db85df6b42b1e94",
+      "sha256": "451b25906062b85fae0a2295b95d82ed62f3d30c67807d40d7f475bdeeb259a5",
       "source": "docs/operations/payments.md"
     },
     "docs-operations-premium-billing.md": {
@@ -629,7 +641,7 @@
       "source": "docs/operations/recovery.md"
     },
     "docs-operations-registry-daily-sync.md": {
-      "sha256": "926cd6164a33cb5db60e8cdb4f22e99c765b713ab180988044e25f2501d03f01",
+      "sha256": "0118396251f7d682055fea0fa6ca8d3b9652c6e7bd5510feba0bcef68d2a9d59",
       "source": "docs/operations/registry-daily-sync.md"
     },
     "docs-operations-registry-runs.md": {
@@ -637,7 +649,7 @@
       "source": "docs/operations/registry-runs.md"
     },
     "docs-product-README.md": {
-      "sha256": "4b91262e764b25e3dccf98ecc17516870d2b6925dc3acb58169db93abdd13e46",
+      "sha256": "4a9a77069612b416a8b8ff22687b639bbcf8b2dc6a237c17ac86df6015060783",
       "source": "docs/product/README.md"
     },
     "docs-product-admin-tiers.md": {
@@ -665,7 +677,7 @@
       "source": "docs/product/community/safety.md"
     },
     "docs-product-community-terms-pt-br.md": {
-      "sha256": "624c8d21b652ec8319396654c2689b4ad70c2a83473aa7963dadbc3151ebe2e7",
+      "sha256": "e3714e4b388efa822335fe73e4f43fbd5dd9e46ee6f0330e213fd4081a825690",
       "source": "docs/product/community/terms-pt-br.md"
     },
     "docs-product-driver-suite-README.md": {
@@ -737,7 +749,7 @@
       "source": "docs/product/ev/energy-model.md"
     },
     "docs-product-ev-financial-method.md": {
-      "sha256": "e6814f9d34db3d67712672181a72bce2c46acebf5bddaafda94e2027626e973f",
+      "sha256": "b47bc7e47f8579cebe5a198140e5f86e40399bd82dda56bdf4bde191474a0065",
       "source": "docs/product/ev/financial-method.md"
     },
     "docs-product-ev-journey-ui.md": {
@@ -745,15 +757,15 @@
       "source": "docs/product/ev/journey-ui.md"
     },
     "docs-product-ev-preparation.md": {
-      "sha256": "9434c0368673eb00335c6329063179a7fbcbe0bcb56e37df3913d745276a56a3",
+      "sha256": "eca07aae220e0f062c4900592bafbfc6cc50fb41ad9bd87d86cd876f5550bbd3",
       "source": "docs/product/ev/preparation.md"
     },
     "docs-product-ev-typed-data.md": {
-      "sha256": "4463e21f715e989330e1abbaa5d38da4af67eef3e0ea3b8a3dd56d173c06fde6",
+      "sha256": "310800bb2c4db26c9c81129bae352864a25d8db62bce7e419019ccfe5b8a8575",
       "source": "docs/product/ev/typed-data.md"
     },
     "docs-product-exploration.md": {
-      "sha256": "582f0e4bc878f41887baf8af939435a1e4a4e86dd06b3744373c78c1f6cca5f9",
+      "sha256": "a671b4065adb526bba1adde5ea70a1205735b18155f55064a99375c1699fa73d",
       "source": "docs/product/exploration.md"
     },
     "docs-product-forum-contract.md": {
@@ -769,7 +781,7 @@
       "source": "docs/product/glossary.md"
     },
     "docs-product-landing-content.md": {
-      "sha256": "80f8080574358bfc50cb2907477daeffbfcbf3fa83c4235f54ec903054f1c9e4",
+      "sha256": "b177a6395c2876a144bb47e7692631fd2bc697d841f2bc3e0d2a8c0807ec7462",
       "source": "docs/product/landing/content.md"
     },
     "docs-product-landing-guides.md": {
@@ -777,15 +789,19 @@
       "source": "docs/product/landing/guides.md"
     },
     "docs-product-landing-organic-growth-i18n-plan.md": {
-      "sha256": "66ca9e9cc7889f991d22a2f20a94063435068d436180dfefc64a1495c45d8e75",
+      "sha256": "4dee2a50ab70c0cf4c6ba4a52996ac5124df4e57c5fd17e38eef818584f7756d",
       "source": "docs/product/landing/organic-growth-i18n-plan.md"
     },
+    "docs-product-landing-organic-traffic-expansion-plan.md": {
+      "sha256": "97717f7a24a90cde11761b6b102de984c5da4853b77a1abe89d29a895d8c9ee8",
+      "source": "docs/product/landing/organic-traffic-expansion-plan.md"
+    },
     "docs-product-licensing.md": {
-      "sha256": "431ae9e695fa20b74b162cff0f8683e768e95c20062def8a66e8af5f8da6e150",
+      "sha256": "4b49107abeefd550bb86f465691f6a081963ae34797a5f55d359d6a806d6564e",
       "source": "docs/product/licensing.md"
     },
     "docs-product-map-discovery.md": {
-      "sha256": "d73d59d740430d12809d30ffaf5ac8df2a5e70b8de9218532cf8f23ce3ba60fc",
+      "sha256": "e965979ff2c20ce31d562efb3b0c096c2cfb6f12df468e105e7362695af11309",
       "source": "docs/product/map/discovery.md"
     },
     "docs-product-map-favorites-and-trips.md": {
@@ -801,11 +817,11 @@
       "source": "docs/product/notification-content.md"
     },
     "docs-product-official-prices.md": {
-      "sha256": "e0a68015e2c92e7d52098373b01a5965e012f0493d52b03f23941e06263969a1",
+      "sha256": "453201be90ffad367c77353dc1f4e3131138f636ba13d59e7dbe7d84187c9ddb",
       "source": "docs/product/official-prices.md"
     },
     "docs-product-open-source-business.md": {
-      "sha256": "62147029ab32c5390ac5b1bee212321794a28b7fa6b21fd4655598e6c684bbd3",
+      "sha256": "0032913e023968f68825160ef1fab0a5ba66c935e131b40fde01934fe217d881",
       "source": "docs/product/open-source-business.md"
     },
     "docs-product-overview.md": {
@@ -817,19 +833,19 @@
       "source": "docs/product/payments/README.md"
     },
     "docs-product-payments-offer-policy.md": {
-      "sha256": "65127b0f833cbd46fca8e5ff6bec604e28af554a44980f6821c7db10afd99bc9",
+      "sha256": "a60ac17d5eb8e450844863dab20bd0a4b01fe10fe6c14ab5bd014a959314660d",
       "source": "docs/product/payments/offer-policy.md"
     },
     "docs-product-premium-README.md": {
-      "sha256": "bccb5db6657df94fa3d2411a039f6d6d01b78fb45718549b3a1c91e9ae52bd10",
+      "sha256": "21844f8f7d61b91fddc13697649dd0c1bea43383f7b1fee79a11de710196d142",
       "source": "docs/product/premium/README.md"
     },
     "docs-product-premium-financial-method.md": {
-      "sha256": "87665acc22772b21b38bc61c72efd9f0102cdc25cb2faf150a985ba388430439",
+      "sha256": "4be87cb3061918d23c9252381cb00a575214c606f85ed7d1fe3e88821ca47db3",
       "source": "docs/product/premium/financial-method.md"
     },
     "docs-product-premium-source-policy.md": {
-      "sha256": "22bd15bdcf681efe027dc6655c705a423626f196654ea8843575ec98d6e36966",
+      "sha256": "66b69d343f69ac2161148eb738377486decddd8d2cc54c37e330a2a5c1fabb04",
       "source": "docs/product/premium/source-policy.md"
     },
     "docs-product-stations-catalog.md": {
@@ -861,7 +877,7 @@
       "source": "docs/product/stations/registry-sources.md"
     },
     "docs-product-vehicle-registration.md": {
-      "sha256": "623e383ce7909de9c03d53c6b8fde78482a6c233a58defc2e548dd0a5c49df01",
+      "sha256": "ad7f9f1712b6d33057b5138b225f839ff36fce9b54e1595d23c2bb0e2ec4b951",
       "source": "docs/product/vehicle-registration.md"
     },
     "docs-product-vehicles-and-occurrences.md": {
@@ -889,7 +905,7 @@
       "source": "docs/security/privacy-notice.md"
     },
     "docs-security-privacy-policy.md": {
-      "sha256": "089b35cbdfd7db57ed335539be9457fe48dc195c0f0fd2a229359b6a69b0ed1d",
+      "sha256": "b9c92838e4bd687ba7c8c202de1710bfc36b6bd55074e49436ca77d29582fca4",
       "source": "docs/security/privacy-policy.md"
     },
     "docs-security-retention.md": {
@@ -913,7 +929,7 @@
       "source": "docs/store/play-readiness.md"
     },
     "docs-store-play-store-listing.md": {
-      "sha256": "57195778a0662086a823491b2a7d8bb39b653b46d350c3b4695c64c1b40b9a49",
+      "sha256": "1eb2ac7da7b1fb1331c8b9075dcd9c63fa6e0a6a0bce9f59ca282095b753fe94",
       "source": "docs/store/play-store-listing.md"
     },
     "docs-store-ugc-safety.md": {
@@ -921,5 +937,5 @@
       "source": "docs/store/ugc-safety.md"
     }
   },
-  "source_sha": "e4a67580fc368a59bc1c0f1e0466fc011313f330"
+  "source_sha": "e77339125a71f07c3fbcdaed6a087a53ceff04f4"
 }

@@ -138,7 +138,7 @@ Settings:
 
 **UC-ORG-10 — Propose, accept and end a consolidation grant (F6).** Actors: a member with `org.group.manage` in each organization. Main flow: the proposer chooses the direction (whose figures are read by whom), the dataset families and the period → the server issues a single-use proposal code valid for 7 days → the proposer hands it to the other organization outside the system → a member there enters the code, reads exactly what would be shared and accepts with fresh authentication → state `ACTIVE`. Alternatives: declined, withdrawn or expired → `DECLINED`; either side ends → `ENDED` at once; either organization suspended → nothing is served while it lasts. Result: the reader sees the listed consolidated figures, each labelled with its source (BR-ORG-024).
 
-**UC-ORG-11 — Archive and restore (F8).** Actor: an `OWNER` with `org.lifecycle.manage`. Preconditions: fresh authentication. Main flow: request archive → the server builds the open-items report (trips in progress or paused, records awaiting review, held operations, open payables, active agreements and station authorities, active grants) → trips in progress and active agreements block the archive; the other items are listed and stay as they are, frozen and exportable → the owner confirms → state `ARCHIVED`; pending invitations, activation codes and transfers are revoked. Restore: the owner asks to restore → state `ACTIVE`, or `SUSPENDED` when a suspension cause is still open. Alternatives: blocking items → `ORG_HAS_OPEN_OPERATIONS` with counts. Result: read-only organization (BR-ORG-033).
+**UC-ORG-11 — Archive and restore (F8).** Actor: an `OWNER` with `org.lifecycle.manage`. Preconditions: fresh authentication. Main flow: request archive → the server builds the open-items report (trips in progress or paused, records awaiting review, held operations, open payables, active or proposed agreements and station authorities, active grants) → trips in progress and active or still-proposed agreements block the archive, because a station could accept a proposal after closure starts; the other items are listed and stay as they are, frozen and exportable → the owner confirms → state `ARCHIVED`; pending invitations, activation codes and transfers are revoked. Restore: the owner asks to restore → state `ACTIVE`, or `SUSPENDED` when a suspension cause is still open. Alternatives: blocking items → `ORG_HAS_OPEN_OPERATIONS` with counts. Result: read-only organization (BR-ORG-033).
 
 **UC-ORG-12 — Close the organization (F8).** Actor: an `OWNER` with `org.lifecycle.manage`. Preconditions: fresh authentication; the owner types the organization name. Main flow: request closure → same checks as UC-ORG-11 → state `ARCHIVED` with a closure date → owners are reminded to export ([intelligence](docs-enterprise-modules-intelligence.md)) → at the closure date the state becomes `CLOSED`, memberships end, devices are revoked and grants end → deletion follows BR-PRIV-012. Alternatives: cancel before the date → stays `ARCHIVED`; a legal hold exists → access still ends, and deletion of the held scope waits for the hold ([11-privacy-security](docs-enterprise-privacy-security.md), UC-PRIV-04). Result: the organization no longer exists for any caller; every request answers `NOT_FOUND`.
 
@@ -206,8 +206,8 @@ Keys are those of [07-permissions](docs-enterprise-permissions.md) §7.2. All `o
 | `org.legal_entity.manage` | UC-ORG-04, UC-ORG-05 | `OWNER`, `ADMIN` (§7.3, org-permissions-v2; EDR-037) |
 | `org.ownership.transfer` | UC-ORG-09 proposal | `OWNER` (§7.3) |
 | `org.ownership.respond` | UC-ORG-09 participant read, consent and cancellation | A live fixed-role assignment plus actual source participant check; v4/EDR-048 |
-| `org.lifecycle.manage` | UC-ORG-11, UC-ORG-12 | `OWNER` (proposed; no row in §7.3) |
-| `org.group.manage` | UC-ORG-10 | `OWNER` (proposed; no row in §7.3) |
+| `org.lifecycle.manage` | UC-ORG-11, UC-ORG-12 | `OWNER` (organization-wide, fresh authentication) |
+| `org.group.manage` | UC-ORG-10 | `OWNER` (organization-wide, fresh authentication) |
 
 Members without `org.settings.read` (drivers, operations staff) receive the units, teams and cost centres inside their own scopes through the reference data of [10-offline-sync](docs-enterprise-offline-sync.md) UC-OFFL-08, never the settings document. Creating an organization needs no permission, only a personal account. Suspension, reactivation, verification decisions and owner recovery are platform operator actions ([back-office](docs-enterprise-modules-back-office.md)); no organization role performs them. Ownership transfer, archive, closure, verification requests and grant acceptance require fresh authentication (BR-AUTH-010).
 
@@ -344,3 +344,25 @@ proof even on reads/retries. Either participant's suspension/end cancels the
 proposal, with real source metadata. Notices are retained for NOTIF-001; no
 provider delivery is claimed. A recipient still needs an effective role to use
 `org.ownership.respond`; a roleless membership receives no implied permission.
+
+### Archive and closure transaction
+
+EMP-ORG-013 implements BR-ORG-033, BR-ORG-036, BR-ORG-037 and
+BR-PRIV-012 for UC-ORG-11 and UC-ORG-12. The current company owner uses
+fresh company authentication. Archive checks trips and active agreements
+again under the organization lock. The open-items preview shows counts
+only. Archive preserves existing records, triggers the existing invitation
+and transfer reductions, and permits a scoped retained export. Restore
+requires no pending closure and retains an unresolved suspension reason.
+
+Closure requires the exact recorded company name and a window of 7 to 90
+days. It defaults to 30 days. Request and cancellation are audited and
+versioned. A delayed scoped job can finalize only its original, current
+request at or after the stored deadline. Cancellation leaves the company
+archived. Finalization ends access and records the retention handoff. The
+retention process acts under approved category rules and holds. This
+transaction retains history and records no purge outcome.
+
+Membership reductions in an open organization continue to enforce last-owner
+coverage without reading closure records. A reduction under a closed root
+uses the terminal exception only when its closure request is completed.

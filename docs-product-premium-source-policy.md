@@ -6,7 +6,7 @@ and the additive machine-policy amendment select one new free vehicle and planne
 MEX-01 freezes contracts/examples; MEX-07/08 still owe actual capability and atomic
 hosted/local enforcement. `runtime_enforced=false` explicitly records that gap.
 
-State: source contract frozen for PRM00-T02, 2026-10-13. [Machine-readable limits](https://github.com/AlexandreZanata/Abastevo/blob/e4a67580fc368a59bc1c0f1e0466fc011313f330/contracts/premium/policy-v1.json) own exact source bounds; [Premium contract](docs-product-premium-README.md) owns behavior. These are conservative implementation ceilings, not measured VPS capacity, product prices or an enabled paid service. User explicitly deferred payment-module/catalog setup and real provider evidence; deployment admission remains zero. Measure workload/cost/headroom before any later activation.
+State: source contract frozen for PRM00-T02, 2026-10-13. [Machine-readable limits](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/e77339125a71f07c3fbcdaed6a087a53ceff04f4/contracts/premium/policy-v1.json) own exact source bounds; [Premium contract](docs-product-premium-README.md) owns behavior. These are conservative implementation ceilings, not measured VPS capacity, product prices or an enabled paid service. User explicitly deferred payment-module/catalog setup and real provider evidence; deployment admission remains zero. Measure workload/cost/headroom before any later activation.
 
 ## Capability and cancellation matrix
 

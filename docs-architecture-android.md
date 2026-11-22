@@ -1,6 +1,6 @@
 # Android architecture
 
-> Stack: [android-stack.md](docs-architecture-android-stack.md) · Product rules: [official prices](docs-product-official-prices.md) · Working rules: [AGENTS.md](https://github.com/AlexandreZanata/Abastevo/blob/e4a67580fc368a59bc1c0f1e0466fc011313f330/AGENTS.md)
+> Stack: [android-stack.md](docs-architecture-android-stack.md) · Product rules: [official prices](docs-product-official-prices.md) · Working rules: [AGENTS.md](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/e77339125a71f07c3fbcdaed6a087a53ceff04f4/AGENTS.md)
 
 This document defines how the Android app is structured. All code must conform to the layer rules below.
 

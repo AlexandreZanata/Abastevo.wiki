@@ -4,8 +4,8 @@ PROVIDER_CONTRACTS_ADMITTED / ACCOUNT_PROOF_OWED. Owner: payment plan, PAY-01/02
 
 PAY-02 froze the local provider contracts in
 [provider admission v1](docs-backend-payments-provider-admission.md), with synthetic
-fixtures for [Stripe v87](https://github.com/AlexandreZanata/Abastevo/blob/e4a67580fc368a59bc1c0f1e0466fc011313f330/contracts/testdata/payments/stripe-contracts-v1.json)
-and [Asaas v3](https://github.com/AlexandreZanata/Abastevo/blob/e4a67580fc368a59bc1c0f1e0466fc011313f330/contracts/testdata/payments/asaas-contracts-v1.json).
+fixtures for [Stripe v87](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/e77339125a71f07c3fbcdaed6a087a53ceff04f4/contracts/testdata/payments/stripe-contracts-v1.json)
+and [Asaas v3](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/e77339125a71f07c3fbcdaed6a087a53ceff04f4/contracts/testdata/payments/asaas-contracts-v1.json).
 Selected: Stripe Go `v87.0.0`/API `2026-09-30.endive` and an Asaas v3 `net/http`
 client (no vendor Go SDK). No provider account, credential, actual webhook,
 eligibility or live transaction was configured/validated; account-specific proof

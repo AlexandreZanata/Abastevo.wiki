@@ -33,12 +33,12 @@ code and its tests are the final word on what ships today.
 
 ## Driver suite, Premium and payments
 
-- [Individual driver suite](docs-product-driver-suite-README.md) and its slices in [driver-suite/](https://github.com/AlexandreZanata/Abastevo/blob/e4a67580fc368a59bc1c0f1e0466fc011313f330/docs/product/driver-suite).
+- [Individual driver suite](docs-product-driver-suite-README.md) and its slices in [driver-suite/](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/e77339125a71f07c3fbcdaed6a087a53ceff04f4/docs/product/driver-suite).
 - [Premium](docs-product-premium-README.md), [financial method](docs-product-premium-financial-method.md), [source policy](docs-product-premium-source-policy.md).
 - [Payments (Stripe/Asaas)](docs-product-payments-README.md) and [offer policy](docs-product-payments-offer-policy.md). Sales are disabled.
 
 ## Website
 
-- [Landing content](docs-product-landing-content.md), [educational guides](docs-product-landing-guides.md) and the [organic growth and multilingual contract](docs-product-landing-organic-growth-i18n-plan.md).
+- [Landing content](docs-product-landing-content.md), [educational guides](docs-product-landing-guides.md), the [organic growth and multilingual contract](docs-product-landing-organic-growth-i18n-plan.md) and the proposed [organic traffic expansion plan](docs-product-landing-organic-traffic-expansion-plan.md).
 
 Enterprise (Abastevo Empresas) rules live in [docs/enterprise/](docs-enterprise-README.md).

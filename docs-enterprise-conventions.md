@@ -139,7 +139,7 @@ Rules for tasks:
 
 ## 6. Validation profiles
 
-A task names the profiles that apply to it. Every profile adds to the baseline in AGENTS rule 5: targeted meaningful tests, affected compilation, formatting and static checks, `git diff --check`, and a secret-surface review. Compile-only is never behaviour evidence. Commands are the evidence-backed ones in [backend/README.md](https://github.com/AlexandreZanata/Abastevo/blob/e4a67580fc368a59bc1c0f1e0466fc011313f330/backend/README.md) and [TEST_STRATEGY](docs-backend-testing.md); a profile does not invent command names.
+A task names the profiles that apply to it. Every profile adds to the baseline in AGENTS rule 5: targeted meaningful tests, affected compilation, formatting and static checks, `git diff --check`, and a secret-surface review. Compile-only is never behaviour evidence. Commands are the evidence-backed ones in [backend/README.md](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/e77339125a71f07c3fbcdaed6a087a53ceff04f4/backend/README.md) and [TEST_STRATEGY](docs-backend-testing.md); a profile does not invent command names.
 
 | Profile | Proves | Minimum content |
 |---|---|---|

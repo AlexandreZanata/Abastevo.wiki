@@ -25,5 +25,7 @@ supersedes it, never by editing history.
 | [023](docs-decisions-023-admin-suite-granted-tiers-contributors.md) | Administrative suite, granted tiers and project contributors |
 | [025](docs-decisions-025-private-abastevo-empresas-organization-boundary.md) | Organization boundary for private Abastevo Empresas data |
 | [026](docs-decisions-026-multilingual-public-site.md) | Multilingual public site, pt-BR first, reviewed `en`/`es` translations |
+| [027](docs-decisions-027-ai-reviewed-landing-translations.md) | AI-reviewed translations for the `en` and `es` landing, disclosed to readers |
+| [028](docs-decisions-028-ai-reviewed-portal-translations.md) | AI-reviewed English and Spanish portal catalogs and localized city eligibility |
 
 Enterprise-suite decisions are recorded in [enterprise/decisions.md](docs-enterprise-decisions.md).
