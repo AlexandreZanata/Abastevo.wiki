@@ -340,7 +340,7 @@ their language. Localized captures still follow the capture contract.
 ## 10. Tasks
 
 Size: S under 1 day, M 1–3 days, L about 1 week. Each task is one PR-sized
-change with its own tests, run with the commands in [landing/README.md](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/e77339125a71f07c3fbcdaed6a087a53ceff04f4/landing/README.md)
+change with its own tests, run with the commands in [landing/README.md](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/9c7752ddd09ff1241fda4007f0e281d1a1dbab43/landing/README.md)
 and the backend testing guide.
 
 ### Phase 0: baseline and owner inputs

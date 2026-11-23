@@ -233,4 +233,4 @@
 - [docs-store-play-store-listing](docs-store-play-store-listing.md)
 - [docs-store-ugc-safety](docs-store-ugc-safety.md)
 
-_Source: AlexandreZanata/brazil-fuel-prices @ e77339125a71f07c3fbcdaed6a087a53ceff04f4_
+_Source: AlexandreZanata/brazil-fuel-prices @ 9c7752ddd09ff1241fda4007f0e281d1a1dbab43_

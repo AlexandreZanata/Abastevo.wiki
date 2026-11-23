@@ -2,10 +2,10 @@
 
 Date2026-10-21. State: CONTRACT_FROZEN / RUNTIME_PENDING.
 Owns B-BR-EV-01–07/10–12/16–22 and BUC-EV-01–12 at the contract level.
-[Shapes](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/e77339125a71f07c3fbcdaed6a087a53ceff04f4/contracts/openapi/ev-support-planned.json),
-[numeric policy](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/e77339125a71f07c3fbcdaed6a087a53ceff04f4/contracts/ev/numeric-policy-v1.json),
-[shape examples](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/e77339125a71f07c3fbcdaed6a087a53ceff04f4/contracts/testdata/ev/support-v1.json) and
-[shared exact examples](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/e77339125a71f07c3fbcdaed6a087a53ceff04f4/contracts/testdata/ev/exact-v1.csv) are staged;
+[Shapes](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/9c7752ddd09ff1241fda4007f0e281d1a1dbab43/contracts/openapi/ev-support-planned.json),
+[numeric policy](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/9c7752ddd09ff1241fda4007f0e281d1a1dbab43/contracts/ev/numeric-policy-v1.json),
+[shape examples](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/9c7752ddd09ff1241fda4007f0e281d1a1dbab43/contracts/testdata/ev/support-v1.json) and
+[shared exact examples](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/9c7752ddd09ff1241fda4007f0e281d1a1dbab43/contracts/testdata/ev/exact-v1.csv) are staged;
 there are no live routes, SQL/Room migrations or newly granted capabilities.
 
 ## Identity, vehicle capability and legacy evolution

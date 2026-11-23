@@ -54,7 +54,7 @@ oversize/gzip expansion, foreign redirects, malformed references, cancellation,
 source tampering, overlap, missing DB evidence, rename recovery and bounded
 private artifact retention without deleting a neighboring directory.
 
-The deployment template is [the scoped CronJob](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/e77339125a71f07c3fbcdaed6a087a53ceff04f4/infra/k8s/registry-sync-cronjob.yaml).
+The deployment template is [the scoped CronJob](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/9c7752ddd09ff1241fda4007f0e281d1a1dbab43/infra/k8s/registry-sync-cronjob.yaml).
 It starts suspended, runs daily03:00 America/Cuiaba after validation, forbids
 scheduled overlap, allows at most two supervisor retries, and has a20-minute hard
 Job deadline. Resources are25m/32Mi requested and250m/256Mi maximum. The Go
@@ -273,7 +273,7 @@ snapshot invalidates an unchanged ANP cache pair. The new edition audit and
 admission threshold precede any DB load. Missing rows remain review evidence,
 not deletion or closure instructions.
 
-See [source operations](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/e77339125a71f07c3fbcdaed6a087a53ceff04f4/infra/deploy/registry/README.md) for resource
+See [source operations](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/9c7752ddd09ff1241fda4007f0e281d1a1dbab43/infra/deploy/registry/README.md) for resource
 limits, source verification, private ownership, retention, staleness and
 recovery. See current acceptance
 for the tested source and separate activation state. The portal remains static

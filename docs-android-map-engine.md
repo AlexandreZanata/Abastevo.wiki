@@ -446,7 +446,7 @@ after the run.
   The Abastevo overlay is a separate database, not merged into the OSM data or
   relicensed as ODbL.
 - Patch reapplication/rollback is recorded in
-  [maps/engine/upstream/README.md](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/e77339125a71f07c3fbcdaed6a087a53ceff04f4/maps/engine/upstream/README.md);
+  [maps/engine/upstream/README.md](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/9c7752ddd09ff1241fda4007f0e281d1a1dbab43/maps/engine/upstream/README.md);
   a changed SHA/ABI invalidates this audit and the T08 evidence.
 
 Remaining T07 work: human legal acceptance of the resolved licenses and ODbL

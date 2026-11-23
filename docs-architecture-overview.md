@@ -46,11 +46,11 @@ behind host Caddy and Cloudflare, serving `abastevo.com.br`, `api.` and
 landing bundle. The deploy agent on the VPS verifies the signature, backs up,
 migrates, rolls out and smoke-tests. Android builds are signed by
 `android-release` and published as GitHub prereleases. See
-[operations](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/e77339125a71f07c3fbcdaed6a087a53ceff04f4/docs/operations).
+[operations](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/9c7752ddd09ff1241fda4007f0e281d1a1dbab43/docs/operations).
 
 ## Where to read next
 
 - [Backend architecture](docs-architecture-backend.md): modules, transactions, jobs, caching.
 - [Backend domain model](docs-backend-domain-model.md) and [data model](docs-backend-data-model.md).
 - [Android design system](docs-android-design-system.md) and [map engine](docs-android-map-engine.md).
-- [Product rules](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/e77339125a71f07c3fbcdaed6a087a53ceff04f4/docs/product) and [decisions](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/e77339125a71f07c3fbcdaed6a087a53ceff04f4/docs/decisions).
+- [Product rules](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/9c7752ddd09ff1241fda4007f0e281d1a1dbab43/docs/product) and [decisions](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/9c7752ddd09ff1241fda4007f0e281d1a1dbab43/docs/decisions).

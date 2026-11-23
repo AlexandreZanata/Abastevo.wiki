@@ -19,8 +19,8 @@
   `abastevo-deploy-agent` timer on the VPS (every 2 minutes) verifies the
   signature, checks the schema gate, takes a verified backup, runs the migrate
   Job, rolls out images, switches the landing and smoke-tests, writing a receipt.
-  Code: [`infra/deploy/agent`](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/e77339125a71f07c3fbcdaed6a087a53ceff04f4/infra/deploy/agent), manifests:
-  [`infra/k8s/staging`](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/e77339125a71f07c3fbcdaed6a087a53ceff04f4/infra/k8s/staging).
+  Code: [`infra/deploy/agent`](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/9c7752ddd09ff1241fda4007f0e281d1a1dbab43/infra/deploy/agent), manifests:
+  [`infra/k8s/staging`](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/9c7752ddd09ff1241fda4007f0e281d1a1dbab43/infra/k8s/staging).
 - **Not managed by the agent:** worker environment variables set by hand, the
   web Caddy ConfigMap (`infra/k8s/staging/web-caddy-configmap.yaml`, applied
   manually) and the registry-sync tool releases on the host.

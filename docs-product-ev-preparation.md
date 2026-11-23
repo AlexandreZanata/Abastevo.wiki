@@ -5,12 +5,12 @@ Owns B-BR-EV-07/08/23 and BUC-EV-02/03/09/12 at the preparation boundary.
 This is the envelope contract for `charging-prepared-v1` and
 `vehicle-energy-reference-v1`, separate from live API and old station-prep formats.
 
-[Planned schemas](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/e77339125a71f07c3fbcdaed6a087a53ceff04f4/contracts/openapi/ev-preparation-planned.json),
-[trusted profiles](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/e77339125a71f07c3fbcdaed6a087a53ceff04f4/contracts/ev/preparation-profiles-v1.json),
-[synthetic fixtures](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/e77339125a71f07c3fbcdaed6a087a53ceff04f4/contracts/testdata/ev/prepared-v1/expected-census.json),
-[byte/identity goldens](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/e77339125a71f07c3fbcdaed6a087a53ceff04f4/contracts/testdata/ev/prepared-v1/byte-goldens.json),
-[Rust primitives](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/e77339125a71f07c3fbcdaed6a087a53ceff04f4/tools/station-prep/src/ev_contract.rs) and
-[local verifier](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/e77339125a71f07c3fbcdaed6a087a53ceff04f4/scripts/verify-ev-prepared-contract.py) are executable.
+[Planned schemas](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/9c7752ddd09ff1241fda4007f0e281d1a1dbab43/contracts/openapi/ev-preparation-planned.json),
+[trusted profiles](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/9c7752ddd09ff1241fda4007f0e281d1a1dbab43/contracts/ev/preparation-profiles-v1.json),
+[synthetic fixtures](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/9c7752ddd09ff1241fda4007f0e281d1a1dbab43/contracts/testdata/ev/prepared-v1/expected-census.json),
+[byte/identity goldens](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/9c7752ddd09ff1241fda4007f0e281d1a1dbab43/contracts/testdata/ev/prepared-v1/byte-goldens.json),
+[Rust primitives](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/9c7752ddd09ff1241fda4007f0e281d1a1dbab43/tools/station-prep/src/ev_contract.rs) and
+[local verifier](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/9c7752ddd09ff1241fda4007f0e281d1a1dbab43/scripts/verify-ev-prepared-contract.py) are executable.
 No live paths, producer, Go bridge, database, source activation or app is added.
 The [EE-02 typed contract](docs-product-ev-typed-data.md) remains authoritative for
 capabilities, numerical units, tariffs, measurements and public/private ports.

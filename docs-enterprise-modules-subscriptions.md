@@ -141,7 +141,7 @@ The review authority provisions immutable offers and charge approvals separately
 under GOV-009. The operator login can only read these reviews. The API and worker
 have read access to the binding for reconciliation and cannot enroll charges.
 After migration `000289`, the migration owner applies
-[`infra/db/billing-binding-role.sql`](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/e77339125a71f07c3fbcdaed6a087a53ceff04f4/infra/db/billing-binding-role.sql)
+[`infra/db/billing-binding-role.sql`](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/9c7752ddd09ff1241fda4007f0e281d1a1dbab43/infra/db/billing-binding-role.sql)
 to a dedicated ordinary login. The restricted operator process uses that
 login in `ANPFUEL_DATABASE_URL`; the API and worker keep their own login.
 
@@ -179,7 +179,7 @@ Use an existing synthetic charge from the reviewed test merchant. The Stripe
 invoice's finalized subscription metadata names its organization and
 subscription. An Asaas charge's external reference names the organization and
 checkout. Use organization A from
-[the shared synthetic fixture](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/e77339125a71f07c3fbcdaed6a087a53ceff04f4/contracts/testdata/enterprise/fixture-two-orgs-v1.json)
+[the shared synthetic fixture](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/9c7752ddd09ff1241fda4007f0e281d1a1dbab43/contracts/testdata/enterprise/fixture-two-orgs-v1.json)
 and its `record_id` as the subscription ID. The case file contains exactly the
 reviewed identifiers rather than deriving them from the retrieved payment.
 

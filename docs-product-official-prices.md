@@ -1,7 +1,7 @@
 # Official price browsing
 
 > **Contract document.** Defines how the ANP Fuel Prices app behaves from the user's perspective.
-> Implementation follows this document and [AGENTS.md](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/e77339125a71f07c3fbcdaed6a087a53ceff04f4/AGENTS.md).
+> Implementation follows this document and [AGENTS.md](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/9c7752ddd09ff1241fda4007f0e281d1a1dbab43/AGENTS.md).
 > In case of conflict, this document and agent core principles prevail.
 
 ## Product vision

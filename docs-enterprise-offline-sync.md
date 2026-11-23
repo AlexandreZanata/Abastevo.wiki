@@ -111,7 +111,7 @@ Produced: `offl.operation.accepted`, `offl.operation.review`, `offl.operation.re
 ### 10.1 Frozen operation profile
 
 The components `EnterpriseSyncOperation`, `EnterpriseSyncBatch` and
-`EnterpriseSyncAcknowledgement` in [OpenAPI](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/e77339125a71f07c3fbcdaed6a087a53ceff04f4/contracts/openapi/v1.yaml)
+`EnterpriseSyncAcknowledgement` in [OpenAPI](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/9c7752ddd09ff1241fda4007f0e281d1a1dbab43/contracts/openapi/v1.yaml)
 freeze the wire structure. The pure Go `orgsync/protocol` and Kotlin
 `domain.enterprise.sync` codecs enforce the lexical and semantic constraints
 which JSON Schema cannot express. This source checkpoint installs no route,
@@ -198,7 +198,7 @@ future membership/grace/plan policies. Hard dependencies wait for an actual
 accepted source effect or completed review, without rewriting the original ACK.
 
 Shared literal vectors live in
-[contracts/testdata/enterprise/sync](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/e77339125a71f07c3fbcdaed6a087a53ceff04f4/contracts/testdata/enterprise/sync).
+[contracts/testdata/enterprise/sync](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/9c7752ddd09ff1241fda4007f0e281d1a1dbab43/contracts/testdata/enterprise/sync).
 The task evidence records hashes, tests and
 remaining runtime work. The minimum OrgTime instant is valid declared evidence;
 it is forbidden as a final server receipt.

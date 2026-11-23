@@ -1,6 +1,6 @@
 # API semantics
 
-This document explains API semantics; [`contracts/openapi/v1.yaml`](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/e77339125a71f07c3fbcdaed6a087a53ceff04f4/contracts/openapi/v1.yaml) owns wire syntax. Conflicts require an explicit correction before implementation.
+This document explains API semantics; [`contracts/openapi/v1.yaml`](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/9c7752ddd09ff1241fda4007f0e281d1a1dbab43/contracts/openapi/v1.yaml) owns wire syntax. Conflicts require an explicit correction before implementation.
 
 ## Common conventions
 

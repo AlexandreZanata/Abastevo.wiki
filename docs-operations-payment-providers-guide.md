@@ -11,7 +11,7 @@ Rules for every step:
 
 - Use Stripe test mode (or a Stripe Sandbox) and the Asaas Sandbox only.
 - Keys, webhook secrets and tokens live in the host's protected environment
-  file, created from [`infra/env.staging.example`](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/e77339125a71f07c3fbcdaed6a087a53ceff04f4/infra/env.staging.example).
+  file, created from [`infra/env.staging.example`](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/9c7752ddd09ff1241fda4007f0e281d1a1dbab43/infra/env.staging.example).
   Never put one in this repository, an issue, a chat or a screenshot.
 - Provider screens change. Each step links the provider's own walkthrough,
   read on 2026-11-21, instead of copying it.
@@ -184,7 +184,7 @@ inbox and settles once the binding exists.
 A commercial review approves one existing Stripe invoice or Asaas charge for
 one company offer and term in `org_billing_charge_approvals`. The restricted
 operator login from
-[`infra/db/billing-binding-role.sql`](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/e77339125a71f07c3fbcdaed6a087a53ceff04f4/infra/db/billing-binding-role.sql)
+[`infra/db/billing-binding-role.sql`](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/9c7752ddd09ff1241fda4007f0e281d1a1dbab43/infra/db/billing-binding-role.sql)
 then records the binding:
 
 ```sh

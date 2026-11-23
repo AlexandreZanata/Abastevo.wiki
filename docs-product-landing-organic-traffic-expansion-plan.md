@@ -172,7 +172,7 @@ The ranking is a judgment from the facts above, not a forecast.
 
 Sizes: S under 1 day, M 1 to 3 days, L about 1 week. Each task is one
 change with its own tests. Landing checks are in
-[landing/README.md](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/e77339125a71f07c3fbcdaed6a087a53ceff04f4/landing/README.md) and backend checks in
+[landing/README.md](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/9c7752ddd09ff1241fda4007f0e281d1a1dbab43/landing/README.md) and backend checks in
 [backend testing](docs-backend-testing.md). Tasks marked "contract" keep the
 specification in the contract's section 10; only the changes are written here.
 
@@ -185,7 +185,7 @@ specification in the contract's section 10; only the changes are written here.
   - raise `ANPFUEL_ENTERPRISE_EXPORT_WINDOW_WEEKS` from 5 to 12 in the worker environment, so the history tables of the fuel by area pages show 12 survey weeks;
   - after the release that ships the key file, install `indexnow.py` and the two `abastevo-indexnow` units, set `ABASTEVO_INDEXNOW_KEY` and `ABASTEVO_INDEXNOW_ENABLED=1`, and enable the timer;
   - read the first run with `journalctl -u abastevo-indexnow.service`. The steps are in the [deploy agent runbook](docs-operations-deploy-agent.md#indexnow-submitter);
-  - once Search Console has data, run the [search report](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/e77339125a71f07c3fbcdaed6a087a53ceff04f4/scripts/seo/README.md) for the first baseline.
+  - once Search Console has data, run the [search report](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/9c7752ddd09ff1241fda4007f0e281d1a1dbab43/scripts/seo/README.md) for the first baseline.
 - **SEO-24 Forum card on the home (S, owner design).** The footer links the forum. A card in the home "Explore" grid needs art in the approved style.
 - **SEO-20 Forum retarget (S, owner, contract).** Apply the two payloads in the contract's section 7.1 through the admin console.
 

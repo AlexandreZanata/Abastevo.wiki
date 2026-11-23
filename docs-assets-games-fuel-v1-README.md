@@ -4,21 +4,21 @@ Scope: GME-00 in the separate Games plan. These are genuine static 3D meshes, no
 
 Open preview.html in a WebGL browser to select, rotate, zoom and
 download each embedded GLB. The file is self-contained and works offline without
-a CDN or web service. [Contact sheet](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/e77339125a71f07c3fbcdaed6a087a53ceff04f4/docs/assets/games/fuel-v1/contact-sheet.png) is the static fallback.
+a CDN or web service. [Contact sheet](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/9c7752ddd09ff1241fda4007f0e281d1a1dbab43/docs/assets/games/fuel-v1/contact-sheet.png) is the static fallback.
 The preview uses simplified directional lighting; the GLBs carry PBR materials.
 
 ## Contents and measured budgets
 
 Eight models total **731,128 bytes (714.0 KiB)** and **13,940 triangles**:
 
-- [Common gasoline](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/e77339125a71f07c3fbcdaed6a087a53ceff04f4/docs/assets/games/fuel-v1/gasoline_regular.glb): 1,868 triangles / 97,932 bytes.
-- [Additive gasoline](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/e77339125a71f07c3fbcdaed6a087a53ceff04f4/docs/assets/games/fuel-v1/gasoline_additive.glb): 1,912 triangles / 99,928 bytes.
-- [Premium gasoline](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/e77339125a71f07c3fbcdaed6a087a53ceff04f4/docs/assets/games/fuel-v1/gasoline_premium.glb): 1,892 triangles / 99,092 bytes.
-- [Ethanol](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/e77339125a71f07c3fbcdaed6a087a53ceff04f4/docs/assets/games/fuel-v1/ethanol.glb): 456 triangles / 27,768 bytes.
-- [Diesel S500](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/e77339125a71f07c3fbcdaed6a087a53ceff04f4/docs/assets/games/fuel-v1/diesel_s500.glb): 2,336 triangles / 120,908 bytes.
-- [Diesel S10](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/e77339125a71f07c3fbcdaed6a087a53ceff04f4/docs/assets/games/fuel-v1/diesel_s10.glb): 2,024 triangles / 105,592 bytes.
-- [CNG](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/e77339125a71f07c3fbcdaed6a087a53ceff04f4/docs/assets/games/fuel-v1/cng.glb): 2,448 triangles / 126,472 bytes.
-- [LPG P13](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/e77339125a71f07c3fbcdaed6a087a53ceff04f4/docs/assets/games/fuel-v1/lpg_p13.glb): 1,004 triangles / 53,436 bytes.
+- [Common gasoline](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/9c7752ddd09ff1241fda4007f0e281d1a1dbab43/docs/assets/games/fuel-v1/gasoline_regular.glb): 1,868 triangles / 97,932 bytes.
+- [Additive gasoline](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/9c7752ddd09ff1241fda4007f0e281d1a1dbab43/docs/assets/games/fuel-v1/gasoline_additive.glb): 1,912 triangles / 99,928 bytes.
+- [Premium gasoline](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/9c7752ddd09ff1241fda4007f0e281d1a1dbab43/docs/assets/games/fuel-v1/gasoline_premium.glb): 1,892 triangles / 99,092 bytes.
+- [Ethanol](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/9c7752ddd09ff1241fda4007f0e281d1a1dbab43/docs/assets/games/fuel-v1/ethanol.glb): 456 triangles / 27,768 bytes.
+- [Diesel S500](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/9c7752ddd09ff1241fda4007f0e281d1a1dbab43/docs/assets/games/fuel-v1/diesel_s500.glb): 2,336 triangles / 120,908 bytes.
+- [Diesel S10](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/9c7752ddd09ff1241fda4007f0e281d1a1dbab43/docs/assets/games/fuel-v1/diesel_s10.glb): 2,024 triangles / 105,592 bytes.
+- [CNG](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/9c7752ddd09ff1241fda4007f0e281d1a1dbab43/docs/assets/games/fuel-v1/cng.glb): 2,448 triangles / 126,472 bytes.
+- [LPG P13](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/9c7752ddd09ff1241fda4007f0e281d1a1dbab43/docs/assets/games/fuel-v1/lpg_p13.glb): 1,004 triangles / 53,436 bytes.
 
 All fit the GME-00 art budget: 128 KiB and 3,000 triangles per model; pack
 under 1 MiB. These are measured art sizes, not a game/APK/memory benchmark.
@@ -37,7 +37,7 @@ character or new runtime dependency was used. MIT, with repository notices
 preserved. Names are generic fuel categories, not commercial fuel-brand assets.
 
 Actual normalized PNGs under `docs/assets/fuel-icons/transparent/` are the
-references, with SHA256 in [manifest.json](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/e77339125a71f07c3fbcdaed6a087a53ceff04f4/docs/assets/games/fuel-v1/manifest.json). In particular, the
+references, with SHA256 in [manifest.json](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/9c7752ddd09ff1241fda4007f0e281d1a1dbab43/docs/assets/games/fuel-v1/manifest.json). In particular, the
 current CNG PNG is gold while its historical SVG has green paths; this pack
 follows the visible PNG, not that stale SVG ink. Existing sources are untouched.
 Category accents: common gasoline orange, additive gold, true premium ruby,
@@ -82,7 +82,7 @@ HTML. The optional contact-sheet renderer uses existing workstation Pillow
 dependencies). Generation is deterministic for the recorded Python 3.12.2
 environment, including the source hashes. Re-run from a clean owned working
 tree and inspect changes instead of overwriting another task's art. The viewer
-template is [here](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/e77339125a71f07c3fbcdaed6a087a53ceff04f4/scripts/assets/fuel-game-viewer.template.html).
+template is [here](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/9c7752ddd09ff1241fda4007f0e281d1a1dbab43/scripts/assets/fuel-game-viewer.template.html).
 
 ## Local verification and limits
 

@@ -11,7 +11,7 @@ When an app screen changes, the affected captures are taken again on the
 emulator under the same conditions as before, and the site page or field that
 uses them is updated in the same delivery. `manifest.json` is the
 machine-readable side of this contract and
-[`scripts/app_tutorial/tutorial_contract.py`](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/e77339125a71f07c3fbcdaed6a087a53ceff04f4/scripts/app_tutorial/tutorial_contract.py)
+[`scripts/app_tutorial/tutorial_contract.py`](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/9c7752ddd09ff1241fda4007f0e281d1a1dbab43/scripts/app_tutorial/tutorial_contract.py)
 enforces it.
 
 ## Rules

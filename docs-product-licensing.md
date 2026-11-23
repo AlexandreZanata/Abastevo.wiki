@@ -1,7 +1,7 @@
 # Licensing
 
 Current project-owned material is offered under the
-[Abastevo Visible Attribution License 1.0](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/e77339125a71f07c3fbcdaed6a087a53ceff04f4/LICENSE)
+[Abastevo Visible Attribution License 1.0](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/9c7752ddd09ff1241fda4007f0e281d1a1dbab43/LICENSE)
 (`LicenseRef-Abastevo-Visible-Attribution-1.0`). The maintainer requested the
 same terms as the [TBG license](https://github.com/AlexandreZanata/TBG-Tupi-Battle-Grounds/blob/main/LICENSE),
 adapted from a game to the Abastevo fuel system.
@@ -39,11 +39,11 @@ Do not imply the creator endorses a derivative work or business.
 
 ## Original and third-party notices
 
-The [original MIT notice](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/e77339125a71f07c3fbcdaed6a087a53ceff04f4/LICENSES/MIT-original.txt) remains preserved.
+The [original MIT notice](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/9c7752ddd09ff1241fda4007f0e281d1a1dbab43/LICENSES/MIT-original.txt) remains preserved.
 Historical revisions retain the license accompanying those revisions; this
 change does not rewrite old release artifacts. Third-party components and data
 retain their own terms, including the Apache-2.0 CoMaps SDK and its packaged
-MIT/BSD/other notices. See [THIRD_PARTY_NOTICES.md](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/e77339125a71f07c3fbcdaed6a087a53ceff04f4/THIRD_PARTY_NOTICES.md)
+MIT/BSD/other notices. See [THIRD_PARTY_NOTICES.md](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/9c7752ddd09ff1241fda4007f0e281d1a1dbab43/THIRD_PARTY_NOTICES.md)
 and [data attribution](Home.md#data-attribution).
 
 The material remains supplied without warranty, as described in the full license.

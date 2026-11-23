@@ -1,6 +1,6 @@
 # Local Android build
 
-Instructions for developers to build the Android app on a workstation, following [AGENTS.md](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/e77339125a71f07c3fbcdaed6a087a53ceff04f4/AGENTS.md).
+Instructions for developers to build the Android app on a workstation, following [AGENTS.md](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/9c7752ddd09ff1241fda4007f0e281d1a1dbab43/AGENTS.md).
 
 For **signed release** artifacts (APK/AAB, Play Store), see [release-build.md](docs-android-release.md).
 
@@ -90,7 +90,7 @@ Useful when working on a single layer:
 ./gradlew :app:compileDebugKotlin
 ```
 
-Layer boundaries are enforced by Gradle dependencies — see [architecture.md](docs-architecture-android.md) and [AGENTS.md](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/e77339125a71f07c3fbcdaed6a087a53ceff04f4/AGENTS.md).
+Layer boundaries are enforced by Gradle dependencies — see [architecture.md](docs-architecture-android.md) and [AGENTS.md](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/9c7752ddd09ff1241fda4007f0e281d1a1dbab43/AGENTS.md).
 
 ## Checks before opening a PR
 
@@ -135,7 +135,7 @@ Full steps: [release-build.md](docs-android-release.md).
 
 | Document | Purpose |
 |----------|---------|
-| [CONTRIBUTING.md](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/e77339125a71f07c3fbcdaed6a087a53ceff04f4/CONTRIBUTING.md) | Contributor guide — TDD, layers, i18n, PRs |
+| [CONTRIBUTING.md](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/9c7752ddd09ff1241fda4007f0e281d1a1dbab43/CONTRIBUTING.md) | Contributor guide — TDD, layers, i18n, PRs |
 | [tech-stack.md](docs-architecture-android-stack.md) | Libraries and versions (do not substitute) |
 | [architecture.md](docs-architecture-android.md) | Module layout and data flow |
 | [release-build.md](docs-android-release.md) | Signed APK/AAB for distribution |

@@ -1,6 +1,6 @@
 # Stripe/Asaas offer and lifecycle policy
 
-Owner: payment plan. Rules: [B-BR-PAY-01–24 and BUC-PAY-01–10](docs-product-payments-README.md). Golden cases: [offer-policy-v1.json](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/e77339125a71f07c3fbcdaed6a087a53ceff04f4/contracts/testdata/payments/offer-policy-v1.json).
+Owner: payment plan. Rules: [B-BR-PAY-01–24 and BUC-PAY-01–10](docs-product-payments-README.md). Golden cases: [offer-policy-v1.json](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/9c7752ddd09ff1241fda4007f0e281d1a1dbab43/contracts/testdata/payments/offer-policy-v1.json).
 
 This policy freezes the technical offer and paid-through envelope needed by the
 payment implementation. It does **not** approve a commercial price, tax/fiscal
@@ -197,7 +197,7 @@ alone closes these gates.
 
 ## Golden acceptance cases
 
-[offer-policy-v1.json](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/e77339125a71f07c3fbcdaed6a087a53ceff04f4/contracts/testdata/payments/offer-policy-v1.json)
+[offer-policy-v1.json](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/9c7752ddd09ff1241fda4007f0e281d1a1dbab43/contracts/testdata/payments/offer-policy-v1.json)
 contains synthetic, versioned cases for: month-end/leap anchors, early and late
 renewal, zero grace boundaries, partial/cumulative/full refunds, pending dispute
 vs confirmed chargeback, duplicate/excess settlement, amount mismatch, method

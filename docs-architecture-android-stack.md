@@ -1,6 +1,6 @@
 # Android tech stack
 
-This document lists the technology choices of the Android app. Implementation follows this stack and [AGENTS.md](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/e77339125a71f07c3fbcdaed6a087a53ceff04f4/AGENTS.md).
+This document lists the technology choices of the Android app. Implementation follows this stack and [AGENTS.md](https://github.com/AlexandreZanata/brazil-fuel-prices/blob/9c7752ddd09ff1241fda4007f0e281d1a1dbab43/AGENTS.md).
 
 ---
 
